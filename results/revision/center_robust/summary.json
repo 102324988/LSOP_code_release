@@ -1,0 +1,378 @@
+{
+ "split": "val",
+ "n": 90,
+ "dmed_med": {
+  "0": 0.03376536899078849,
+  "2": 0.03384871913953623,
+  "4": 0.035074275425430845,
+  "9": 0.0372672519966814
+ },
+ "dmed_mean": {
+  "0": 0.044071997104544534,
+  "2": 0.04384199583607952,
+  "4": 0.04419736450559531,
+  "9": 0.04463617709453766
+ },
+ "per_object_dx0": [
+  {
+   "name": "My_Little_Pony_Princess_Celestia",
+   "dmed_s": 0.05452703497548111
+  },
+  {
+   "name": "Nordic_Ware_Original_Bundt_Pan",
+   "dmed_s": 0.09615836984060563
+  },
+  {
+   "name": "Perricone_MD_AcylGlutathione_Eye_Lid_Serum",
+   "dmed_s": 0.044463987095172824
+  },
+  {
+   "name": "RESCUE_CREW",
+   "dmed_s": 0.06802632647715642
+  },
+  {
+   "name": "Toysmith_Windem_Up_Flippin_Animals_Dog",
+   "dmed_s": 0.0371497294892042
+  },
+  {
+   "name": "Hasbro_Cranium_Performance_and_Acting_Game",
+   "dmed_s": 0.022638095012741388
+  },
+  {
+   "name": "Asus_Sabertooth_Z97_MARK_1_Motherboard_ATX_LGA1150_Socket",
+   "dmed_s": 0.030581005077838633
+  },
+  {
+   "name": "Olive_Kids_Game_On_Munch_n_Lunch",
+   "dmed_s": 0.0466400396328186
+  },
+  {
+   "name": "Perricone_MD_Hypoallergenic_Firming_Eye_Cream_05_oz",
+   "dmed_s": 0.03915767684239127
+  },
+  {
+   "name": "Top_Paw_Dog_Bowl_Blue_Paw_Bone_Ceramic_25_fl_oz_total",
+   "dmed_s": 0.10858474251950449
+  },
+  {
+   "name": "Perricone_MD_Neuropeptide_Firming_Moisturizer",
+   "dmed_s": 0.04964212161075948
+  },
+  {
+   "name": "Epson_DURABrite_Ultra_786_Black_Ink_Cartridge_T786120S",
+   "dmed_s": 0.028306952635578503
+  },
+  {
+   "name": "OXO_Cookie_Spatula",
+   "dmed_s": 0.12606946081496143
+  },
+  {
+   "name": "Reebok_KAMIKAZE_II_MID",
+   "dmed_s": 0.03878020954472369
+  },
+  {
+   "name": "Santa_Cruz_Mens_vnbiTDDt5xH",
+   "dmed_s": 0.028385644272842667
+  },
+  {
+   "name": "Neat_Solutions_Character_Bib_2_pack",
+   "dmed_s": 0.09535167421301119
+  },
+  {
+   "name": "Perricone_MD_AcylGlutathione_Deep_Crease_Serum",
+   "dmed_s": 0.03289459983532525
+  },
+  {
+   "name": "Mastic_Gum",
+   "dmed_s": 0.019620246261354196
+  },
+  {
+   "name": "ALPHABET_AZ_GRADIENT_WQb1ufEycSj",
+   "dmed_s": 0.033342537795641045
+  },
+  {
+   "name": "Reebok_BREAKPOINT_MID",
+   "dmed_s": 0.03029914312181451
+  },
+  {
+   "name": "Mens_Santa_Cruz_Thong_in_Chocolate_lvxYW7lek6B",
+   "dmed_s": 0.0235533738969879
+  },
+  {
+   "name": "Office_Depot_HP_932XL_Ink_Cartridge_Black_CN053A",
+   "dmed_s": 0.024016949413547047
+  },
+  {
+   "name": "Nightmare_Before_Christmas_Collectors_Edition_Operation",
+   "dmed_s": 0.026350599541537824
+  },
+  {
+   "name": "Jansport_School_Backpack_Blue_Streak",
+   "dmed_s": 0.043342318778240047
+  },
+  {
+   "name": "Big_Dot_Pink_Pencil_Case",
+   "dmed_s": 0.02247073676989303
+  },
+  {
+   "name": "BAKING_UTENSILS",
+   "dmed_s": 0.10663165631799518
+  },
+  {
+   "name": "Womens_Canvas_Bahama_in_White_4UyOhP6rYGO",
+   "dmed_s": 0.027329097696053864
+  },
+  {
+   "name": "F10_TRX_FG_ssscuo9tGxb",
+   "dmed_s": 0.05418826153377514
+  },
+  {
+   "name": "FYW_DIVISION",
+   "dmed_s": 0.027490071279682487
+  },
+  {
+   "name": "InterDesign_Over_Door",
+   "dmed_s": 0.026082129631306197
+  },
+  {
+   "name": "HyperX_Cloud_II_Headset_Gun_Metal",
+   "dmed_s": 0.03201581070470025
+  },
+  {
+   "name": "Toys_R_Us_Treat_Dispenser_Smart_Puzzle_Foobler",
+   "dmed_s": 0.11526614948562622
+  },
+  {
+   "name": "FIRE_TRUCK",
+   "dmed_s": 0.1095785369761196
+  },
+  {
+   "name": "45oz_RAMEKIN_ASST_DEEP_COLORS",
+   "dmed_s": 0.2035754359182893
+  },
+  {
+   "name": "Crazy_Shadow_2_oW4Jd10HFFr",
+   "dmed_s": 0.035802865841207135
+  },
+  {
+   "name": "JarroDophilusFOS_Value_Size",
+   "dmed_s": 0.029593506771298156
+  },
+  {
+   "name": "Mist_Wipe_Warmer",
+   "dmed_s": 0.020615116502138237
+  },
+  {
+   "name": "Womens_Bluefish_2Eye_Boat_Shoe_in_Linen_Oat",
+   "dmed_s": 0.036957318381998686
+  },
+  {
+   "name": "Ecoforms_Plant_Bowl_Atlas_Low",
+   "dmed_s": 0.02232594711564556
+  },
+  {
+   "name": "Sienna_Brown_Croc_Tieks_Patent_Leather_Crocodile_Print_Ballet_Flats",
+   "dmed_s": 0.04399374865624579
+  },
+  {
+   "name": "Weston_No_22_Cajun_Jerky_Tonic_12_fl_oz_nLj64ZnGwDh",
+   "dmed_s": 0.051385230029702175
+  },
+  {
+   "name": "Nescafe_16Count_Dolce_Gusto_Cappuccino_Capsules",
+   "dmed_s": 0.0391418609821827
+  },
+  {
+   "name": "Office_Depot_Canon_CLI_8CMY_Remanufactured_Ink_Cartridges_Color_Cyan_Magenta_Yellow_3_count",
+   "dmed_s": 0.02330017313871352
+  },
+  {
+   "name": "Olive_Kids_Game_On_Lunch_Box",
+   "dmed_s": 0.019255595196280284
+  },
+  {
+   "name": "Thomas_Friends_Wooden_Railway_Ascending_Track_Riser_Pack",
+   "dmed_s": 0.019721423643652036
+  },
+  {
+   "name": "Crayola_Model_Magic_Modeling_Material_White_3_oz",
+   "dmed_s": 0.075857262080708
+  },
+  {
+   "name": "Poke\u0301mon_Omega_Ruby_Alpha_Sapphire_Dual_Pack_Nintendo_3DS",
+   "dmed_s": 0.022950514708484193
+  },
+  {
+   "name": "Perricone_MD_Health_Weight_Management_Supplements",
+   "dmed_s": 0.03041707929190343
+  },
+  {
+   "name": "Olive_Kids_Mermaids_Pack_n_Snack_Backpack",
+   "dmed_s": 0.033419970590571696
+  },
+  {
+   "name": "Nickelodeon_Teenage_Mutant_Ninja_Turtles_Leonardo",
+   "dmed_s": 0.06732762722117153
+  },
+  {
+   "name": "LADYBUG_BEAD",
+   "dmed_s": 0.042005361277494865
+  },
+  {
+   "name": "Colton_Wntr_Chukka_y4jO0I8JQFW",
+   "dmed_s": 0.03653098873888295
+  },
+  {
+   "name": "Ecoforms_Plant_Saucer_S14NATURAL",
+   "dmed_s": 0.07335682258412815
+  },
+  {
+   "name": "Perricone_MD_No_Foundation_Foundation_No_1",
+   "dmed_s": 0.018904255207217932
+  },
+  {
+   "name": "Thomas_Friends_Wooden_Railway_Deluxe_Track_Accessory_Pack",
+   "dmed_s": 0.027788673357473176
+  },
+  {
+   "name": "Pokmon_Y_Nintendo_3DS_Game",
+   "dmed_s": 0.020721340174869533
+  },
+  {
+   "name": "Just_For_Men_Mustache_Beard_Brushin_Hair_Color_Gel_MediumDark_Brown_M40",
+   "dmed_s": 0.016533308272201536
+  },
+  {
+   "name": "Little_Big_Planet_3_Plush_Edition",
+   "dmed_s": 0.03708089953448768
+  },
+  {
+   "name": "BUNNY_RACER",
+   "dmed_s": 0.034110767391005284
+  },
+  {
+   "name": "CONE_SORTING",
+   "dmed_s": 0.031140812622190768
+  },
+  {
+   "name": "Mens_Gold_Cup_ASV_Capetown_Penny_Loafer_in_Black_GkQBKqABeQN",
+   "dmed_s": 0.02520456628193843
+  },
+  {
+   "name": "REEF_ZENFUN",
+   "dmed_s": 0.01790424664412278
+  },
+  {
+   "name": "Avengers_Thor_PLlrpYniaeB",
+   "dmed_s": 0.03178545587435268
+  },
+  {
+   "name": "Poppin_File_Sorter_White",
+   "dmed_s": 0.026246830307330965
+  },
+  {
+   "name": "Timberland_Mens_Earthkeepers_Newmarket_6Inch_Cupsole_Boot",
+   "dmed_s": 0.04608270023749436
+  },
+  {
+   "name": "JarroSil_Activated_Silicon",
+   "dmed_s": 0.019289280644053414
+  },
+  {
+   "name": "Epson_LabelWorks_LC5WBN9_Tape_reel_labels_071_x_295_Roll_Black_on_White",
+   "dmed_s": 0.03660876560454032
+  },
+  {
+   "name": "Aroma_Stainless_Steel_Milk_Frother_2_Cup",
+   "dmed_s": 0.09366215748835788
+  },
+  {
+   "name": "Home_Fashions_Washcloth_Olive_Green",
+   "dmed_s": 0.035234849087291534
+  },
+  {
+   "name": "DPC_Thinsulate_Isolate_Gloves_Brown",
+   "dmed_s": 0.054791510497739566
+  },
+  {
+   "name": "Womens_Canvas_Bahama_in_White_UfZPHGQpvz0",
+   "dmed_s": 0.02904667302870699
+  },
+  {
+   "name": "Sorry_Sliders_Board_Game",
+   "dmed_s": 0.01629758221167993
+  },
+  {
+   "name": "Reebok_SH_PRIME_COURT_MID",
+   "dmed_s": 0.04185440824555832
+  },
+  {
+   "name": "Epson_273XL_Ink_Cartridge_Magenta",
+   "dmed_s": 0.025057056060534637
+  },
+  {
+   "name": "Markings_Letter_Holder",
+   "dmed_s": 0.09938441511614424
+  },
+  {
+   "name": "Threshold_Salad_Plate_Square_Rim_Porcelain",
+   "dmed_s": 0.020031250707669812
+  },
+  {
+   "name": "GEOMETRIC_SORTING_BOARD",
+   "dmed_s": 0.025790085558389277
+  },
+  {
+   "name": "Hasbro_Life_Board_Game",
+   "dmed_s": 0.027177107448949217
+  },
+  {
+   "name": "Whey_Protein_Chocolate_12_Packets",
+   "dmed_s": 0.04381294229983945
+  },
+  {
+   "name": "Cole_Hardware_Dishtowel_Red",
+   "dmed_s": 0.04047716396984635
+  },
+  {
+   "name": "Canon_Pixma_Ink_Cartridge_8_Red",
+   "dmed_s": 0.03452223166766695
+  },
+  {
+   "name": "SNAIL_MEASURING_TAPE",
+   "dmed_s": 0.04724652362775815
+  },
+  {
+   "name": "Asus_Sabertooth_990FX_20_Motherboard_ATX_Socket_AM3",
+   "dmed_s": 0.018358605688285193
+  },
+  {
+   "name": "Hyaluronic_Acid",
+   "dmed_s": 0.029099140458012568
+  },
+  {
+   "name": "Transformers_Age_of_Extinction_Mega_1Step_Bumblebee_Figure",
+   "dmed_s": 0.042638875057144754
+  },
+  {
+   "name": "Cole_Hardware_Antislip_Surfacing_White_2_x_60",
+   "dmed_s": 0.04672694051518757
+  },
+  {
+   "name": "Mens_Billfish_Ultra_Lite_Boat_Shoe_in_Dark_Brown_Blue_c6zDZTtRJr6",
+   "dmed_s": 0.033114392161337755
+  },
+  {
+   "name": "LEGO_Duplo_Build_and_Play_Box_4629",
+   "dmed_s": 0.0480593242782335
+  },
+  {
+   "name": "Polar_Herring_Fillets_Smoked_Peppered_705_oz_total",
+   "dmed_s": 0.09906177392474905
+  },
+  {
+   "name": "Grand_Prix",
+   "dmed_s": 0.029163690391556276
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+pose-noise control | n=30 sigmas=[0.0, 90.0, 180.0] | cuda
+preload done
+sigma=0.0   dmed_s(med obj)=0.0444 (mean 0.0508)
+sigma=90.0  dmed_s(med obj)=0.0423 (mean 0.0507)
+sigma=180.0 dmed_s(med obj)=0.0434 (mean 0.0506)

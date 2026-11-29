@@ -60,7 +60,7 @@ global branch come from `d8_mean_pool_model.pt`, which the per-ray training init
 - torch 2.1.2+cu121, torchvision, numpy, Pillow, scipy, matplotlib
 - For the full data-distillation pipeline only: gaussian-opacity-fields (GOF), 3DGS, COLMAP
 
-The exact environment used for the paper is `/root/private_data/miniconda3/envs/e0`.
+The original experiments used the conda environment `e0`.
 
 ## Data preparation
 
@@ -86,7 +86,7 @@ objects of the validation / held-out test splits.
 
 **Discriminative branch.**
 ```
-python d8_train_full.py            # train D8 → d8_mean_pool/model.pt
+python d8_train_full.py --fusion mean_pool  # train the D8 checkpoint used in the paper → d8_mean_pool/model.pt
 python d8_infer.py --fusion mean_pool   # write val/test .npy predictions
 # then evaluate with the d6/d7 metric scripts (soft-depth, Chamfer)
 ```
@@ -156,6 +156,12 @@ $1.5$ ms; M2 (50-step DDIM sample) $19.5$ ms.
 > `d8_mean_pool_v2_model.pt`, `rw_dist_v8_model.pt`, `rw_dist_v1_model.pt`) are available in
 > the [v1.1.0 release](https://github.com/102324988/LSOP_code_release/releases/tag/v1.1.0)
 > (one asset per model; the code and the numbers above are final).
+
+## Supplementary reproduction artifacts
+
+The release includes the exact GSO object split, the frozen D8 deployment
+scripts for Table 5, and archived experiment outputs. See the
+[reproduction commands and result descriptions](results/README.md).
 
 ## License
 

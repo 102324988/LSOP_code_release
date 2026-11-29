@@ -1,0 +1,43 @@
+d8k2 | K=2 | train=819 val=90 test=90 | cuda
+train preload done (819 objects, K=2)
+epoch  1 loss=0.01239 val dmed_s=0.0736
+epoch  2 loss=0.00953 val dmed_s=0.0842
+epoch  3 loss=0.00918 val dmed_s=0.0760
+epoch  4 loss=0.00868 val dmed_s=0.0540
+epoch  5 loss=0.00852 val dmed_s=0.0550
+epoch  6 loss=0.00831 val dmed_s=0.0570
+epoch  7 loss=0.00813 val dmed_s=0.0553
+epoch  8 loss=0.00792 val dmed_s=0.0568
+epoch  9 loss=0.00779 val dmed_s=0.0537
+epoch 10 loss=0.00775 val dmed_s=0.0516
+epoch 11 loss=0.00768 val dmed_s=0.0498
+epoch 12 loss=0.00769 val dmed_s=0.0522
+epoch 13 loss=0.00764 val dmed_s=0.0495
+epoch 14 loss=0.00762 val dmed_s=0.0544
+epoch 15 loss=0.00763 val dmed_s=0.0501
+epoch 16 loss=0.00756 val dmed_s=0.0486
+epoch 17 loss=0.00750 val dmed_s=0.0499
+epoch 18 loss=0.00748 val dmed_s=0.0483
+epoch 19 loss=0.00743 val dmed_s=0.0487
+epoch 20 loss=0.00736 val dmed_s=0.0487
+epoch 21 loss=0.00728 val dmed_s=0.0524
+epoch 22 loss=0.00721 val dmed_s=0.0492
+epoch 23 loss=0.00717 val dmed_s=0.0494
+epoch 24 loss=0.00708 val dmed_s=0.0491
+epoch 25 loss=0.00712 val dmed_s=0.0521
+epoch 26 loss=0.00705 val dmed_s=0.0461
+epoch 27 loss=0.00704 val dmed_s=0.0480
+epoch 28 loss=0.00703 val dmed_s=0.0460
+epoch 29 loss=0.00697 val dmed_s=0.0459
+epoch 30 loss=0.00692 val dmed_s=0.0423
+epoch 31 loss=0.00686 val dmed_s=0.0403
+epoch 32 loss=0.00693 val dmed_s=0.0451
+epoch 33 loss=0.00685 val dmed_s=0.0416
+epoch 34 loss=0.00682 val dmed_s=0.0465
+epoch 35 loss=0.00678 val dmed_s=0.0433
+epoch 36 loss=0.00674 val dmed_s=0.0424
+epoch 37 loss=0.00671 val dmed_s=0.0484
+epoch 38 loss=0.00672 val dmed_s=0.0415
+epoch 39 loss=0.00667 val dmed_s=0.0469
+epoch 40 loss=0.00664 val dmed_s=0.0430
+FINAL val=0.0430 (mean 0.0512) test=0.0419 (mean 0.0522) -> /root/e0lab/e0/d8_mean_pool_v2/

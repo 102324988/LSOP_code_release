@@ -1,0 +1,8 @@
+image-roll pose-noise proxy | n=60 rolls=[0.0, 2.0, 4.0, 6.0, 8.0] | cuda
+profiles preloaded
+views preloaded (raw PIL)
+roll=0.0  deg  dmed_s(med obj)=0.0384 (mean 0.0484)
+roll=2.0  deg  dmed_s(med obj)=0.0383 (mean 0.0482)
+roll=4.0  deg  dmed_s(med obj)=0.0382 (mean 0.0485)
+roll=6.0  deg  dmed_s(med obj)=0.0386 (mean 0.0488)
+roll=8.0  deg  dmed_s(med obj)=0.0378 (mean 0.0491)
