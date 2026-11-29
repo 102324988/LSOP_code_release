@@ -1,0 +1,24 @@
+{
+  "m2_latent_diff": {
+    "n_training_objects": 819,
+    "n_latent_dimensions": 1024,
+    "replicates_with_noise": 8,
+    "noise_std": 0.5,
+    "mean_between_object_variance": 0.003700334530616493,
+    "expected_mean_added_variance": 0.2222222222222222,
+    "mean_variance_of_archived_augmented_latents": 0.2260520511027893,
+    "nominal_between_object_variance_fraction": 0.01637877414190515,
+    "empirical_variance_ratio": 0.016369391529802553
+  },
+  "m3a_cond": {
+    "n_training_objects": 819,
+    "n_latent_dimensions": 1024,
+    "replicates_with_noise": 8,
+    "noise_std": 0.5,
+    "mean_between_object_variance": 0.0037003345277742718,
+    "expected_mean_added_variance": 0.2222222222222222,
+    "mean_variance_of_archived_augmented_latents": 0.22613136009973075,
+    "nominal_between_object_variance_fraction": 0.01637877412953069,
+    "empirical_variance_ratio": 0.01636365042930053
+  }
+}

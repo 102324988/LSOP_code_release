@@ -20,9 +20,6 @@ import numpy as np
 import torch
 from scipy.spatial import cKDTree
 
-import matplotlib
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 
 from m1_train_vae import (D4, N_PHI, N_THETA, N_BINS, VAE, ray_encodings)
 from m2_train import TimeMLP, get_beta_schedule
@@ -114,6 +111,10 @@ def ddim_sample(den, alpha_bar, n, dim_g, steps=DDIM_STEPS, target="x0",
 
 
 def main():
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--m2", default="m2_latent_diff",

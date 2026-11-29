@@ -1,19 +1,10 @@
 # Learning Spherical Occupancy Profiles for Multi-View 3D Reconstruction and Generation
 
-Code and trained model checkpoints for the paper (arXiv:2608.23206).
+Code and trained model checkpoints for the [public arXiv v3 paper](https://arxiv.org/abs/2608.23206v3).
 
-We study **spherical occupancy profiles (SOPs)** — the ray-wise occupancy probability
-profiles $$P(r) = T(r)\,o(r)$$ distilled from multi-view 3D Gaussian reconstructions — as a
-unified intermediate representation for both *discriminative* and *generative* 3D
-reconstruction from images.
+Spherical occupancy profiles (SOPs) encode per-ray stopping masses distilled from fitted Gaussian opacity fields. The learned heads use unit-peak targets. D8 and M3b predict profiles from multiple images. A profile VAE (M1) and latent diffusion models (M2 and M3a) sample profile fields.
 
-- **Discriminative**: a per-ray decoder injects global view-averaged and ray-specific image
-  evidence into a FiLM-conditioned profile head (models **D8**, **M3b**), reaching median
-  soft-depth error $$0.035$$ on an independent 90-object test split of Google Scanned Objects.
-- **Generative**: a profile VAE (**M1**) plus a latent diffusion model (**M2**) supports
-  unconditional sampling on the reconstruction manifold, and an image-conditioned variant
-  (**M3a**) performs multi-solution reconstruction whose spread is quantifiable and tunable via
-  classifier-free guidance.
+On 90 held-out GSO objects, D8 and M3b gamma=1.5 reach median teacher-relative normalized depth errors of 0.0384 and 0.0351. In the independent scan audit, D8 has lower Chamfer under both recorded support rules. The matched frozen-encoder experiment compares one depth, three layers, and a 96-bin profile. The archived unconditional samples have low scan coverage. See the [revision audits](results/audits/README.md) for the per-object results, corrected camera export and candidate grouping, and instructions.
 
 ## Repository layout
 
@@ -48,8 +39,8 @@ sop-release/
 | `m1_vae_dg1024_b1e-4_aux0.1_model.pt` | M1, auxiliary-loss variant (ablation) | — |
 | `m1_vae_dg2048_b1e-4_model.pt` | M1, decoder global dim 2048 (ablation) | — |
 | `m2_latent_diff_denoiser.pt` | M2, unconditioned latent diffusion | — |
-| `m3a_cond_dd0_denoiser.pt` | M3a, image-conditioned diffusion (main, cond-drop 0.1) | val dmed_s ≈ 0.0498 |
-| `m3a_cond_denoiser.pt` | M3a, earlier run (comparison) | — |
+| `m3a_cond_dd0_denoiser.pt` | M3a, zero condition dropout | separate archived run |
+| `m3a_cond_denoiser.pt` | M3a, 10% condition dropout | checkpoint used for the original-image CFG and reranking audit |
 
 The `head.pt` files contain only the ray-conditioned head (2.2M params); the shared encoder and
 global branch come from `d8_mean_pool_model.pt`, which the per-ray training initializes from.
@@ -67,12 +58,13 @@ The original experiments used the conda environment `e0`.
 The corpus is a 999-object subset of [Google Scanned Objects](https://app.gazebosim.org/GoogleResearch/fuel/collections/Google-Scanned-Objects)
 with 48 turntable views per object (819/90/90 train/val/test split, seed 42).
 
-1. **Render** turntable views with `render_turntable.py` (8 input views at evaluation: frames
-   0, 6, …, 42; 48 views for the volume stage).
+1. **Render** turntable views with `render_turntable.py` or `gso_render_batch.py` (evaluation
+   frames 0, 6, …, 42; 48 views for the volume stage). New poses use equal pixel focal
+   lengths. The archived checkpoints use teachers fitted with the historical export.
 2. **Volume stage** — train a GOF field per object and distill per-ray occupancy profiles
    (see `build_opacity_grid.py` and the `gso_d4` layout below).
 3. Training scripts load per-object GT profiles from
-   `output/gso_d4/<object>/profiles.npy`, `coverage.npy`, `depth_peak.npy`
+   `output/gso_d4/<object>/profiles/`, including `profiles.npy`, `coverage.npy` and `depth_peak.npy`
    (`load_object` in `m1_train_vae.py`).
 
 > **Path note.** `ROOT` is hardcoded to `/root/e0lab/e0` in the training/inference scripts.
@@ -105,7 +97,8 @@ python m1_infer.py                 # → val/test profile-field predictions
 python m2_train.py                 # latent diffusion on frozen VAE latents
 python m2_gen.py                   # unconditional sampling (DDIM 50 steps)
 python m3a_train_cond.py           # image-conditioned diffusion (cond-drop 0.1)
-python m3a_gen_cond.py             # conditional sampling / best-of-N / CFG sweep
+python m3a_gen_cond.py             # conditional sampling
+python m3a_cfg.py                  # reference-scored CFG sweep with object-wise grouping
 ```
 
 Detailed argument options are available via each script's `--help`. Hyper-parameters follow the
@@ -123,7 +116,6 @@ lr 3e-4, batch 16, cosine to 5%, grad-clip 1.0; M1: 60 epochs, β=1e-4, 5-epoch 
 | M3b v2 γ=1.5 | 0.0354 | 0.0351 | FWHM 1.33 |
 | M3b v2 γ=2 | 0.0348 | 0.0356 | FWHM 1.00 |
 | M1 (VAE recon.) | 0.0419 | — | latent faithful |
-| M3a best-of-8 (CFG 8) | 0.0337 | — | matches D8 |
 
 ## Additional experiments (Pattern Recognition review revision)
 
@@ -149,8 +141,8 @@ Key numbers:
 | Ray-wise (RayDF-style) | 1 | 0.0455 | 0.0422 |
 
 Center robustness: $\mathrm{dmed_s}$ stays within $0.0338\to0.0373$ up to $\Delta x = 9$ px
-($18.7\%$ radius). Inference: D8 $2.2$ ms / $165$ MB; M3b $4.8$ ms / $474$ MB; M1 (VAE recon)
-$1.5$ ms; M2 (50-step DDIM sample) $19.5$ ms.
+($18.7\%$ radius). Recorded GPU time: D8 $2.2$ ms / $165$ MB; M3b $4.85$ ms / $474$ MB
+with a separate $2.38$ ms per-object CPU grid step; M1 $1.5$ ms and M2 $19.5$ ms.
 
 > **Checkpoints for the view-scaling / ray-wise models** (`d8_mean_pool_v1_model.pt`,
 > `d8_mean_pool_v2_model.pt`, `rw_dist_v8_model.pt`, `rw_dist_v1_model.pt`) are available in
@@ -161,7 +153,7 @@ $1.5$ ms; M2 (50-step DDIM sample) $19.5$ ms.
 
 The release includes the exact GSO object split, the frozen D8 deployment
 scripts for Table 5, and archived experiment outputs. See the
-[reproduction commands and result descriptions](results/README.md).
+[reproduction commands and result descriptions](results/README.md). The [revision audits](results/audits/README.md) include commands for the new evaluations and a Python-only summary of the archived results.
 
 ## License
 

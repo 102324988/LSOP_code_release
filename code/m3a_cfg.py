@@ -119,16 +119,19 @@ def main():
     for w in ws:
         z_white = ddim_sample_cfg(den, alpha_bar, CN, dim_g, w, 50, device)
         z = (z_white.cpu().numpy() * z_std + z_mean).astype(np.float32)
-        with torch.no_grad():
-            pred = torch.sigmoid(model.decode(torch.from_numpy(z).to(device),
-                                              ray_pe)).cpu().numpy()
-        pred = pred.reshape(args.N, len(names), 8192, 96)
+        # Conditions were repeated consecutively per object. Decode one
+        # object's candidates at a time to bound peak decoder memory.
+        object_latents = z.reshape(len(names), args.N, dim_g)
         best, avg = [], []
-        for j, n in enumerate(names):
-            sh, cov, peak, rmax = gt[n]
-            dj = [dmed_of(pred[k, j], cov, peak, rmax) for k in range(args.N)]
+        for name, latents in zip(names, object_latents):
+            _, cov, peak, rmax = gt[name]
+            with torch.no_grad():
+                samples = torch.sigmoid(model.decode(
+                    torch.from_numpy(latents).to(device), ray_pe,
+                )).cpu().numpy()
+            dj = [dmed_of(sample, cov, peak, rmax) for sample in samples]
             best.append(float(np.min(dj)))
-            avg.append(dmed_of(pred[:, j].mean(0), cov, peak, rmax))
+            avg.append(dmed_of(samples.mean(0), cov, peak, rmax))
         results["w=%.1f" % w] = {
             "best_of_N_med": float(np.median(best)),
             "avg_profile_med": float(np.median(avg)),

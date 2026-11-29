@@ -1,5 +1,7 @@
 # Supplementary reproduction material
 
+The [revision audit suite](audits/README.md) contains the original-image candidate evaluation, independent scan checks, and matched representation results.
+
 The [GSO split manifest](../data/gso_split_seed42.json) preserves the object
 IDs and order from the archived D8 mean-pool training metadata (819/90/90).
 The main checkpoint is `weights/d8_mean_pool_model.pt`. The four view-count
@@ -28,8 +30,9 @@ python code/d8_roll.py --n 60 --rolls 0 2 4 6 8
 - `revision/` contains the center-shift and L20 timing outputs (Tables 2–3)
   and the four view-count and ray-wise training logs (Table 4).
 - `generative/` contains the CFG selection sweep and the 90-object spread
-  experiment (Tables 7–8). They are separate runs. Best-of-eight selects
-  against a reference profile.
+  experiment (Tables 7–8). They are separate runs. The legacy CFG sweep is
+  retained for provenance. The original evaluator mixed the object and
+  sample axes, so that file cannot establish object-conditioned performance.
 - `dtu/` contains the DTU front-end outputs. `cloud2gt_p50` is the median
   distance from the reconstructed points to the reference scan.
   `chamfer_mean` averages the mean nearest-neighbor distances in both directions.

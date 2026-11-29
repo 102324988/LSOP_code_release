@@ -110,7 +110,7 @@ def _render_impl(name, glb, out_dir, img_dir, cfg, t0):
     renderer = _worker_renderer
 
     fy = (cfg["height"] / 2.0) / np.tan(yfov / 2.0)
-    fx = fy * aspect
+    fx = fy  # PerspectiveCamera sets equal pixel focal lengths.
     cx, cy = cfg["width"] / 2.0, cfg["height"] / 2.0
 
     os.makedirs(img_dir, exist_ok=True)

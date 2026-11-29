@@ -81,7 +81,7 @@ def main():
     renderer = pyrender.OffscreenRenderer(args.width, args.height)
 
     fy = (args.height / 2.0) / np.tan(yfov / 2.0)
-    fx = fy * aspect
+    fx = fy  # PerspectiveCamera sets equal pixel focal lengths.
     cx, cy = args.width / 2.0, args.height / 2.0
 
     views = []
