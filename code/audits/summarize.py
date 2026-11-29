@@ -31,6 +31,15 @@ def main():
             print(model, len(observations), f'Chamfer {median(row["chamfer"] for row in observations):.5f}',
                   f'F1 {median(row["f1_at_0.02"] for row in observations):.5f}')
 
+    print("\nCanonical teacher-cloud Chamfer")
+    corrected = load("teacher_cloud_unit_correction")
+    for split, fold in corrected.items():
+        require(fold["n"] == 90 and fold["legacy_cloud_max_reconstruction_error"] < 1e-5, split)
+        for model in fold["medians"]:
+            model_rows = [row[model] for row in fold["per_object"].values()]
+            value = median(r["chamfer_corrected"] for r in model_rows if r["chamfer_corrected"] is not None)
+            print(f"{split} {model}: {value:.5f}")
+
     print("\nCandidate ranking using original images")
     ranking = load("image_reranking_all_originals")
     for split, result in ranking.items():

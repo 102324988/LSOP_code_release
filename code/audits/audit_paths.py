@@ -1,4 +1,5 @@
 """Input layout shared by the revision audit entry points."""
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -9,6 +10,14 @@ HERE = Path(os.environ.get("LSOP_AUDIT_OUTPUT", Path.cwd() / "audit_outputs"))
 RESULTS = REPO / "results" / "audits"
 TEST_MESHES = Path(os.environ.get("LSOP_GSO_TEST_MESHES", HERE / "meshes_test"))
 TRAIN_MESHES = Path(os.environ.get("LSOP_GSO_TRAIN_MESHES", HERE / "meshes_train"))
+
+
+def sha256_file(path):
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1 << 20), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
 
 
 def read_json(path):

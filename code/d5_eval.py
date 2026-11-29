@@ -13,8 +13,9 @@ import sys
 import numpy as np
 from scipy.spatial import cKDTree
 
+from d5_pack import teacher_peak_cloud
+
 ROOT = "/root/e0lab/e0"
-D5 = os.path.join(ROOT, "output", "gso_d5")
 N_PHI, N_THETA, N_BINS = 128, 64, 96
 
 
@@ -42,7 +43,7 @@ def main():
         rmax = float(json.load(open(os.path.join(pd, "meta.json")))["rmax"])
         cov = np.load(os.path.join(pd, "coverage.npy"))
         peak = np.load(os.path.join(pd, "depth_peak.npy")).astype(np.float32)
-        gt = np.load(os.path.join(D5, name, "surf_points.npy")).astype(np.float32)
+        gt = teacher_peak_cloud(peak, cov, dirs)
         r = pred * rmax  # normalized depth -> absolute radius
         keep = (cov >= cov_floor) & (r >= 0.02) & (r < rmax)
         pc = (r[keep, None] * dirs[keep]).astype(np.float32)

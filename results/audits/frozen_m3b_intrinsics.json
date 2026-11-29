@@ -1,0 +1,1679 @@
+{
+  "val": {
+    "n": 90,
+    "provenance": {
+      "archive_original": 10,
+      "server_original": 80,
+      "rerendered": 0
+    },
+    "checkpoint": "m3b_v2_gamma1.5_head.pt",
+    "median_per_object_profile_mae_to_archive": 0.014147639274597168,
+    "max_per_object_profile_mae_to_archive": 0.0258809681981802,
+    "summary": {
+      "teacher_depth": {
+        "historical_median": 0.03640128672122955,
+        "square_pixel_median": 0.03685098886489868,
+        "median_paired_delta": 2.098269760608673e-05,
+        "ci95": [
+          -0.00013647601008415222,
+          0.0001971423625946045
+        ]
+      }
+    },
+    "per_object": {
+      "My_Little_Pony_Princess_Celestia": {
+        "historical": {
+          "teacher_depth": 0.03638927638530731
+        },
+        "square_pixel": {
+          "teacher_depth": 0.035741500556468964
+        }
+      },
+      "Nordic_Ware_Original_Bundt_Pan": {
+        "historical": {
+          "teacher_depth": 0.11322774738073349
+        },
+        "square_pixel": {
+          "teacher_depth": 0.11203726381063461
+        }
+      },
+      "Perricone_MD_AcylGlutathione_Eye_Lid_Serum": {
+        "historical": {
+          "teacher_depth": 0.055569782853126526
+        },
+        "square_pixel": {
+          "teacher_depth": 0.05545320361852646
+        }
+      },
+      "RESCUE_CREW": {
+        "historical": {
+          "teacher_depth": 0.0743177980184555
+        },
+        "square_pixel": {
+          "teacher_depth": 0.07587401568889618
+        }
+      },
+      "Toysmith_Windem_Up_Flippin_Animals_Dog": {
+        "historical": {
+          "teacher_depth": 0.07577710598707199
+        },
+        "square_pixel": {
+          "teacher_depth": 0.07685256004333496
+        }
+      },
+      "Hasbro_Cranium_Performance_and_Acting_Game": {
+        "historical": {
+          "teacher_depth": 0.03225168585777283
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03341659903526306
+        }
+      },
+      "Asus_Sabertooth_Z97_MARK_1_Motherboard_ATX_LGA1150_Socket": {
+        "historical": {
+          "teacher_depth": 0.03196864202618599
+        },
+        "square_pixel": {
+          "teacher_depth": 0.032136838883161545
+        }
+      },
+      "Olive_Kids_Game_On_Munch_n_Lunch": {
+        "historical": {
+          "teacher_depth": 0.0513448640704155
+        },
+        "square_pixel": {
+          "teacher_depth": 0.05304335430264473
+        }
+      },
+      "Perricone_MD_Hypoallergenic_Firming_Eye_Cream_05_oz": {
+        "historical": {
+          "teacher_depth": 0.04351350665092468
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04372403025627136
+        }
+      },
+      "Top_Paw_Dog_Bowl_Blue_Paw_Bone_Ceramic_25_fl_oz_total": {
+        "historical": {
+          "teacher_depth": 0.0884949192404747
+        },
+        "square_pixel": {
+          "teacher_depth": 0.08847329020500183
+        }
+      },
+      "Perricone_MD_Neuropeptide_Firming_Moisturizer": {
+        "historical": {
+          "teacher_depth": 0.057011716067790985
+        },
+        "square_pixel": {
+          "teacher_depth": 0.05614805221557617
+        }
+      },
+      "Epson_DURABrite_Ultra_786_Black_Ink_Cartridge_T786120S": {
+        "historical": {
+          "teacher_depth": 0.042701222002506256
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04277303069829941
+        }
+      },
+      "OXO_Cookie_Spatula": {
+        "historical": {
+          "teacher_depth": 0.11971308290958405
+        },
+        "square_pixel": {
+          "teacher_depth": 0.11626215279102325
+        }
+      },
+      "Reebok_KAMIKAZE_II_MID": {
+        "historical": {
+          "teacher_depth": 0.026687219738960266
+        },
+        "square_pixel": {
+          "teacher_depth": 0.026568684726953506
+        }
+      },
+      "Santa_Cruz_Mens_vnbiTDDt5xH": {
+        "historical": {
+          "teacher_depth": 0.028271831572055817
+        },
+        "square_pixel": {
+          "teacher_depth": 0.02755735069513321
+        }
+      },
+      "Neat_Solutions_Character_Bib_2_pack": {
+        "historical": {
+          "teacher_depth": 0.0490211546421051
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04661431908607483
+        }
+      },
+      "Perricone_MD_AcylGlutathione_Deep_Crease_Serum": {
+        "historical": {
+          "teacher_depth": 0.03482314944267273
+        },
+        "square_pixel": {
+          "teacher_depth": 0.038477957248687744
+        }
+      },
+      "Mastic_Gum": {
+        "historical": {
+          "teacher_depth": 0.019298970699310303
+        },
+        "square_pixel": {
+          "teacher_depth": 0.01960599422454834
+        }
+      },
+      "ALPHABET_AZ_GRADIENT_WQb1ufEycSj": {
+        "historical": {
+          "teacher_depth": 0.045647382736206055
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04573628306388855
+        }
+      },
+      "Reebok_BREAKPOINT_MID": {
+        "historical": {
+          "teacher_depth": 0.028848247602581978
+        },
+        "square_pixel": {
+          "teacher_depth": 0.028627069666981697
+        }
+      },
+      "Mens_Santa_Cruz_Thong_in_Chocolate_lvxYW7lek6B": {
+        "historical": {
+          "teacher_depth": 0.03081187605857849
+        },
+        "square_pixel": {
+          "teacher_depth": 0.031989023089408875
+        }
+      },
+      "Office_Depot_HP_932XL_Ink_Cartridge_Black_CN053A": {
+        "historical": {
+          "teacher_depth": 0.021199248731136322
+        },
+        "square_pixel": {
+          "teacher_depth": 0.021091237664222717
+        }
+      },
+      "Nightmare_Before_Christmas_Collectors_Edition_Operation": {
+        "historical": {
+          "teacher_depth": 0.013886585831642151
+        },
+        "square_pixel": {
+          "teacher_depth": 0.01377364993095398
+        }
+      },
+      "Jansport_School_Backpack_Blue_Streak": {
+        "historical": {
+          "teacher_depth": 0.04473133385181427
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04928339272737503
+        }
+      },
+      "Big_Dot_Pink_Pencil_Case": {
+        "historical": {
+          "teacher_depth": 0.054255492985248566
+        },
+        "square_pixel": {
+          "teacher_depth": 0.05533883348107338
+        }
+      },
+      "BAKING_UTENSILS": {
+        "historical": {
+          "teacher_depth": 0.08245421200990677
+        },
+        "square_pixel": {
+          "teacher_depth": 0.07863153517246246
+        }
+      },
+      "Womens_Canvas_Bahama_in_White_4UyOhP6rYGO": {
+        "historical": {
+          "teacher_depth": 0.03200521320104599
+        },
+        "square_pixel": {
+          "teacher_depth": 0.032176729291677475
+        }
+      },
+      "F10_TRX_FG_ssscuo9tGxb": {
+        "historical": {
+          "teacher_depth": 0.045111335813999176
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04482755810022354
+        }
+      },
+      "FYW_DIVISION": {
+        "historical": {
+          "teacher_depth": 0.022560536861419678
+        },
+        "square_pixel": {
+          "teacher_depth": 0.022338788956403732
+        }
+      },
+      "InterDesign_Over_Door": {
+        "historical": {
+          "teacher_depth": 0.03069377690553665
+        },
+        "square_pixel": {
+          "teacher_depth": 0.030683666467666626
+        }
+      },
+      "HyperX_Cloud_II_Headset_Gun_Metal": {
+        "historical": {
+          "teacher_depth": 0.04087977111339569
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04097750782966614
+        }
+      },
+      "Toys_R_Us_Treat_Dispenser_Smart_Puzzle_Foobler": {
+        "historical": {
+          "teacher_depth": 0.12622682750225067
+        },
+        "square_pixel": {
+          "teacher_depth": 0.12259028851985931
+        }
+      },
+      "FIRE_TRUCK": {
+        "historical": {
+          "teacher_depth": 0.03630363196134567
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03522196412086487
+        }
+      },
+      "45oz_RAMEKIN_ASST_DEEP_COLORS": {
+        "historical": {
+          "teacher_depth": 0.19769960641860962
+        },
+        "square_pixel": {
+          "teacher_depth": 0.1980801224708557
+        }
+      },
+      "Crazy_Shadow_2_oW4Jd10HFFr": {
+        "historical": {
+          "teacher_depth": 0.0295309666544199
+        },
+        "square_pixel": {
+          "teacher_depth": 0.029174622148275375
+        }
+      },
+      "JarroDophilusFOS_Value_Size": {
+        "historical": {
+          "teacher_depth": 0.041260771453380585
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04326114058494568
+        }
+      },
+      "Mist_Wipe_Warmer": {
+        "historical": {
+          "teacher_depth": 0.022610947489738464
+        },
+        "square_pixel": {
+          "teacher_depth": 0.02310122549533844
+        }
+      },
+      "Womens_Bluefish_2Eye_Boat_Shoe_in_Linen_Oat": {
+        "historical": {
+          "teacher_depth": 0.037425264716148376
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03703203797340393
+        }
+      },
+      "Ecoforms_Plant_Bowl_Atlas_Low": {
+        "historical": {
+          "teacher_depth": 0.03572333604097366
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03709772229194641
+        }
+      },
+      "Sienna_Brown_Croc_Tieks_Patent_Leather_Crocodile_Print_Ballet_Flats": {
+        "historical": {
+          "teacher_depth": 0.031186025589704514
+        },
+        "square_pixel": {
+          "teacher_depth": 0.030939362943172455
+        }
+      },
+      "Weston_No_22_Cajun_Jerky_Tonic_12_fl_oz_nLj64ZnGwDh": {
+        "historical": {
+          "teacher_depth": 0.03523010388016701
+        },
+        "square_pixel": {
+          "teacher_depth": 0.034826554358005524
+        }
+      },
+      "Nescafe_16Count_Dolce_Gusto_Cappuccino_Capsules": {
+        "historical": {
+          "teacher_depth": 0.036413297057151794
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03595304489135742
+        }
+      },
+      "Office_Depot_Canon_CLI_8CMY_Remanufactured_Ink_Cartridges_Color_Cyan_Magenta_Yellow_3_count": {
+        "historical": {
+          "teacher_depth": 0.026028886437416077
+        },
+        "square_pixel": {
+          "teacher_depth": 0.026044398546218872
+        }
+      },
+      "Olive_Kids_Game_On_Lunch_Box": {
+        "historical": {
+          "teacher_depth": 0.024461165070533752
+        },
+        "square_pixel": {
+          "teacher_depth": 0.024816446006298065
+        }
+      },
+      "Thomas_Friends_Wooden_Railway_Ascending_Track_Riser_Pack": {
+        "historical": {
+          "teacher_depth": 0.02544514834880829
+        },
+        "square_pixel": {
+          "teacher_depth": 0.02555076777935028
+        }
+      },
+      "Crayola_Model_Magic_Modeling_Material_White_3_oz": {
+        "historical": {
+          "teacher_depth": 0.05050618574023247
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04815233498811722
+        }
+      },
+      "Pokémon_Omega_Ruby_Alpha_Sapphire_Dual_Pack_Nintendo_3DS": {
+        "historical": {
+          "teacher_depth": 0.021922018378973007
+        },
+        "square_pixel": {
+          "teacher_depth": 0.02178843691945076
+        }
+      },
+      "Perricone_MD_Health_Weight_Management_Supplements": {
+        "historical": {
+          "teacher_depth": 0.021123498678207397
+        },
+        "square_pixel": {
+          "teacher_depth": 0.02090035378932953
+        }
+      },
+      "Olive_Kids_Mermaids_Pack_n_Snack_Backpack": {
+        "historical": {
+          "teacher_depth": 0.03809674084186554
+        },
+        "square_pixel": {
+          "teacher_depth": 0.0391993373632431
+        }
+      },
+      "Nickelodeon_Teenage_Mutant_Ninja_Turtles_Leonardo": {
+        "historical": {
+          "teacher_depth": 0.09989507496356964
+        },
+        "square_pixel": {
+          "teacher_depth": 0.1005101352930069
+        }
+      },
+      "LADYBUG_BEAD": {
+        "historical": {
+          "teacher_depth": 0.039724260568618774
+        },
+        "square_pixel": {
+          "teacher_depth": 0.039256803691387177
+        }
+      },
+      "Colton_Wntr_Chukka_y4jO0I8JQFW": {
+        "historical": {
+          "teacher_depth": 0.030893050134181976
+        },
+        "square_pixel": {
+          "teacher_depth": 0.030625291168689728
+        }
+      },
+      "Ecoforms_Plant_Saucer_S14NATURAL": {
+        "historical": {
+          "teacher_depth": 0.04943572357296944
+        },
+        "square_pixel": {
+          "teacher_depth": 0.0496792308986187
+        }
+      },
+      "Perricone_MD_No_Foundation_Foundation_No_1": {
+        "historical": {
+          "teacher_depth": 0.021644771099090576
+        },
+        "square_pixel": {
+          "teacher_depth": 0.022790104150772095
+        }
+      },
+      "Thomas_Friends_Wooden_Railway_Deluxe_Track_Accessory_Pack": {
+        "historical": {
+          "teacher_depth": 0.03735479339957237
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03802108392119408
+        }
+      },
+      "Pokmon_Y_Nintendo_3DS_Game": {
+        "historical": {
+          "teacher_depth": 0.01823253743350506
+        },
+        "square_pixel": {
+          "teacher_depth": 0.018481966108083725
+        }
+      },
+      "Just_For_Men_Mustache_Beard_Brushin_Hair_Color_Gel_MediumDark_Brown_M40": {
+        "historical": {
+          "teacher_depth": 0.019307315349578857
+        },
+        "square_pixel": {
+          "teacher_depth": 0.02033121883869171
+        }
+      },
+      "Little_Big_Planet_3_Plush_Edition": {
+        "historical": {
+          "teacher_depth": 0.04199172183871269
+        },
+        "square_pixel": {
+          "teacher_depth": 0.045223742723464966
+        }
+      },
+      "BUNNY_RACER": {
+        "historical": {
+          "teacher_depth": 0.04594247043132782
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04660630226135254
+        }
+      },
+      "CONE_SORTING": {
+        "historical": {
+          "teacher_depth": 0.07474973052740097
+        },
+        "square_pixel": {
+          "teacher_depth": 0.07725879549980164
+        }
+      },
+      "Mens_Gold_Cup_ASV_Capetown_Penny_Loafer_in_Black_GkQBKqABeQN": {
+        "historical": {
+          "teacher_depth": 0.03365336358547211
+        },
+        "square_pixel": {
+          "teacher_depth": 0.033679816871881485
+        }
+      },
+      "REEF_ZENFUN": {
+        "historical": {
+          "teacher_depth": 0.026782497763633728
+        },
+        "square_pixel": {
+          "teacher_depth": 0.02801668271422386
+        }
+      },
+      "Avengers_Thor_PLlrpYniaeB": {
+        "historical": {
+          "teacher_depth": 0.053633421659469604
+        },
+        "square_pixel": {
+          "teacher_depth": 0.053404346108436584
+        }
+      },
+      "Poppin_File_Sorter_White": {
+        "historical": {
+          "teacher_depth": 0.01734107732772827
+        },
+        "square_pixel": {
+          "teacher_depth": 0.017138078808784485
+        }
+      },
+      "Timberland_Mens_Earthkeepers_Newmarket_6Inch_Cupsole_Boot": {
+        "historical": {
+          "teacher_depth": 0.03538946434855461
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03406810760498047
+        }
+      },
+      "JarroSil_Activated_Silicon": {
+        "historical": {
+          "teacher_depth": 0.0315895602107048
+        },
+        "square_pixel": {
+          "teacher_depth": 0.031583309173583984
+        }
+      },
+      "Epson_LabelWorks_LC5WBN9_Tape_reel_labels_071_x_295_Roll_Black_on_White": {
+        "historical": {
+          "teacher_depth": 0.04688649624586105
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04736077040433884
+        }
+      },
+      "Aroma_Stainless_Steel_Milk_Frother_2_Cup": {
+        "historical": {
+          "teacher_depth": 0.08471554517745972
+        },
+        "square_pixel": {
+          "teacher_depth": 0.08489930629730225
+        }
+      },
+      "Home_Fashions_Washcloth_Olive_Green": {
+        "historical": {
+          "teacher_depth": 0.04159850627183914
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04133416712284088
+        }
+      },
+      "DPC_Thinsulate_Isolate_Gloves_Brown": {
+        "historical": {
+          "teacher_depth": 0.05209185183048248
+        },
+        "square_pixel": {
+          "teacher_depth": 0.05429457873106003
+        }
+      },
+      "Womens_Canvas_Bahama_in_White_UfZPHGQpvz0": {
+        "historical": {
+          "teacher_depth": 0.024751964956521988
+        },
+        "square_pixel": {
+          "teacher_depth": 0.02605338767170906
+        }
+      },
+      "Sorry_Sliders_Board_Game": {
+        "historical": {
+          "teacher_depth": 0.013767771422863007
+        },
+        "square_pixel": {
+          "teacher_depth": 0.013631295412778854
+        }
+      },
+      "Reebok_SH_PRIME_COURT_MID": {
+        "historical": {
+          "teacher_depth": 0.037399522960186005
+        },
+        "square_pixel": {
+          "teacher_depth": 0.037229038774967194
+        }
+      },
+      "Epson_273XL_Ink_Cartridge_Magenta": {
+        "historical": {
+          "teacher_depth": 0.04326339811086655
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04360838234424591
+        }
+      },
+      "Markings_Letter_Holder": {
+        "historical": {
+          "teacher_depth": 0.05648345500230789
+        },
+        "square_pixel": {
+          "teacher_depth": 0.05594787001609802
+        }
+      },
+      "Threshold_Salad_Plate_Square_Rim_Porcelain": {
+        "historical": {
+          "teacher_depth": 0.017479272559285164
+        },
+        "square_pixel": {
+          "teacher_depth": 0.017036259174346924
+        }
+      },
+      "GEOMETRIC_SORTING_BOARD": {
+        "historical": {
+          "teacher_depth": 0.03129857778549194
+        },
+        "square_pixel": {
+          "teacher_depth": 0.031790971755981445
+        }
+      },
+      "Hasbro_Life_Board_Game": {
+        "historical": {
+          "teacher_depth": 0.019270844757556915
+        },
+        "square_pixel": {
+          "teacher_depth": 0.018950924277305603
+        }
+      },
+      "Whey_Protein_Chocolate_12_Packets": {
+        "historical": {
+          "teacher_depth": 0.04211829602718353
+        },
+        "square_pixel": {
+          "teacher_depth": 0.041941896080970764
+        }
+      },
+      "Cole_Hardware_Dishtowel_Red": {
+        "historical": {
+          "teacher_depth": 0.03266911581158638
+        },
+        "square_pixel": {
+          "teacher_depth": 0.0321972593665123
+        }
+      },
+      "Canon_Pixma_Ink_Cartridge_8_Red": {
+        "historical": {
+          "teacher_depth": 0.03413745015859604
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03506911173462868
+        }
+      },
+      "SNAIL_MEASURING_TAPE": {
+        "historical": {
+          "teacher_depth": 0.03936758637428284
+        },
+        "square_pixel": {
+          "teacher_depth": 0.038727082312107086
+        }
+      },
+      "Asus_Sabertooth_990FX_20_Motherboard_ATX_Socket_AM3": {
+        "historical": {
+          "teacher_depth": 0.02337786555290222
+        },
+        "square_pixel": {
+          "teacher_depth": 0.023892343044281006
+        }
+      },
+      "Hyaluronic_Acid": {
+        "historical": {
+          "teacher_depth": 0.028989091515541077
+        },
+        "square_pixel": {
+          "teacher_depth": 0.029897116124629974
+        }
+      },
+      "Transformers_Age_of_Extinction_Mega_1Step_Bumblebee_Figure": {
+        "historical": {
+          "teacher_depth": 0.05390036851167679
+        },
+        "square_pixel": {
+          "teacher_depth": 0.05452032387256622
+        }
+      },
+      "Cole_Hardware_Antislip_Surfacing_White_2_x_60": {
+        "historical": {
+          "teacher_depth": 0.07475842535495758
+        },
+        "square_pixel": {
+          "teacher_depth": 0.07522953301668167
+        }
+      },
+      "Mens_Billfish_Ultra_Lite_Boat_Shoe_in_Dark_Brown_Blue_c6zDZTtRJr6": {
+        "historical": {
+          "teacher_depth": 0.03658345714211464
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03666993975639343
+        }
+      },
+      "LEGO_Duplo_Build_and_Play_Box_4629": {
+        "historical": {
+          "teacher_depth": 0.031411901116371155
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03095249831676483
+        }
+      },
+      "Polar_Herring_Fillets_Smoked_Peppered_705_oz_total": {
+        "historical": {
+          "teacher_depth": 0.07226210832595825
+        },
+        "square_pixel": {
+          "teacher_depth": 0.06880185008049011
+        }
+      },
+      "Grand_Prix": {
+        "historical": {
+          "teacher_depth": 0.03613630682229996
+        },
+        "square_pixel": {
+          "teacher_depth": 0.035771649330854416
+        }
+      }
+    }
+  },
+  "test": {
+    "n": 90,
+    "provenance": {
+      "archive_original": 16,
+      "server_original": 74,
+      "rerendered": 0
+    },
+    "checkpoint": "m3b_v2_gamma1.5_head.pt",
+    "median_per_object_profile_mae_to_archive": 0.013877117540687323,
+    "max_per_object_profile_mae_to_archive": 0.02348213456571102,
+    "summary": {
+      "teacher_depth": {
+        "historical_median": 0.03701412305235863,
+        "square_pixel_median": 0.0375569611787796,
+        "median_paired_delta": 3.716442734003067e-05,
+        "ci95": [
+          -8.904747664928436e-05,
+          0.00027896836400032043
+        ]
+      },
+      "scan_chamfer_teacher_support": {
+        "historical_median": 0.17501331963629524,
+        "square_pixel_median": 0.17938089816046193,
+        "median_paired_delta": 0.0023752526952598857,
+        "ci95": [
+          0.0007456430698407346,
+          0.004195986015101294
+        ]
+      }
+    },
+    "per_object": {
+      "Office_Depot_HP_950XL_Ink_Cartridge_Black_CN045AN": {
+        "historical": {
+          "teacher_depth": 0.04375685751438141,
+          "scan_chamfer_teacher_support": 0.1730604910134245
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04333116114139557,
+          "scan_chamfer_teacher_support": 0.17827239671330422
+        }
+      },
+      "Office_Depot_HP_2_Remanufactured_Ink_Cartridges_Color_Cyan_Magenta_Yellow_3_count": {
+        "historical": {
+          "teacher_depth": 0.02364804595708847,
+          "scan_chamfer_teacher_support": 0.17387944694705418
+        },
+        "square_pixel": {
+          "teacher_depth": 0.024695023894309998,
+          "scan_chamfer_teacher_support": 0.1824065069628225
+        }
+      },
+      "Kotobuki_Saucer_Dragon_Fly": {
+        "historical": {
+          "teacher_depth": 0.03907134383916855,
+          "scan_chamfer_teacher_support": 0.09185084430013918
+        },
+        "square_pixel": {
+          "teacher_depth": 0.039977215230464935,
+          "scan_chamfer_teacher_support": 0.09591334421400856
+        }
+      },
+      "CAR_CARRIER_TRAIN": {
+        "historical": {
+          "teacher_depth": 0.03323935717344284,
+          "scan_chamfer_teacher_support": 0.0925589617197384
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03210932016372681,
+          "scan_chamfer_teacher_support": 0.0930470309977243
+        }
+      },
+      "CONE_SORTING_kg5fbARBwts": {
+        "historical": {
+          "teacher_depth": 0.06383465230464935,
+          "scan_chamfer_teacher_support": 0.277964781905587
+        },
+        "square_pixel": {
+          "teacher_depth": 0.06645029783248901,
+          "scan_chamfer_teacher_support": 0.29050375092170844
+        }
+      },
+      "Logitech_Ultimate_Ears_Boom_Wireless_Speaker_Night_Black": {
+        "historical": {
+          "teacher_depth": 0.0893278568983078,
+          "scan_chamfer_teacher_support": 0.42505210672078414
+        },
+        "square_pixel": {
+          "teacher_depth": 0.08933059871196747,
+          "scan_chamfer_teacher_support": 0.42605428453312055
+        }
+      },
+      "Rexy_Glove_Heavy_Duty_Gloves_Medium": {
+        "historical": {
+          "teacher_depth": 0.04912056773900986,
+          "scan_chamfer_teacher_support": 0.21406249029701935
+        },
+        "square_pixel": {
+          "teacher_depth": 0.051874157041311264,
+          "scan_chamfer_teacher_support": 0.21836074999527805
+        }
+      },
+      "Mens_ASV_Billfish_Boat_Shoe_in_Dark_Brown_Leather_zdHVHXueI3w": {
+        "historical": {
+          "teacher_depth": 0.032054752111434937,
+          "scan_chamfer_teacher_support": 0.1591109697849354
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03207439184188843,
+          "scan_chamfer_teacher_support": 0.15923642277255612
+        }
+      },
+      "Lego_Friends_Advent_Calendar": {
+        "historical": {
+          "teacher_depth": 0.0460195392370224,
+          "scan_chamfer_teacher_support": 0.2546922504720404
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04676821827888489,
+          "scan_chamfer_teacher_support": 0.2636257749801393
+        }
+      },
+      "Black_and_Decker_TR3500SD_2Slice_Toaster": {
+        "historical": {
+          "teacher_depth": 0.06291690468788147,
+          "scan_chamfer_teacher_support": 0.15847036645146306
+        },
+        "square_pixel": {
+          "teacher_depth": 0.06293702125549316,
+          "scan_chamfer_teacher_support": 0.1573027574753978
+        }
+      },
+      "Remington_1_12_inch_Hair_Straightener": {
+        "historical": {
+          "teacher_depth": 0.050131820142269135,
+          "scan_chamfer_teacher_support": 0.12540314992058188
+        },
+        "square_pixel": {
+          "teacher_depth": 0.05089002847671509,
+          "scan_chamfer_teacher_support": 0.12515392835894812
+        }
+      },
+      "Black_Forest_Fruit_Snacks_28_Pack_Grape": {
+        "historical": {
+          "teacher_depth": 0.0363922119140625,
+          "scan_chamfer_teacher_support": 0.2064159670881882
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03862561285495758,
+          "scan_chamfer_teacher_support": 0.22150477957001538
+        }
+      },
+      "HP_1800_Tablet_8GB_7": {
+        "historical": {
+          "teacher_depth": 0.019467037171125412,
+          "scan_chamfer_teacher_support": 0.194891240281476
+        },
+        "square_pixel": {
+          "teacher_depth": 0.019457202404737473,
+          "scan_chamfer_teacher_support": 0.19684374197868426
+        }
+      },
+      "Womens_Bluefish_2Eye_Boat_Shoe_in_Brown_Deerskin_i1TgjjO0AKY": {
+        "historical": {
+          "teacher_depth": 0.04522751271724701,
+          "scan_chamfer_teacher_support": 0.15153269249970608
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04512961581349373,
+          "scan_chamfer_teacher_support": 0.1517735087224294
+        }
+      },
+      "Tory_Burch_Kaitlin_Ballet_Mestico_in_BlackGold": {
+        "historical": {
+          "teacher_depth": 0.07396453619003296,
+          "scan_chamfer_teacher_support": 0.14570648493290297
+        },
+        "square_pixel": {
+          "teacher_depth": 0.07446707785129547,
+          "scan_chamfer_teacher_support": 0.14563727864144402
+        }
+      },
+      "Twinlab_100_Whey_Protein_Fuel_Chocolate": {
+        "historical": {
+          "teacher_depth": 0.02411743253469467,
+          "scan_chamfer_teacher_support": 0.22506255839797745
+        },
+        "square_pixel": {
+          "teacher_depth": 0.025009319186210632,
+          "scan_chamfer_teacher_support": 0.23600840031883863
+        }
+      },
+      "PUNCH_DROP": {
+        "historical": {
+          "teacher_depth": 0.04887888580560684,
+          "scan_chamfer_teacher_support": 0.22496666339448143
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04808182269334793,
+          "scan_chamfer_teacher_support": 0.2256310684338316
+        }
+      },
+      "TROCHILUS_BOOST": {
+        "historical": {
+          "teacher_depth": 0.03239418566226959,
+          "scan_chamfer_teacher_support": 0.1384315223850334
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03276197612285614,
+          "scan_chamfer_teacher_support": 0.1384701902238497
+        }
+      },
+      "ROAD_CONSTRUCTION_SET": {
+        "historical": {
+          "teacher_depth": 0.12390586733818054,
+          "scan_chamfer_teacher_support": 0.2894994398380496
+        },
+        "square_pixel": {
+          "teacher_depth": 0.1269330084323883,
+          "scan_chamfer_teacher_support": 0.2955555396178764
+        }
+      },
+      "BlueBlack_Nintendo_3DSXL": {
+        "historical": {
+          "teacher_depth": 0.07267412543296814,
+          "scan_chamfer_teacher_support": 0.23648191876229208
+        },
+        "square_pixel": {
+          "teacher_depth": 0.08360463380813599,
+          "scan_chamfer_teacher_support": 0.2563497851484251
+        }
+      },
+      "3M_Vinyl_Tape_Green_1_x_36_yd": {
+        "historical": {
+          "teacher_depth": 0.07326194643974304,
+          "scan_chamfer_teacher_support": 0.23059897468001006
+        },
+        "square_pixel": {
+          "teacher_depth": 0.08216814696788788,
+          "scan_chamfer_teacher_support": 0.2497440135367695
+        }
+      },
+      "LEGO_City_Advent_Calendar": {
+        "historical": {
+          "teacher_depth": 0.025297757238149643,
+          "scan_chamfer_teacher_support": 0.23173689270983927
+        },
+        "square_pixel": {
+          "teacher_depth": 0.024349162355065346,
+          "scan_chamfer_teacher_support": 0.24258510889369986
+        }
+      },
+      "Now_Designs_Dish_Towel_Mojave_18_x_28": {
+        "historical": {
+          "teacher_depth": 0.05210156738758087,
+          "scan_chamfer_teacher_support": 0.1205722415651286
+        },
+        "square_pixel": {
+          "teacher_depth": 0.051873430609703064,
+          "scan_chamfer_teacher_support": 0.12076589680637338
+        }
+      },
+      "Animal_Planet_Foam_2Headed_Dragon": {
+        "historical": {
+          "teacher_depth": 0.029664650559425354,
+          "scan_chamfer_teacher_support": 0.15486260000342983
+        },
+        "square_pixel": {
+          "teacher_depth": 0.029586512595415115,
+          "scan_chamfer_teacher_support": 0.15470508459025015
+        }
+      },
+      "Animal_Crossing_New_Leaf_Nintendo_3DS_Game": {
+        "historical": {
+          "teacher_depth": 0.016824547201395035,
+          "scan_chamfer_teacher_support": 0.19084982429202504
+        },
+        "square_pixel": {
+          "teacher_depth": 0.016824154183268547,
+          "scan_chamfer_teacher_support": 0.19338993830078516
+        }
+      },
+      "Grreat_Choice_Dog_Double_Dish_Plastic_Blue": {
+        "historical": {
+          "teacher_depth": 0.11933384090662003,
+          "scan_chamfer_teacher_support": 0.12611567245482863
+        },
+        "square_pixel": {
+          "teacher_depth": 0.11340680718421936,
+          "scan_chamfer_teacher_support": 0.13881336349578974
+        }
+      },
+      "Copperhead_Snake_Tieks_Brown_Snake_Print_Ballet_Flats": {
+        "historical": {
+          "teacher_depth": 0.029676010832190514,
+          "scan_chamfer_teacher_support": 0.12105166319394359
+        },
+        "square_pixel": {
+          "teacher_depth": 0.029627539217472076,
+          "scan_chamfer_teacher_support": 0.12110849915671296
+        }
+      },
+      "My_Monopoly_Board_Game": {
+        "historical": {
+          "teacher_depth": 0.025813966989517212,
+          "scan_chamfer_teacher_support": 0.2350662228054335
+        },
+        "square_pixel": {
+          "teacher_depth": 0.026426320895552635,
+          "scan_chamfer_teacher_support": 0.24456681609320147
+        }
+      },
+      "Unmellow_Yellow_Tieks_Neon_Patent_Leather_Ballet_Flats": {
+        "historical": {
+          "teacher_depth": 0.038944847881793976,
+          "scan_chamfer_teacher_support": 0.12541413641424026
+        },
+        "square_pixel": {
+          "teacher_depth": 0.038721971213817596,
+          "scan_chamfer_teacher_support": 0.1252159393086583
+        }
+      },
+      "PARENT_ROOM_FURNITURE_SET_1": {
+        "historical": {
+          "teacher_depth": 0.1185319572687149,
+          "scan_chamfer_teacher_support": 0.2680695481003737
+        },
+        "square_pixel": {
+          "teacher_depth": 0.12078829109668732,
+          "scan_chamfer_teacher_support": 0.27179676145068987
+        }
+      },
+      "Reef_Star_Cushion_Flipflops_Size_8_Black": {
+        "historical": {
+          "teacher_depth": 0.029979951679706573,
+          "scan_chamfer_teacher_support": 0.12288725253680743
+        },
+        "square_pixel": {
+          "teacher_depth": 0.029164010658860207,
+          "scan_chamfer_teacher_support": 0.1225367674572972
+        }
+      },
+      "Brother_Ink_Cartridge_Magenta_LC75M": {
+        "historical": {
+          "teacher_depth": 0.02717323787510395,
+          "scan_chamfer_teacher_support": 0.24031278917146584
+        },
+        "square_pixel": {
+          "teacher_depth": 0.027203496545553207,
+          "scan_chamfer_teacher_support": 0.24654905580840286
+        }
+      },
+      "MINI_ROLLER": {
+        "historical": {
+          "teacher_depth": 0.05385371297597885,
+          "scan_chamfer_teacher_support": 0.2562753414101132
+        },
+        "square_pixel": {
+          "teacher_depth": 0.05496706813573837,
+          "scan_chamfer_teacher_support": 0.25724436171258136
+        }
+      },
+      "Crayola_Washable_Sidewalk_Chalk_16_pack": {
+        "historical": {
+          "teacher_depth": 0.04438555985689163,
+          "scan_chamfer_teacher_support": 0.15016461152374164
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04395589232444763,
+          "scan_chamfer_teacher_support": 0.15702630130097534
+        }
+      },
+      "Marvel_Avengers_Titan_Hero_Series_Doctor_Doom": {
+        "historical": {
+          "teacher_depth": 0.03015846759080887,
+          "scan_chamfer_teacher_support": 0.23950431805924446
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03034861385822296,
+          "scan_chamfer_teacher_support": 0.24143785829596387
+        }
+      },
+      "Little_House_on_the_Prairie_Season_Two_5_Discs_Includes_Digital": {
+        "historical": {
+          "teacher_depth": 0.023512884974479675,
+          "scan_chamfer_teacher_support": 0.2429601980370122
+        },
+        "square_pixel": {
+          "teacher_depth": 0.02379971742630005,
+          "scan_chamfer_teacher_support": 0.25096702797120624
+        }
+      },
+      "UGG_Classic_Tall_Womens_Boots_Chestnut_7": {
+        "historical": {
+          "teacher_depth": 0.03410092741250992,
+          "scan_chamfer_teacher_support": 0.31119634302924265
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03495829924941063,
+          "scan_chamfer_teacher_support": 0.31202322412957395
+        }
+      },
+      "Theanine": {
+        "historical": {
+          "teacher_depth": 0.05714260786771774,
+          "scan_chamfer_teacher_support": 0.25188613974599977
+        },
+        "square_pixel": {
+          "teacher_depth": 0.058834418654441833,
+          "scan_chamfer_teacher_support": 0.26013848932183825
+        }
+      },
+      "Phillips_Milk_of_Magnesia_Saline_Laxative_Liquid_Original": {
+        "historical": {
+          "teacher_depth": 0.03876224160194397,
+          "scan_chamfer_teacher_support": 0.37981847487948617
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03834502026438713,
+          "scan_chamfer_teacher_support": 0.3803394801709462
+        }
+      },
+      "Crayola_Washable_Fingerpaint_Red_Blue_Yellow_3_count_8_fl_oz_bottes_each": {
+        "historical": {
+          "teacher_depth": 0.030271954834461212,
+          "scan_chamfer_teacher_support": 0.23832453461988093
+        },
+        "square_pixel": {
+          "teacher_depth": 0.0301230326294899,
+          "scan_chamfer_teacher_support": 0.2449109158545369
+        }
+      },
+      "LEGO_Bricks_More_Creative_Suitcase": {
+        "historical": {
+          "teacher_depth": 0.047614820301532745,
+          "scan_chamfer_teacher_support": 0.19516352691205674
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04908711463212967,
+          "scan_chamfer_teacher_support": 0.20052100393201766
+        }
+      },
+      "Predito_LZ_TRX_FG_W": {
+        "historical": {
+          "teacher_depth": 0.037636034190654755,
+          "scan_chamfer_teacher_support": 0.15190588613713915
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03775928169488907,
+          "scan_chamfer_teacher_support": 0.15230425113461543
+        }
+      },
+      "STEAK_SET": {
+        "historical": {
+          "teacher_depth": 0.03793500363826752,
+          "scan_chamfer_teacher_support": 0.19161666250386128
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03805534541606903,
+          "scan_chamfer_teacher_support": 0.1927930717495248
+        }
+      },
+      "WHALE_WHISTLE_6PCS_SET": {
+        "historical": {
+          "teacher_depth": 0.07688494771718979,
+          "scan_chamfer_teacher_support": 0.23888929373702764
+        },
+        "square_pixel": {
+          "teacher_depth": 0.07957188785076141,
+          "scan_chamfer_teacher_support": 0.23814182633231018
+        }
+      },
+      "Reebok_REESCULPT_TRAINER_II": {
+        "historical": {
+          "teacher_depth": 0.029624268412590027,
+          "scan_chamfer_teacher_support": 0.1492678551578935
+        },
+        "square_pixel": {
+          "teacher_depth": 0.029387161135673523,
+          "scan_chamfer_teacher_support": 0.14918943487695904
+        }
+      },
+      "KS_Chocolate_Cube_Box_Assortment_By_Neuhaus_2010_Ounces": {
+        "historical": {
+          "teacher_depth": 0.07730631530284882,
+          "scan_chamfer_teacher_support": 0.2106996921296047
+        },
+        "square_pixel": {
+          "teacher_depth": 0.07536707818508148,
+          "scan_chamfer_teacher_support": 0.2112421522550268
+        }
+      },
+      "Wild_Copper_Tieks_Metallic_Italian_Leather_Ballet_Flats": {
+        "historical": {
+          "teacher_depth": 0.029671095311641693,
+          "scan_chamfer_teacher_support": 0.13238694832771444
+        },
+        "square_pixel": {
+          "teacher_depth": 0.029715165495872498,
+          "scan_chamfer_teacher_support": 0.13259947447920506
+        }
+      },
+      "Pepsi_Caffeine_Free_Diet_12_CT": {
+        "historical": {
+          "teacher_depth": 0.03865118324756622,
+          "scan_chamfer_teacher_support": 0.1999193065363669
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03974038362503052,
+          "scan_chamfer_teacher_support": 0.2074828935130037
+        }
+      },
+      "Ecoforms_Pot_Nova_6_Turquoise": {
+        "historical": {
+          "teacher_depth": 0.03575485944747925,
+          "scan_chamfer_teacher_support": 0.16365769879043762
+        },
+        "square_pixel": {
+          "teacher_depth": 0.037354640662670135,
+          "scan_chamfer_teacher_support": 0.1708765424988541
+        }
+      },
+      "Olive_Kids_Paisley_Pencil_Case": {
+        "historical": {
+          "teacher_depth": 0.059029720723629,
+          "scan_chamfer_teacher_support": 0.3032727247237637
+        },
+        "square_pixel": {
+          "teacher_depth": 0.06037602946162224,
+          "scan_chamfer_teacher_support": 0.31016966139911484
+        }
+      },
+      "HELICOPTER": {
+        "historical": {
+          "teacher_depth": 0.03515218198299408,
+          "scan_chamfer_teacher_support": 0.17892650798077966
+        },
+        "square_pixel": {
+          "teacher_depth": 0.0352882519364357,
+          "scan_chamfer_teacher_support": 0.1788930124205929
+        }
+      },
+      "Pepsi_Cola_Wild_Cherry_Diet_12_12_fl_oz_355_ml_cans_144_fl_oz_426_lt": {
+        "historical": {
+          "teacher_depth": 0.06672242283821106,
+          "scan_chamfer_teacher_support": 0.1899605860033794
+        },
+        "square_pixel": {
+          "teacher_depth": 0.0657850056886673,
+          "scan_chamfer_teacher_support": 0.20010579019113434
+        }
+      },
+      "60_CONSTRUCTION_SET": {
+        "historical": {
+          "teacher_depth": 0.0572301484644413,
+          "scan_chamfer_teacher_support": 0.15382259812190346
+        },
+        "square_pixel": {
+          "teacher_depth": 0.058238282799720764,
+          "scan_chamfer_teacher_support": 0.1515040134877382
+        }
+      },
+      "Great_Dinos_Triceratops_Toy": {
+        "historical": {
+          "teacher_depth": 0.08920906484127045,
+          "scan_chamfer_teacher_support": 0.38352894697135587
+        },
+        "square_pixel": {
+          "teacher_depth": 0.0904231071472168,
+          "scan_chamfer_teacher_support": 0.3867871444103387
+        }
+      },
+      "Remington_TStudio_Hair_Dryer": {
+        "historical": {
+          "teacher_depth": 0.03793621435761452,
+          "scan_chamfer_teacher_support": 0.20568078386580788
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03690910339355469,
+          "scan_chamfer_teacher_support": 0.20789117524756753
+        }
+      },
+      "Ecoforms_Garden_Pot_GP16ATurquois": {
+        "historical": {
+          "teacher_depth": 0.02649018168449402,
+          "scan_chamfer_teacher_support": 0.15671205930157553
+        },
+        "square_pixel": {
+          "teacher_depth": 0.027491092681884766,
+          "scan_chamfer_teacher_support": 0.1674476724073264
+        }
+      },
+      "Crayola_Washable_Sidewalk_Chalk_16_pack_wDZECiw7J6s": {
+        "historical": {
+          "teacher_depth": 0.14105165004730225,
+          "scan_chamfer_teacher_support": 0.15202458743620903
+        },
+        "square_pixel": {
+          "teacher_depth": 0.13790301978588104,
+          "scan_chamfer_teacher_support": 0.16012671305227388
+        }
+      },
+      "Womens_Betty_Chukka_Boot_in_Grey_Jersey_Sequin": {
+        "historical": {
+          "teacher_depth": 0.02938973531126976,
+          "scan_chamfer_teacher_support": 0.16481796268087093
+        },
+        "square_pixel": {
+          "teacher_depth": 0.029193269088864326,
+          "scan_chamfer_teacher_support": 0.16435676359332915
+        }
+      },
+      "ASICS_GELAce_Pro_Pearl_WhitePink": {
+        "historical": {
+          "teacher_depth": 0.03447455167770386,
+          "scan_chamfer_teacher_support": 0.14185017266855104
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03495249152183533,
+          "scan_chamfer_teacher_support": 0.14176931236029017
+        }
+      },
+      "INTERNATIONAL_PAPER_Willamette_4_Brown_Bag_500Count": {
+        "historical": {
+          "teacher_depth": 0.06912124156951904,
+          "scan_chamfer_teacher_support": 0.1761471923255363
+        },
+        "square_pixel": {
+          "teacher_depth": 0.06993745267391205,
+          "scan_chamfer_teacher_support": 0.17986878390033095
+        }
+      },
+      "Pokémon_Yellow_Special_Pikachu_Edition_Nintendo_Game_Boy_Color": {
+        "historical": {
+          "teacher_depth": 0.019083727151155472,
+          "scan_chamfer_teacher_support": 0.2672699893340824
+        },
+        "square_pixel": {
+          "teacher_depth": 0.019003529101610184,
+          "scan_chamfer_teacher_support": 0.2732145790081713
+        }
+      },
+      "Womens_Canvas_Bahama_in_Black_vnJULsDVyq5": {
+        "historical": {
+          "teacher_depth": 0.034323569387197495,
+          "scan_chamfer_teacher_support": 0.13906559254350542
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03485267981886864,
+          "scan_chamfer_teacher_support": 0.13909163393702667
+        }
+      },
+      "Hasbro_Dont_Wake_Daddy_Board_Game_NJnjGna4u1a": {
+        "historical": {
+          "teacher_depth": 0.0649469792842865,
+          "scan_chamfer_teacher_support": 0.12281022220870781
+        },
+        "square_pixel": {
+          "teacher_depth": 0.06322801113128662,
+          "scan_chamfer_teacher_support": 0.1278638686360436
+        }
+      },
+      "MOSAIC": {
+        "historical": {
+          "teacher_depth": 0.02608640119433403,
+          "scan_chamfer_teacher_support": 0.14895207098831412
+        },
+        "square_pixel": {
+          "teacher_depth": 0.02507372573018074,
+          "scan_chamfer_teacher_support": 0.15059242977764523
+        }
+      },
+      "Timberland_Mens_Earthkeepers_Casco_Bay_Canvas_Oxford": {
+        "historical": {
+          "teacher_depth": 0.050138525664806366,
+          "scan_chamfer_teacher_support": 0.12110978095938624
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04988526552915573,
+          "scan_chamfer_teacher_support": 0.12116441811207711
+        }
+      },
+      "Sootheze_Toasty_Orca": {
+        "historical": {
+          "teacher_depth": 0.030900416895747185,
+          "scan_chamfer_teacher_support": 0.1986940936521372
+        },
+        "square_pixel": {
+          "teacher_depth": 0.030131231993436813,
+          "scan_chamfer_teacher_support": 0.19841637969797718
+        }
+      },
+      "Dell_Ink_Cartridge_Yellow_31": {
+        "historical": {
+          "teacher_depth": 0.06579424440860748,
+          "scan_chamfer_teacher_support": 0.16165265935758533
+        },
+        "square_pixel": {
+          "teacher_depth": 0.06325628608465195,
+          "scan_chamfer_teacher_support": 0.1612184030979325
+        }
+      },
+      "Perricone_MD_Hypoallergenic_Gentle_Cleanser": {
+        "historical": {
+          "teacher_depth": 0.01979871094226837,
+          "scan_chamfer_teacher_support": 0.13973135870000614
+        },
+        "square_pixel": {
+          "teacher_depth": 0.019925639033317566,
+          "scan_chamfer_teacher_support": 0.14484146181472146
+        }
+      },
+      "Blackcurrant_Lutein": {
+        "historical": {
+          "teacher_depth": 0.02514752745628357,
+          "scan_chamfer_teacher_support": 0.21555677814995255
+        },
+        "square_pixel": {
+          "teacher_depth": 0.02573588490486145,
+          "scan_chamfer_teacher_support": 0.22109329746895356
+        }
+      },
+      "Office_Depot_Dell_Series_9_Color_Ink_Ink_Cartridge_MK991_MK993": {
+        "historical": {
+          "teacher_depth": 0.026298165321350098,
+          "scan_chamfer_teacher_support": 0.1728149524615772
+        },
+        "square_pixel": {
+          "teacher_depth": 0.02603207528591156,
+          "scan_chamfer_teacher_support": 0.17690866479352108
+        }
+      },
+      "BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup": {
+        "historical": {
+          "teacher_depth": 0.05373126268386841,
+          "scan_chamfer_teacher_support": 0.1531479743749423
+        },
+        "square_pixel": {
+          "teacher_depth": 0.05381235480308533,
+          "scan_chamfer_teacher_support": 0.1499725424957937
+        }
+      },
+      "Perricone_MD_Cold_Plasma": {
+        "historical": {
+          "teacher_depth": 0.03254017233848572,
+          "scan_chamfer_teacher_support": 0.24457244575150378
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03534300625324249,
+          "scan_chamfer_teacher_support": 0.2578069261489042
+        }
+      },
+      "FYW_ALTERNATION": {
+        "historical": {
+          "teacher_depth": 0.054240137338638306,
+          "scan_chamfer_teacher_support": 0.21444267746377427
+        },
+        "square_pixel": {
+          "teacher_depth": 0.054017066955566406,
+          "scan_chamfer_teacher_support": 0.21376493454873885
+        }
+      },
+      "Schleich_Allosaurus": {
+        "historical": {
+          "teacher_depth": 0.016760822385549545,
+          "scan_chamfer_teacher_support": 0.16589063634603413
+        },
+        "square_pixel": {
+          "teacher_depth": 0.016649939119815826,
+          "scan_chamfer_teacher_support": 0.1662620529994101
+        }
+      },
+      "Mad_Gab_Refresh_Card_Game": {
+        "historical": {
+          "teacher_depth": 0.04766891151666641,
+          "scan_chamfer_teacher_support": 0.14356664935546318
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04741538316011429,
+          "scan_chamfer_teacher_support": 0.14713306297849305
+        }
+      },
+      "Cole_Hardware_Flower_Pot_1025": {
+        "historical": {
+          "teacher_depth": 0.018134668469429016,
+          "scan_chamfer_teacher_support": 0.12750760499270103
+        },
+        "square_pixel": {
+          "teacher_depth": 0.01936390995979309,
+          "scan_chamfer_teacher_support": 0.1345285110646315
+        }
+      },
+      "BUNNY_RATTLE": {
+        "historical": {
+          "teacher_depth": 0.11504822969436646,
+          "scan_chamfer_teacher_support": 0.3275378676861916
+        },
+        "square_pixel": {
+          "teacher_depth": 0.1157614141702652,
+          "scan_chamfer_teacher_support": 0.33198441339928986
+        }
+      },
+      "Seagate_Archive_HDD_8_TB_Internal_hard_drive_SATA_6Gbs_35_ST8000AS0002": {
+        "historical": {
+          "teacher_depth": 0.020627647638320923,
+          "scan_chamfer_teacher_support": 0.2641447665172676
+        },
+        "square_pixel": {
+          "teacher_depth": 0.02037098817527294,
+          "scan_chamfer_teacher_support": 0.26862534214700623
+        }
+      },
+      "Matte_Black_Tieks_Italian_Leather_Ballet_Flats": {
+        "historical": {
+          "teacher_depth": 0.03490571677684784,
+          "scan_chamfer_teacher_support": 0.13574338196178581
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03495838865637779,
+          "scan_chamfer_teacher_support": 0.13592731133228836
+        }
+      },
+      "DANCING_ALLIGATOR_zoWBjc0jbTs": {
+        "historical": {
+          "teacher_depth": 0.03398121893405914,
+          "scan_chamfer_teacher_support": 0.10409153056230891
+        },
+        "square_pixel": {
+          "teacher_depth": 0.033657513558864594,
+          "scan_chamfer_teacher_support": 0.10413454788641552
+        }
+      },
+      "Epson_UltraChrome_T0548_Ink_Cartridge_Matte_Black_1pack": {
+        "historical": {
+          "teacher_depth": 0.02278454601764679,
+          "scan_chamfer_teacher_support": 0.23497506276247343
+        },
+        "square_pixel": {
+          "teacher_depth": 0.023054607212543488,
+          "scan_chamfer_teacher_support": 0.24386691887614548
+        }
+      },
+      "Ecoforms_Plant_Container_S14Turquoise": {
+        "historical": {
+          "teacher_depth": 0.04263931140303612,
+          "scan_chamfer_teacher_support": 0.14722630323370225
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04193428158760071,
+          "scan_chamfer_teacher_support": 0.15083648039084824
+        }
+      },
+      "Mens_Wave_Driver_Kiltie_Moc_in_Tan_Leather": {
+        "historical": {
+          "teacher_depth": 0.025851137936115265,
+          "scan_chamfer_teacher_support": 0.21777076729337058
+        },
+        "square_pixel": {
+          "teacher_depth": 0.02674189954996109,
+          "scan_chamfer_teacher_support": 0.22155288906507067
+        }
+      },
+      "Calphalon_Kitchen_Essentials_12_Cast_Iron_Fry_Pan_Black": {
+        "historical": {
+          "teacher_depth": 0.050194233655929565,
+          "scan_chamfer_teacher_support": 0.1623871848368576
+        },
+        "square_pixel": {
+          "teacher_depth": 0.04948492348194122,
+          "scan_chamfer_teacher_support": 0.1578078204620756
+        }
+      },
+      "Shark": {
+        "historical": {
+          "teacher_depth": 0.05273263901472092,
+          "scan_chamfer_teacher_support": 0.16468630842358462
+        },
+        "square_pixel": {
+          "teacher_depth": 0.05209723860025406,
+          "scan_chamfer_teacher_support": 0.1642655625999031
+        }
+      },
+      "Nestle_Pure_Life_Exotics_Sparkling_Water_Strawberry_Dragon_Fruit_8_count_12_fl_oz_can_aX0ygjh3bxi": {
+        "historical": {
+          "teacher_depth": 0.03276194632053375,
+          "scan_chamfer_teacher_support": 0.19829053503906935
+        },
+        "square_pixel": {
+          "teacher_depth": 0.034038424491882324,
+          "scan_chamfer_teacher_support": 0.2073435632752484
+        }
+      },
+      "Office_Depot_Dell_Series_11_Remanufactured_Ink_Cartridge_Black": {
+        "historical": {
+          "teacher_depth": 0.02928335964679718,
+          "scan_chamfer_teacher_support": 0.16856432303590274
+        },
+        "square_pixel": {
+          "teacher_depth": 0.029066335409879684,
+          "scan_chamfer_teacher_support": 0.17756463659771426
+        }
+      },
+      "Organic_Whey_Protein_Unflavored": {
+        "historical": {
+          "teacher_depth": 0.03414653241634369,
+          "scan_chamfer_teacher_support": 0.19007449894174444
+        },
+        "square_pixel": {
+          "teacher_depth": 0.03358078747987747,
+          "scan_chamfer_teacher_support": 0.1916519241613491
+        }
+      },
+      "Cascadia_8_Color_AquariusHibscsBearingSeaBlk_Size_50": {
+        "historical": {
+          "teacher_depth": 0.03357610106468201,
+          "scan_chamfer_teacher_support": 0.16009368895656084
+        },
+        "square_pixel": {
+          "teacher_depth": 0.0334743969142437,
+          "scan_chamfer_teacher_support": 0.16060611450411447
+        }
+      },
+      "California_Navy_Tieks_Italian_Leather_Ballet_Flats": {
+        "historical": {
+          "teacher_depth": 0.03289085626602173,
+          "scan_chamfer_teacher_support": 0.12482591706520887
+        },
+        "square_pixel": {
+          "teacher_depth": 0.0325007438659668,
+          "scan_chamfer_teacher_support": 0.1249960093052527
+        }
+      }
+    }
+  }
+}

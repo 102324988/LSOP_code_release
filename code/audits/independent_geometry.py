@@ -13,7 +13,7 @@ import numpy as np
 import requests
 from scipy.spatial import cKDTree
 
-from audit_paths import E0 as DATA, HERE as ROOT, TEST_MESHES as MESHES, read_json, splits, write_json
+from audit_paths import E0 as DATA, HERE as ROOT, TEST_MESHES as MESHES, read_json, sha256_file, splits, write_json
 D4 = DATA / "output" / "gso_d4"
 D5 = DATA / "output" / "gso_d5"
 NAMES = splits()["test"]
@@ -27,8 +27,7 @@ def glb(path):
     return len(header) == 12 and struct.unpack("<4sII", header) == (b"glTF", 2, path.stat().st_size)
 
 def sha(path):
-    with path.open("rb") as handle:
-        return hashlib.file_digest(handle, "sha256").hexdigest()
+    return sha256_file(path)
 
 def acquire(name, directory=MESHES, base=BASE, suffix='.partial'):
     path = directory / f"{name}.glb"

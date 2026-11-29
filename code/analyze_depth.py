@@ -61,7 +61,7 @@ def main():
         cov = np.load(os.path.join(prof, "coverage.npy"))
         meta = json.load(open(os.path.join(prof, "meta.json")))
         rmax = meta["rmax"]
-        dp = peak * rmax
+        dp = peak
         try:
             m = gt_mesh_norm(name)
         except Exception as e:  # noqa: BLE001

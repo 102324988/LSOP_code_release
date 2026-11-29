@@ -45,3 +45,26 @@ python code/audits/generation_nearest_reference.py
 ```
 
 When `LSOP_DATA_ROOT` contains the original checkpoint or diffusion sidecar file, the corresponding audit reads it first. Otherwise it reads the copy under `weights/` or `data/audit_configs/`. The image-only audit uses `m3a_cond` (condition dropout 0.1). The `m3a_cond_dd0` checkpoint uses zero condition dropout. The legacy CFG sweep mixed object and sample axes. Use the original-image reranking file for the corrected object-level procedure.
+
+## Final manuscript checks
+
+### Teacher-cloud radius correction
+
+The stored `depth_peak.npy` values are already canonical radii. The historical D5 pack multiplied them by `rmax` again when lifting the reference cloud. The corrected pack and evaluation entry points use the stored radii directly. The [180-object correction audit](teacher_cloud_unit_correction.json) verifies the historical formula against the saved D5 clouds and reports both Chamfer versions for five fixed checkpoints. The original-scan geometry audit uses the scanner meshes and its own canonical transform.
+
+Run `python code/audits/teacher_cloud_unit_correction.py` with the archived D4 arrays, historical D5 clouds, and the saved D8 and M3b validation/test profiles to recompute both columns without replacing the historical files.
+
+
+- [Frozen M3b camera sensitivity](frozen_m3b_intrinsics.json) changes only the horizontal focal length on the original validation and test images. The old-intrinsics arm is a rerun. Its prediction arrays differ from the historical archived predictions, as quantified in the file. The paired comparison holds the rest of this rerun fixed.
+- [Interval sample-size check](depth_interval_sample_size.json) compares the empirical 5th–95th percentile intervals from nested batches of 8 and 64 draws on all 90 original test objects at guidance 8.
+- [Latent perturbation pilot](latent_noise_sensitivity.json) uses 100 epochs. The [400-epoch experiment](latent_noise_sensitivity_full.json) compares the same two perturbation scales with three matched training seeds, using the same frozen VAE and scan-based readout.
+
+The frozen M3b camera check also reads the historical camera records at `output/gso_pilot/<object>/cameras.json` and the archived M3b profiles for validation and test. The latent perturbation script requires `LSOP_DATA_ROOT/m2_latent_diff/mu_all.npy` from the archived 819 training objects. The input SHA-256 is recorded in the result JSON. Both experiments use the released checkpoints where applicable. See the input layout above.
+
+### Rerun the final checks
+
+```sh
+python code/audits/frozen_m3b_intrinsics.py
+python code/audits/depth_interval_sample_size.py
+python code/audits/latent_noise_sensitivity.py --epochs 400 --output latent_noise_sensitivity_full.json
+```

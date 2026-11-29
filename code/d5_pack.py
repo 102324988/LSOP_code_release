@@ -41,6 +41,14 @@ def get_dirs():
     return _dirs
 
 
+def teacher_peak_cloud(peak, coverage, directions):
+    """Lift canonical peak radii on rays with sufficient teacher coverage."""
+    peak = np.asarray(peak).reshape(-1)
+    coverage = np.asarray(coverage).reshape(-1)
+    keep = (coverage >= COV_FLOOR) & (peak >= 0.02)
+    return (peak[keep, None] * directions[keep]).astype(np.float32)
+
+
 def parse_psnr():
     psnr = {}
     if os.path.exists(D3LOG):
@@ -61,10 +69,7 @@ def pack_one(name, psnr):
         dmean = np.load(os.path.join(prof, "depth_mean.npy")).astype(np.float32)
         pmeta = json.load(open(os.path.join(prof, "meta.json")))
         rmax = float(pmeta["rmax"])
-        dirs = get_dirs()
-        r = peak * rmax
-        keep = (cov >= COV_FLOOR) & (r >= 0.02)
-        surf = (r[keep, None] * dirs[keep]).astype(np.float32)
+        surf = teacher_peak_cloud(peak, cov, get_dirs())
         rmeta = json.load(open(os.path.join(RENDERS, name, "meta.json")))
         out_dir = os.path.join(D5, name)
         os.makedirs(out_dir, exist_ok=True)
@@ -74,7 +79,7 @@ def pack_one(name, psnr):
             "rmax": rmax,
             "dr": pmeta.get("dr"),
             "n_rays": int(peak.size),
-            "n_keep": int(keep.sum()),
+            "n_keep": int(surf.shape[0]),
             "n_surf_pts": int(surf.shape[0]),
             "coverage_mean": float(cov.mean()),
             "depth_peak_mean": float(peak.mean()),

@@ -6,6 +6,8 @@ Spherical occupancy profiles (SOPs) encode per-ray stopping masses distilled fro
 
 On 90 held-out GSO objects, D8 and M3b gamma=1.5 reach median teacher-relative normalized depth errors of 0.0384 and 0.0351. In the independent scan audit, D8 has lower Chamfer under both recorded support rules. The matched frozen-encoder experiment compares one depth, three layers, and a 96-bin profile. The archived unconditional samples have low scan coverage. See the [revision audits](results/audits/README.md) for the per-object results, corrected camera export and candidate grouping, and instructions.
 
+The historical GSO Table 1 teacher-cloud Chamfer used a D5 reference with a duplicate radius scale. The correction gives test Chamfer 0.05826 for D8 and 0.05415 for M3b gamma=1.5. Independent scan comparisons use their own mesh-derived references. The [unit correction audit](results/audits/teacher_cloud_unit_correction.json) includes all five checkpoints and both splits.
+
 ## Repository layout
 
 ```

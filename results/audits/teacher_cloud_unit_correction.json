@@ -1,0 +1,4942 @@
+{
+  "val": {
+    "n": 90,
+    "legacy_cloud_max_reconstruction_error": 0.0,
+    "medians": {
+      "D8": {
+        "depth": 0.03376650888074416,
+        "chamfer_legacy": 0.22822860445290696,
+        "chamfer_corrected": 0.05772797274626735
+      },
+      "M3b_v1": {
+        "depth": 0.03643530721696575,
+        "chamfer_legacy": 0.23555546702988106,
+        "chamfer_corrected": 0.05830224463380615
+      },
+      "M3b_gamma1.5": {
+        "depth": 0.03542594698404051,
+        "chamfer_legacy": 0.2366680994809709,
+        "chamfer_corrected": 0.05712188263895644
+      },
+      "M3b_gamma2": {
+        "depth": 0.03481502579516937,
+        "chamfer_legacy": 0.24275325188213126,
+        "chamfer_corrected": 0.058084235505097684
+      },
+      "M3b_gamma1.5_rdim512": {
+        "depth": 0.035409497853621394,
+        "chamfer_legacy": 0.23632645276772787,
+        "chamfer_corrected": 0.05792912270130904
+      }
+    },
+    "per_object": {
+      "My_Little_Pony_Princess_Celestia": {
+        "D8": {
+          "depth": 0.054524803088245706,
+          "chamfer_legacy": 0.0767951824303667,
+          "chamfer_corrected": 0.08413397627257432
+        },
+        "M3b_v1": {
+          "depth": 0.046158221774384986,
+          "chamfer_legacy": 0.06384627186967343,
+          "chamfer_corrected": 0.06571570607172154
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.038369414754941406,
+          "chamfer_legacy": 0.06180123272713834,
+          "chamfer_corrected": 0.05652074724565796
+        },
+        "M3b_gamma2": {
+          "depth": 0.03259778616797957,
+          "chamfer_legacy": 0.061382617887455665,
+          "chamfer_corrected": 0.049493168580935554
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03831309431578668,
+          "chamfer_legacy": 0.06137090229105268,
+          "chamfer_corrected": 0.05562457520716017
+        }
+      },
+      "Nordic_Ware_Original_Bundt_Pan": {
+        "D8": {
+          "depth": 0.09611339164462163,
+          "chamfer_legacy": 0.16273096058231173,
+          "chamfer_corrected": 0.08683672028081131
+        },
+        "M3b_v1": {
+          "depth": 0.07889698125058578,
+          "chamfer_legacy": 0.16029586079524344,
+          "chamfer_corrected": 0.07046187335709284
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.07283123661827834,
+          "chamfer_legacy": 0.16328881618164273,
+          "chamfer_corrected": 0.06652826581744117
+        },
+        "M3b_gamma2": {
+          "depth": 0.0704811781704565,
+          "chamfer_legacy": 0.16427630161321796,
+          "chamfer_corrected": 0.06600909793999821
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.07339484987559117,
+          "chamfer_legacy": 0.162571047093099,
+          "chamfer_corrected": 0.06640748336286832
+        }
+      },
+      "Perricone_MD_AcylGlutathione_Eye_Lid_Serum": {
+        "D8": {
+          "depth": 0.04446304788607287,
+          "chamfer_legacy": 0.3382714331991592,
+          "chamfer_corrected": 0.08609444906023574
+        },
+        "M3b_v1": {
+          "depth": 0.062498992308182386,
+          "chamfer_legacy": 0.3272795903528267,
+          "chamfer_corrected": 0.08427952139646401
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.05976564063515582,
+          "chamfer_legacy": 0.3197603308109615,
+          "chamfer_corrected": 0.07821324110447783
+        },
+        "M3b_gamma2": {
+          "depth": 0.058078274012387875,
+          "chamfer_legacy": 0.32276784864015073,
+          "chamfer_corrected": 0.0782044187972326
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.05873522654539309,
+          "chamfer_legacy": 0.32359918510369856,
+          "chamfer_corrected": 0.08176868665128732
+        }
+      },
+      "RESCUE_CREW": {
+        "D8": {
+          "depth": 0.06802493982732966,
+          "chamfer_legacy": 0.8811576811199524,
+          "chamfer_corrected": 0.14026342236581282
+        },
+        "M3b_v1": {
+          "depth": 0.0843235893829915,
+          "chamfer_legacy": 0.9165900173027595,
+          "chamfer_corrected": 0.17400336098493718
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.08152046544241226,
+          "chamfer_legacy": 0.9086919678651354,
+          "chamfer_corrected": 0.1666279286294985
+        },
+        "M3b_gamma2": {
+          "depth": 0.08614443829588697,
+          "chamfer_legacy": 0.9195490987093381,
+          "chamfer_corrected": 0.17757575211115845
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.08197305921273579,
+          "chamfer_legacy": 0.9101038380650002,
+          "chamfer_corrected": 0.16819311257229963
+        }
+      },
+      "Toysmith_Windem_Up_Flippin_Animals_Dog": {
+        "D8": {
+          "depth": 0.03714197192118499,
+          "chamfer_legacy": 0.3467588145514426,
+          "chamfer_corrected": 0.07881974013425533
+        },
+        "M3b_v1": {
+          "depth": 0.06068814043770136,
+          "chamfer_legacy": 0.3759081729418438,
+          "chamfer_corrected": 0.10333814701688829
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.0689847901950662,
+          "chamfer_legacy": 0.38589626001909927,
+          "chamfer_corrected": 0.1209376469977844
+        },
+        "M3b_gamma2": {
+          "depth": 0.07640596008789591,
+          "chamfer_legacy": 0.39149325690697306,
+          "chamfer_corrected": 0.1348202452028895
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.06886600644082183,
+          "chamfer_legacy": 0.38458214523243206,
+          "chamfer_corrected": 0.11936471543262353
+        }
+      },
+      "Hasbro_Cranium_Performance_and_Acting_Game": {
+        "D8": {
+          "depth": 0.02263512445088134,
+          "chamfer_legacy": 0.23084144243023763,
+          "chamfer_corrected": 0.04711507031116747
+        },
+        "M3b_v1": {
+          "depth": 0.025827677448422168,
+          "chamfer_legacy": 0.2366746347063015,
+          "chamfer_corrected": 0.05190533925758466
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.025550535001665833,
+          "chamfer_legacy": 0.23395171173114512,
+          "chamfer_corrected": 0.050771660903933646
+        },
+        "M3b_gamma2": {
+          "depth": 0.025782413460327905,
+          "chamfer_legacy": 0.23021399998969694,
+          "chamfer_corrected": 0.05040183542895359
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.026027824207245087,
+          "chamfer_legacy": 0.23318505611309306,
+          "chamfer_corrected": 0.05063419415156818
+        }
+      },
+      "Asus_Sabertooth_Z97_MARK_1_Motherboard_ATX_LGA1150_Socket": {
+        "D8": {
+          "depth": 0.030577094149663114,
+          "chamfer_legacy": 0.21351428041574783,
+          "chamfer_corrected": 0.05045915982623287
+        },
+        "M3b_v1": {
+          "depth": 0.028261253054565685,
+          "chamfer_legacy": 0.2245950505318098,
+          "chamfer_corrected": 0.049218762299851296
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.030025012119212394,
+          "chamfer_legacy": 0.21905918145076503,
+          "chamfer_corrected": 0.049701639206649134
+        },
+        "M3b_gamma2": {
+          "depth": 0.031049147822546787,
+          "chamfer_legacy": 0.21512155771938957,
+          "chamfer_corrected": 0.04952595798028427
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.0299723117579727,
+          "chamfer_legacy": 0.21807851283084556,
+          "chamfer_corrected": 0.04910458032023042
+        }
+      },
+      "Olive_Kids_Game_On_Munch_n_Lunch": {
+        "D8": {
+          "depth": 0.04663724237182022,
+          "chamfer_legacy": 0.37898721001041763,
+          "chamfer_corrected": 0.07439220343878775
+        },
+        "M3b_v1": {
+          "depth": 0.05481102536115795,
+          "chamfer_legacy": 0.38628643218704956,
+          "chamfer_corrected": 0.08666364536727697
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.05253075081808821,
+          "chamfer_legacy": 0.3806577604697134,
+          "chamfer_corrected": 0.08161484116442837
+        },
+        "M3b_gamma2": {
+          "depth": 0.05202890759039598,
+          "chamfer_legacy": 0.37988750578893093,
+          "chamfer_corrected": 0.08195817237412939
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.05235919494768037,
+          "chamfer_legacy": 0.38014734235688663,
+          "chamfer_corrected": 0.08164559821851664
+        }
+      },
+      "Perricone_MD_Hypoallergenic_Firming_Eye_Cream_05_oz": {
+        "D8": {
+          "depth": 0.03915663786031001,
+          "chamfer_legacy": 0.4578272548907022,
+          "chamfer_corrected": 0.07708604628560892
+        },
+        "M3b_v1": {
+          "depth": 0.03457714046918975,
+          "chamfer_legacy": 0.4520661165304673,
+          "chamfer_corrected": 0.06715586452916779
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.033724039726624785,
+          "chamfer_legacy": 0.4489161804274811,
+          "chamfer_corrected": 0.0698678452710316
+        },
+        "M3b_gamma2": {
+          "depth": 0.035404659998423516,
+          "chamfer_legacy": 0.4505219758122442,
+          "chamfer_corrected": 0.07187948417795262
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03425061587175368,
+          "chamfer_legacy": 0.45148398062090755,
+          "chamfer_corrected": 0.0677321879808343
+        }
+      },
+      "Top_Paw_Dog_Bowl_Blue_Paw_Bone_Ceramic_25_fl_oz_total": {
+        "D8": {
+          "depth": 0.1086084460303564,
+          "chamfer_legacy": 0.6658389778240354,
+          "chamfer_corrected": 0.15639007566715835
+        },
+        "M3b_v1": {
+          "depth": 0.09377792484232753,
+          "chamfer_legacy": 0.6452610508154779,
+          "chamfer_corrected": 0.13516184547046073
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.09230580669245561,
+          "chamfer_legacy": 0.6406929795098972,
+          "chamfer_corrected": 0.1324377566342472
+        },
+        "M3b_gamma2": {
+          "depth": 0.09259049957629767,
+          "chamfer_legacy": 0.6472775000359045,
+          "chamfer_corrected": 0.13877478291945264
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.09105950509486797,
+          "chamfer_legacy": 0.6388547402657337,
+          "chamfer_corrected": 0.1318714345909329
+        }
+      },
+      "Perricone_MD_Neuropeptide_Firming_Moisturizer": {
+        "D8": {
+          "depth": 0.04964411593951111,
+          "chamfer_legacy": 0.33766129452914717,
+          "chamfer_corrected": 0.10731780061641508
+        },
+        "M3b_v1": {
+          "depth": 0.053553217631697125,
+          "chamfer_legacy": 0.3322588433407433,
+          "chamfer_corrected": 0.09263296104947637
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.049285860504057616,
+          "chamfer_legacy": 0.3318173892395947,
+          "chamfer_corrected": 0.09200738835941763
+        },
+        "M3b_gamma2": {
+          "depth": 0.0539052813819024,
+          "chamfer_legacy": 0.3295953825074577,
+          "chamfer_corrected": 0.09200897005834126
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.05202487687002576,
+          "chamfer_legacy": 0.3308611517407453,
+          "chamfer_corrected": 0.09005551103339128
+        }
+      },
+      "Epson_DURABrite_Ultra_786_Black_Ink_Cartridge_T786120S": {
+        "D8": {
+          "depth": 0.028316690359755967,
+          "chamfer_legacy": 0.20776643662330174,
+          "chamfer_corrected": 0.046001254571331765
+        },
+        "M3b_v1": {
+          "depth": 0.036259225274729454,
+          "chamfer_legacy": 0.22620356068867012,
+          "chamfer_corrected": 0.05821001347290785
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.039699226520486686,
+          "chamfer_legacy": 0.2393844872307967,
+          "chamfer_corrected": 0.0685846363893016
+        },
+        "M3b_gamma2": {
+          "depth": 0.04250848950435293,
+          "chamfer_legacy": 0.2495020173313922,
+          "chamfer_corrected": 0.07716476148276329
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.04050803962476758,
+          "chamfer_legacy": 0.23946784942236268,
+          "chamfer_corrected": 0.06868671671305057
+        }
+      },
+      "OXO_Cookie_Spatula": {
+        "D8": {
+          "depth": 0.12606857985054146,
+          "chamfer_legacy": 0.4246887235032881,
+          "chamfer_corrected": 0.16185589900081154
+        },
+        "M3b_v1": {
+          "depth": 0.10658668161228951,
+          "chamfer_legacy": 0.37947570027006244,
+          "chamfer_corrected": 0.14435412179220836
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.1224751140206002,
+          "chamfer_legacy": 0.39860946751524495,
+          "chamfer_corrected": 0.1523997059207169
+        },
+        "M3b_gamma2": {
+          "depth": 0.14232641571056803,
+          "chamfer_legacy": 0.44658310940001045,
+          "chamfer_corrected": 0.17872563014595222
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.11963678176625356,
+          "chamfer_legacy": 0.3977098800826779,
+          "chamfer_corrected": 0.15114951390530362
+        }
+      },
+      "Reebok_KAMIKAZE_II_MID": {
+        "D8": {
+          "depth": 0.03877994591636627,
+          "chamfer_legacy": 0.0868447080556689,
+          "chamfer_corrected": 0.05519549853254836
+        },
+        "M3b_v1": {
+          "depth": 0.03050300432298096,
+          "chamfer_legacy": 0.07100409761054123,
+          "chamfer_corrected": 0.04323464783279103
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.02657386363341319,
+          "chamfer_legacy": 0.06921774192364526,
+          "chamfer_corrected": 0.03969462673620223
+        },
+        "M3b_gamma2": {
+          "depth": 0.023702936581374134,
+          "chamfer_legacy": 0.06839390102094486,
+          "chamfer_corrected": 0.03643865693224313
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.026010086407357857,
+          "chamfer_legacy": 0.06861644905581792,
+          "chamfer_corrected": 0.03905341136007923
+        }
+      },
+      "Santa_Cruz_Mens_vnbiTDDt5xH": {
+        "D8": {
+          "depth": 0.02839123713038201,
+          "chamfer_legacy": 0.20262906468884476,
+          "chamfer_corrected": 0.0469787569139697
+        },
+        "M3b_v1": {
+          "depth": 0.02752071766241429,
+          "chamfer_legacy": 0.2107495479930304,
+          "chamfer_corrected": 0.049730680856860325
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.02845085217543601,
+          "chamfer_legacy": 0.2116088303660642,
+          "chamfer_corrected": 0.050604540093397495
+        },
+        "M3b_gamma2": {
+          "depth": 0.02954007397611455,
+          "chamfer_legacy": 0.2125395820293977,
+          "chamfer_corrected": 0.05154771866457647
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.02871844411535516,
+          "chamfer_legacy": 0.2116765604489982,
+          "chamfer_corrected": 0.05081920627409992
+        }
+      },
+      "Neat_Solutions_Character_Bib_2_pack": {
+        "D8": {
+          "depth": 0.09534405705170076,
+          "chamfer_legacy": 0.5426588893350318,
+          "chamfer_corrected": 0.14281134686455688
+        },
+        "M3b_v1": {
+          "depth": 0.0879854054184338,
+          "chamfer_legacy": 0.5286366846726862,
+          "chamfer_corrected": 0.12706750718848314
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.0762938623743331,
+          "chamfer_legacy": 0.5134792675087595,
+          "chamfer_corrected": 0.11218696563531569
+        },
+        "M3b_gamma2": {
+          "depth": 0.08547403272956319,
+          "chamfer_legacy": 0.5240421376515725,
+          "chamfer_corrected": 0.12279529323101014
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.07752943774130566,
+          "chamfer_legacy": 0.5135798629230199,
+          "chamfer_corrected": 0.11260676666628314
+        }
+      },
+      "Perricone_MD_AcylGlutathione_Deep_Crease_Serum": {
+        "D8": {
+          "depth": 0.032894612830124986,
+          "chamfer_legacy": 0.43048447683292773,
+          "chamfer_corrected": 0.055236819843680715
+        },
+        "M3b_v1": {
+          "depth": 0.04357735402948529,
+          "chamfer_legacy": 0.45278329048073046,
+          "chamfer_corrected": 0.07056350958221695
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03668568962130983,
+          "chamfer_legacy": 0.4360873940485452,
+          "chamfer_corrected": 0.06167154864499468
+        },
+        "M3b_gamma2": {
+          "depth": 0.03574785965745131,
+          "chamfer_legacy": 0.4349072487917629,
+          "chamfer_corrected": 0.06038333351819284
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03866996452262897,
+          "chamfer_legacy": 0.4426462319377073,
+          "chamfer_corrected": 0.06499766081164225
+        }
+      },
+      "Mastic_Gum": {
+        "D8": {
+          "depth": 0.019616936914975958,
+          "chamfer_legacy": 0.3298489751643005,
+          "chamfer_corrected": 0.06016847990078335
+        },
+        "M3b_v1": {
+          "depth": 0.017337325227429617,
+          "chamfer_legacy": 0.32289222476207347,
+          "chamfer_corrected": 0.05448872461074668
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.016455820431881568,
+          "chamfer_legacy": 0.32415457450790075,
+          "chamfer_corrected": 0.05577483829398937
+        },
+        "M3b_gamma2": {
+          "depth": 0.016816706336780007,
+          "chamfer_legacy": 0.32879668494602166,
+          "chamfer_corrected": 0.05646443509842042
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.016476687867013895,
+          "chamfer_legacy": 0.3236140016882918,
+          "chamfer_corrected": 0.05540332919335189
+        }
+      },
+      "ALPHABET_AZ_GRADIENT_WQb1ufEycSj": {
+        "D8": {
+          "depth": 0.03334310392281345,
+          "chamfer_legacy": 0.10345709257139729,
+          "chamfer_corrected": 0.03589438373834147
+        },
+        "M3b_v1": {
+          "depth": 0.039924965833529946,
+          "chamfer_legacy": 0.0924217018868145,
+          "chamfer_corrected": 0.036306396663763355
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03413687622851873,
+          "chamfer_legacy": 0.09543375991363379,
+          "chamfer_corrected": 0.0338368635271817
+        },
+        "M3b_gamma2": {
+          "depth": 0.029546581304343997,
+          "chamfer_legacy": 0.1019042091704122,
+          "chamfer_corrected": 0.031882859783055266
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.034272299745371146,
+          "chamfer_legacy": 0.09622112475718173,
+          "chamfer_corrected": 0.03370318342231454
+        }
+      },
+      "Reebok_BREAKPOINT_MID": {
+        "D8": {
+          "depth": 0.03029788355342683,
+          "chamfer_legacy": 0.09484319748450143,
+          "chamfer_corrected": 0.03830164605673722
+        },
+        "M3b_v1": {
+          "depth": 0.03075320157849385,
+          "chamfer_legacy": 0.09027413163064872,
+          "chamfer_corrected": 0.0368310954945998
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.026153150218393657,
+          "chamfer_legacy": 0.09189562814036886,
+          "chamfer_corrected": 0.033448533377049325
+        },
+        "M3b_gamma2": {
+          "depth": 0.02342419036759589,
+          "chamfer_legacy": 0.09507612147640132,
+          "chamfer_corrected": 0.03171232835367778
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.027258556151275606,
+          "chamfer_legacy": 0.09148399486724879,
+          "chamfer_corrected": 0.033386324284275015
+        }
+      },
+      "Mens_Santa_Cruz_Thong_in_Chocolate_lvxYW7lek6B": {
+        "D8": {
+          "depth": 0.023550386859289646,
+          "chamfer_legacy": 0.31547539331706415,
+          "chamfer_corrected": 0.06303527003493065
+        },
+        "M3b_v1": {
+          "depth": 0.030785319552912478,
+          "chamfer_legacy": 0.3227039588639796,
+          "chamfer_corrected": 0.06518685287967235
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.02919666838785915,
+          "chamfer_legacy": 0.32145352500661745,
+          "chamfer_corrected": 0.06440506229567719
+        },
+        "M3b_gamma2": {
+          "depth": 0.028812451527615586,
+          "chamfer_legacy": 0.32167610764875243,
+          "chamfer_corrected": 0.06427360165553905
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.030752199313675836,
+          "chamfer_legacy": 0.321545629280161,
+          "chamfer_corrected": 0.06456160856757487
+        }
+      },
+      "Office_Depot_HP_932XL_Ink_Cartridge_Black_CN053A": {
+        "D8": {
+          "depth": 0.02401856443095824,
+          "chamfer_legacy": 0.3954036517808739,
+          "chamfer_corrected": 0.04433658200156412
+        },
+        "M3b_v1": {
+          "depth": 0.025282518854439745,
+          "chamfer_legacy": 0.3977638838140307,
+          "chamfer_corrected": 0.045695326877695785
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.018933859321128024,
+          "chamfer_legacy": 0.3805377352319609,
+          "chamfer_corrected": 0.03636595904290478
+        },
+        "M3b_gamma2": {
+          "depth": 0.018146075986377616,
+          "chamfer_legacy": 0.374699062324833,
+          "chamfer_corrected": 0.034693499349140317
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.018983651217784392,
+          "chamfer_legacy": 0.38076238623663217,
+          "chamfer_corrected": 0.03676640302892279
+        }
+      },
+      "Nightmare_Before_Christmas_Collectors_Edition_Operation": {
+        "D8": {
+          "depth": 0.02635551877578006,
+          "chamfer_legacy": 0.1089855885061446,
+          "chamfer_corrected": 0.046416018283785956
+        },
+        "M3b_v1": {
+          "depth": 0.01707211603176713,
+          "chamfer_legacy": 0.1320899365299473,
+          "chamfer_corrected": 0.03399022979773477
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.015742424291122444,
+          "chamfer_legacy": 0.13464737762605958,
+          "chamfer_corrected": 0.0334333618266076
+        },
+        "M3b_gamma2": {
+          "depth": 0.015466862177071744,
+          "chamfer_legacy": 0.13601784626243874,
+          "chamfer_corrected": 0.03291195243891968
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.01553522229486426,
+          "chamfer_legacy": 0.13467951246295393,
+          "chamfer_corrected": 0.03314846195598195
+        }
+      },
+      "Jansport_School_Backpack_Blue_Streak": {
+        "D8": {
+          "depth": 0.04333930684753337,
+          "chamfer_legacy": 0.3084551043960828,
+          "chamfer_corrected": 0.08046527617534363
+        },
+        "M3b_v1": {
+          "depth": 0.05208615718970304,
+          "chamfer_legacy": 0.3419226202114747,
+          "chamfer_corrected": 0.0821454173106375
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.046533698143533794,
+          "chamfer_legacy": 0.33704847359419177,
+          "chamfer_corrected": 0.0762780254164902
+        },
+        "M3b_gamma2": {
+          "depth": 0.047754553557926765,
+          "chamfer_legacy": 0.3410623854071017,
+          "chamfer_corrected": 0.07529808129188624
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.047423681679983974,
+          "chamfer_legacy": 0.33696674499336315,
+          "chamfer_corrected": 0.07728150890649939
+        }
+      },
+      "Big_Dot_Pink_Pencil_Case": {
+        "D8": {
+          "depth": 0.02244741557986797,
+          "chamfer_legacy": 0.319031322961922,
+          "chamfer_corrected": 0.05440962623249018
+        },
+        "M3b_v1": {
+          "depth": 0.04715812099684888,
+          "chamfer_legacy": 0.34947466277229255,
+          "chamfer_corrected": 0.09087829489537844
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.052787709144053355,
+          "chamfer_legacy": 0.35884739413843814,
+          "chamfer_corrected": 0.10149122228175425
+        },
+        "M3b_gamma2": {
+          "depth": 0.057386638870694846,
+          "chamfer_legacy": 0.3675933609913362,
+          "chamfer_corrected": 0.11244939407061894
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.052092101956020126,
+          "chamfer_legacy": 0.35727449498318353,
+          "chamfer_corrected": 0.09961149994625945
+        }
+      },
+      "BAKING_UTENSILS": {
+        "D8": {
+          "depth": 0.10661597861895247,
+          "chamfer_legacy": 0.08832996755055576,
+          "chamfer_corrected": 0.07622428984509858
+        },
+        "M3b_v1": {
+          "depth": 0.04038013859025236,
+          "chamfer_legacy": 0.10099393596295231,
+          "chamfer_corrected": 0.04580103131233541
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03953017874145123,
+          "chamfer_legacy": 0.09995240199345114,
+          "chamfer_corrected": 0.044322223967979746
+        },
+        "M3b_gamma2": {
+          "depth": 0.04131658870128831,
+          "chamfer_legacy": 0.0985219217976113,
+          "chamfer_corrected": 0.044935226056078505
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.04138841887635408,
+          "chamfer_legacy": 0.09671223142828624,
+          "chamfer_corrected": 0.04742923807513866
+        }
+      },
+      "Womens_Canvas_Bahama_in_White_4UyOhP6rYGO": {
+        "D8": {
+          "depth": 0.027324655213799266,
+          "chamfer_legacy": 0.2204127990482782,
+          "chamfer_corrected": 0.055534246204939526
+        },
+        "M3b_v1": {
+          "depth": 0.03025310411660569,
+          "chamfer_legacy": 0.22235967334836884,
+          "chamfer_corrected": 0.055841945488727104
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.030602517863193512,
+          "chamfer_legacy": 0.22284675646391178,
+          "chamfer_corrected": 0.05605086917916575
+        },
+        "M3b_gamma2": {
+          "depth": 0.031769277793266104,
+          "chamfer_legacy": 0.22394744461570082,
+          "chamfer_corrected": 0.05648669753919153
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.031242109050628318,
+          "chamfer_legacy": 0.2228847113156235,
+          "chamfer_corrected": 0.056220703888206436
+        }
+      },
+      "F10_TRX_FG_ssscuo9tGxb": {
+        "D8": {
+          "depth": 0.05418020624941282,
+          "chamfer_legacy": 0.06818346299633953,
+          "chamfer_corrected": 0.06072847402393103
+        },
+        "M3b_v1": {
+          "depth": 0.05000406102922601,
+          "chamfer_legacy": 0.06347781620170306,
+          "chamfer_corrected": 0.05418594098150717
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.04675206045885985,
+          "chamfer_legacy": 0.061493072502415994,
+          "chamfer_corrected": 0.050184917631573275
+        },
+        "M3b_gamma2": {
+          "depth": 0.043859725950156775,
+          "chamfer_legacy": 0.06012792028244757,
+          "chamfer_corrected": 0.047200336413420356
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.04568608616821941,
+          "chamfer_legacy": 0.06057662216497591,
+          "chamfer_corrected": 0.04872298813941918
+        }
+      },
+      "FYW_DIVISION": {
+        "D8": {
+          "depth": 0.027489885756611675,
+          "chamfer_legacy": 0.0999872612468163,
+          "chamfer_corrected": 0.04022013104338512
+        },
+        "M3b_v1": {
+          "depth": 0.02578459634215603,
+          "chamfer_legacy": 0.09412451495399501,
+          "chamfer_corrected": 0.03814126222079869
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.023280536312397945,
+          "chamfer_legacy": 0.09479368669561489,
+          "chamfer_corrected": 0.03620889217174404
+        },
+        "M3b_gamma2": {
+          "depth": 0.020165967330749515,
+          "chamfer_legacy": 0.09672136787787015,
+          "chamfer_corrected": 0.03510893030967046
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.023306963521526086,
+          "chamfer_legacy": 0.09500441608697961,
+          "chamfer_corrected": 0.03632411686389963
+        }
+      },
+      "InterDesign_Over_Door": {
+        "D8": {
+          "depth": 0.026106624711114315,
+          "chamfer_legacy": 0.5976739295702036,
+          "chamfer_corrected": 0.1049156585993501
+        },
+        "M3b_v1": {
+          "depth": 0.06269666369878138,
+          "chamfer_legacy": 0.6750193507073261,
+          "chamfer_corrected": 0.18119283495752697
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.06816691890607661,
+          "chamfer_legacy": 0.6828125949946245,
+          "chamfer_corrected": 0.18896464296533727
+        },
+        "M3b_gamma2": {
+          "depth": 0.07394548977108101,
+          "chamfer_legacy": 0.6955303359703991,
+          "chamfer_corrected": 0.20163780204876752
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.06543208187740708,
+          "chamfer_legacy": 0.6844198602544695,
+          "chamfer_corrected": 0.19054285885423636
+        }
+      },
+      "HyperX_Cloud_II_Headset_Gun_Metal": {
+        "D8": {
+          "depth": 0.03201841094621383,
+          "chamfer_legacy": 0.24673434897116467,
+          "chamfer_corrected": 0.061533599076740914
+        },
+        "M3b_v1": {
+          "depth": 0.031982949652328785,
+          "chamfer_legacy": 0.2642983948983434,
+          "chamfer_corrected": 0.05886914955823114
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.02947317444914009,
+          "chamfer_legacy": 0.26090105769354105,
+          "chamfer_corrected": 0.05763021866800304
+        },
+        "M3b_gamma2": {
+          "depth": 0.029352547632039067,
+          "chamfer_legacy": 0.26326122139261204,
+          "chamfer_corrected": 0.056943721450431896
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.02993946510407558,
+          "chamfer_legacy": 0.2617568835296141,
+          "chamfer_corrected": 0.05797570526199329
+        }
+      },
+      "Toys_R_Us_Treat_Dispenser_Smart_Puzzle_Foobler": {
+        "D8": {
+          "depth": 0.1152662025860215,
+          "chamfer_legacy": 0.28156319586817224,
+          "chamfer_corrected": 0.10189183688106793
+        },
+        "M3b_v1": {
+          "depth": 0.11624621515495678,
+          "chamfer_legacy": 0.2914441168544451,
+          "chamfer_corrected": 0.09926170550847038
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.11613647729537038,
+          "chamfer_legacy": 0.2901470605339427,
+          "chamfer_corrected": 0.09850038197381512
+        },
+        "M3b_gamma2": {
+          "depth": 0.1136142959375637,
+          "chamfer_legacy": 0.2881493585009466,
+          "chamfer_corrected": 0.09816227105756642
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.1225973115828413,
+          "chamfer_legacy": 0.2896017134850454,
+          "chamfer_corrected": 0.09819897020204535
+        }
+      },
+      "FIRE_TRUCK": {
+        "D8": {
+          "depth": 0.10959029354337951,
+          "chamfer_legacy": 0.16017059314026433,
+          "chamfer_corrected": 0.12318338302755502
+        },
+        "M3b_v1": {
+          "depth": 0.053862559413376386,
+          "chamfer_legacy": 0.13472105852803135,
+          "chamfer_corrected": 0.06756302904705
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.045458092372363076,
+          "chamfer_legacy": 0.12910394834582278,
+          "chamfer_corrected": 0.058498395202501594
+        },
+        "M3b_gamma2": {
+          "depth": 0.040869863263872555,
+          "chamfer_legacy": 0.1267568014153545,
+          "chamfer_corrected": 0.05451781222326205
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.04631967146688164,
+          "chamfer_legacy": 0.12911053113967283,
+          "chamfer_corrected": 0.05864413864257645
+        }
+      },
+      "45oz_RAMEKIN_ASST_DEEP_COLORS": {
+        "D8": {
+          "depth": 0.2035672161384042,
+          "chamfer_legacy": 0.2722486679852505,
+          "chamfer_corrected": 0.17371142185590144
+        },
+        "M3b_v1": {
+          "depth": 0.176819906572083,
+          "chamfer_legacy": 0.21345428262058896,
+          "chamfer_corrected": 0.10017127790715094
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.19155084320245017,
+          "chamfer_legacy": 0.2693238435058424,
+          "chamfer_corrected": 0.17886136745746978
+        },
+        "M3b_gamma2": {
+          "depth": 0.195047168195855,
+          "chamfer_legacy": 0.27443405898390544,
+          "chamfer_corrected": 0.18489231693263247
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.19716357867889872,
+          "chamfer_legacy": 0.2832401113008487,
+          "chamfer_corrected": 0.19554152967390218
+        }
+      },
+      "Crazy_Shadow_2_oW4Jd10HFFr": {
+        "D8": {
+          "depth": 0.03579896423480627,
+          "chamfer_legacy": 0.13102572720846883,
+          "chamfer_corrected": 0.05753124051416916
+        },
+        "M3b_v1": {
+          "depth": 0.03732854960365942,
+          "chamfer_legacy": 0.12264670996381247,
+          "chamfer_corrected": 0.05265241550855329
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.030411896612480012,
+          "chamfer_legacy": 0.12285123761250966,
+          "chamfer_corrected": 0.051634693492192185
+        },
+        "M3b_gamma2": {
+          "depth": 0.0252681843138994,
+          "chamfer_legacy": 0.12470776912239971,
+          "chamfer_corrected": 0.05233557091103512
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.030876893887494976,
+          "chamfer_legacy": 0.12272325100355963,
+          "chamfer_corrected": 0.051187862955188936
+        }
+      },
+      "JarroDophilusFOS_Value_Size": {
+        "D8": {
+          "depth": 0.029590292724956696,
+          "chamfer_legacy": 0.3508667782029611,
+          "chamfer_corrected": 0.054776018465977266
+        },
+        "M3b_v1": {
+          "depth": 0.05346662678897254,
+          "chamfer_legacy": 0.38125240591135534,
+          "chamfer_corrected": 0.08535364562121324
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.04798449367188795,
+          "chamfer_legacy": 0.38169770707454687,
+          "chamfer_corrected": 0.07913554013539822
+        },
+        "M3b_gamma2": {
+          "depth": 0.05056040846535928,
+          "chamfer_legacy": 0.3896034277112114,
+          "chamfer_corrected": 0.08079476093890921
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.05081146903320614,
+          "chamfer_legacy": 0.38317865131971807,
+          "chamfer_corrected": 0.08296806735926092
+        }
+      },
+      "Mist_Wipe_Warmer": {
+        "D8": {
+          "depth": 0.02061039347167383,
+          "chamfer_legacy": 0.38483562294607787,
+          "chamfer_corrected": 0.046748171836036925
+        },
+        "M3b_v1": {
+          "depth": 0.0224062549750334,
+          "chamfer_legacy": 0.3920814515030789,
+          "chamfer_corrected": 0.049417094027250585
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.0189378535677963,
+          "chamfer_legacy": 0.37355279916521517,
+          "chamfer_corrected": 0.042648233254614476
+        },
+        "M3b_gamma2": {
+          "depth": 0.019331237705891055,
+          "chamfer_legacy": 0.36864182692090075,
+          "chamfer_corrected": 0.04101135328099645
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.019660144704408633,
+          "chamfer_legacy": 0.3770695278809563,
+          "chamfer_corrected": 0.043921618211435004
+        }
+      },
+      "Womens_Bluefish_2Eye_Boat_Shoe_in_Linen_Oat": {
+        "D8": {
+          "depth": 0.03695975157223973,
+          "chamfer_legacy": 0.13219281380773795,
+          "chamfer_corrected": 0.05065052320298874
+        },
+        "M3b_v1": {
+          "depth": 0.0375178860159783,
+          "chamfer_legacy": 0.1314804388994641,
+          "chamfer_corrected": 0.049775045031315815
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03723508665772354,
+          "chamfer_legacy": 0.13110062679841117,
+          "chamfer_corrected": 0.04874902185872816
+        },
+        "M3b_gamma2": {
+          "depth": 0.03670555051608264,
+          "chamfer_legacy": 0.13005159748198888,
+          "chamfer_corrected": 0.0478863711464992
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.037520820788691026,
+          "chamfer_legacy": 0.13008152921392876,
+          "chamfer_corrected": 0.048643766356132295
+        }
+      },
+      "Ecoforms_Plant_Bowl_Atlas_Low": {
+        "D8": {
+          "depth": 0.02232424627509852,
+          "chamfer_legacy": 0.567366356324483,
+          "chamfer_corrected": 0.057420365150803065
+        },
+        "M3b_v1": {
+          "depth": 0.02396951132405631,
+          "chamfer_legacy": 0.5683061032151886,
+          "chamfer_corrected": 0.0594758503902524
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.023012562099194736,
+          "chamfer_legacy": 0.5667207545569934,
+          "chamfer_corrected": 0.056925846474601
+        },
+        "M3b_gamma2": {
+          "depth": 0.02505973431924001,
+          "chamfer_legacy": 0.5725696263045004,
+          "chamfer_corrected": 0.06172451514518958
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.02370077917580124,
+          "chamfer_legacy": 0.565299247333486,
+          "chamfer_corrected": 0.05788254014062478
+        }
+      },
+      "Sienna_Brown_Croc_Tieks_Patent_Leather_Crocodile_Print_Ballet_Flats": {
+        "D8": {
+          "depth": 0.04399323676595912,
+          "chamfer_legacy": 0.1107480933250682,
+          "chamfer_corrected": 0.05325165740966036
+        },
+        "M3b_v1": {
+          "depth": 0.033740240667341104,
+          "chamfer_legacy": 0.10974045151561446,
+          "chamfer_corrected": 0.042504639509042784
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.031967557016136204,
+          "chamfer_legacy": 0.11156377240021394,
+          "chamfer_corrected": 0.0405975267034057
+        },
+        "M3b_gamma2": {
+          "depth": 0.03091961621089169,
+          "chamfer_legacy": 0.11309985609417125,
+          "chamfer_corrected": 0.03921606615858097
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03214832898471935,
+          "chamfer_legacy": 0.11103182886474379,
+          "chamfer_corrected": 0.04084462704605368
+        }
+      },
+      "Weston_No_22_Cajun_Jerky_Tonic_12_fl_oz_nLj64ZnGwDh": {
+        "D8": {
+          "depth": 0.05138338357924231,
+          "chamfer_legacy": 0.14487006366018232,
+          "chamfer_corrected": 0.08511749629801257
+        },
+        "M3b_v1": {
+          "depth": 0.04532467265688815,
+          "chamfer_legacy": 0.12956276875523356,
+          "chamfer_corrected": 0.07896898563789156
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.0411315068656847,
+          "chamfer_legacy": 0.12673032897971964,
+          "chamfer_corrected": 0.07494314225858313
+        },
+        "M3b_gamma2": {
+          "depth": 0.03767328747779192,
+          "chamfer_legacy": 0.12356735153661695,
+          "chamfer_corrected": 0.07062028893211511
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.041641235747764946,
+          "chamfer_legacy": 0.12700453022900893,
+          "chamfer_corrected": 0.07570725048711427
+        }
+      },
+      "Nescafe_16Count_Dolce_Gusto_Cappuccino_Capsules": {
+        "D8": {
+          "depth": 0.03914214218155315,
+          "chamfer_legacy": 0.6542564676286139,
+          "chamfer_corrected": 0.07245574696908885
+        },
+        "M3b_v1": {
+          "depth": 0.03244444085768916,
+          "chamfer_legacy": 0.6414225121056907,
+          "chamfer_corrected": 0.0621229795502657
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.030494206592022566,
+          "chamfer_legacy": 0.6352537117307593,
+          "chamfer_corrected": 0.06155289156235083
+        },
+        "M3b_gamma2": {
+          "depth": 0.03318098366916414,
+          "chamfer_legacy": 0.6378900144285145,
+          "chamfer_corrected": 0.06489139524362586
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.0316056310153931,
+          "chamfer_legacy": 0.6376433213254276,
+          "chamfer_corrected": 0.06274344392271719
+        }
+      },
+      "Office_Depot_Canon_CLI_8CMY_Remanufactured_Ink_Cartridges_Color_Cyan_Magenta_Yellow_3_count": {
+        "D8": {
+          "depth": 0.023298758184061547,
+          "chamfer_legacy": 0.4124058155154277,
+          "chamfer_corrected": 0.06078913904131131
+        },
+        "M3b_v1": {
+          "depth": 0.0228176990646366,
+          "chamfer_legacy": 0.40546685602696464,
+          "chamfer_corrected": 0.05910720701250585
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.02208770901867474,
+          "chamfer_legacy": 0.4009584732707516,
+          "chamfer_corrected": 0.05989098571392994
+        },
+        "M3b_gamma2": {
+          "depth": 0.022557531817903986,
+          "chamfer_legacy": 0.40329491489521335,
+          "chamfer_corrected": 0.058886815270578444
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.021993844782433325,
+          "chamfer_legacy": 0.400580934466655,
+          "chamfer_corrected": 0.05965343395273544
+        }
+      },
+      "Olive_Kids_Game_On_Lunch_Box": {
+        "D8": {
+          "depth": 0.019258424404472285,
+          "chamfer_legacy": 0.3010485169355651,
+          "chamfer_corrected": 0.05116315740504922
+        },
+        "M3b_v1": {
+          "depth": 0.019903083677896255,
+          "chamfer_legacy": 0.29887661651988506,
+          "chamfer_corrected": 0.0500571319138369
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.018779743269481133,
+          "chamfer_legacy": 0.2964088860615506,
+          "chamfer_corrected": 0.04858916749703002
+        },
+        "M3b_gamma2": {
+          "depth": 0.018558016648571485,
+          "chamfer_legacy": 0.293998552819141,
+          "chamfer_corrected": 0.04690735756855685
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.019034418502904715,
+          "chamfer_legacy": 0.2958379157921034,
+          "chamfer_corrected": 0.04828661447733311
+        }
+      },
+      "Thomas_Friends_Wooden_Railway_Ascending_Track_Riser_Pack": {
+        "D8": {
+          "depth": 0.01972732864345368,
+          "chamfer_legacy": 0.1763843411042303,
+          "chamfer_corrected": 0.04823612799251343
+        },
+        "M3b_v1": {
+          "depth": 0.015287022666807027,
+          "chamfer_legacy": 0.17618331568905118,
+          "chamfer_corrected": 0.041662943314058766
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.019018164409501572,
+          "chamfer_legacy": 0.18804774681787567,
+          "chamfer_corrected": 0.05257952126592487
+        },
+        "M3b_gamma2": {
+          "depth": 0.023762447925781097,
+          "chamfer_legacy": 0.19211027146337206,
+          "chamfer_corrected": 0.057868255729704596
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.019443569610276292,
+          "chamfer_legacy": 0.18676735199227334,
+          "chamfer_corrected": 0.05153617660248647
+        }
+      },
+      "Crayola_Model_Magic_Modeling_Material_White_3_oz": {
+        "D8": {
+          "depth": 0.0758558109015717,
+          "chamfer_legacy": 0.1145217841058038,
+          "chamfer_corrected": 0.09345328180262902
+        },
+        "M3b_v1": {
+          "depth": 0.07204947979375037,
+          "chamfer_legacy": 0.10708395173823254,
+          "chamfer_corrected": 0.0879395592144051
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.0678289065871889,
+          "chamfer_legacy": 0.10373892926346073,
+          "chamfer_corrected": 0.08528772757368484
+        },
+        "M3b_gamma2": {
+          "depth": 0.06627966082149514,
+          "chamfer_legacy": 0.10024563031608116,
+          "chamfer_corrected": 0.08208955154683939
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.06730116779163292,
+          "chamfer_legacy": 0.10246013421972633,
+          "chamfer_corrected": 0.08532775067589499
+        }
+      },
+      "Pokémon_Omega_Ruby_Alpha_Sapphire_Dual_Pack_Nintendo_3DS": {
+        "D8": {
+          "depth": 0.022950427860365608,
+          "chamfer_legacy": 0.19005345367392623,
+          "chamfer_corrected": 0.04401661395691598
+        },
+        "M3b_v1": {
+          "depth": 0.022432472419379776,
+          "chamfer_legacy": 0.19697791860414285,
+          "chamfer_corrected": 0.044395823720944805
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.021893497279381627,
+          "chamfer_legacy": 0.19464468364133541,
+          "chamfer_corrected": 0.04198772707750004
+        },
+        "M3b_gamma2": {
+          "depth": 0.020621269760051526,
+          "chamfer_legacy": 0.1917772191752296,
+          "chamfer_corrected": 0.04051033275774168
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.021363688178001286,
+          "chamfer_legacy": 0.19345645491888236,
+          "chamfer_corrected": 0.04134202944617946
+        }
+      },
+      "Perricone_MD_Health_Weight_Management_Supplements": {
+        "D8": {
+          "depth": 0.03041445966133395,
+          "chamfer_legacy": 0.6115916444692295,
+          "chamfer_corrected": 0.057816337578168495
+        },
+        "M3b_v1": {
+          "depth": 0.021226697131219927,
+          "chamfer_legacy": 0.5911240747221187,
+          "chamfer_corrected": 0.045434401122698795
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.017448920356851333,
+          "chamfer_legacy": 0.5823911165763463,
+          "chamfer_corrected": 0.040775973968678235
+        },
+        "M3b_gamma2": {
+          "depth": 0.01813701959664285,
+          "chamfer_legacy": 0.5837614281126755,
+          "chamfer_corrected": 0.042200437962906304
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.01794218081386642,
+          "chamfer_legacy": 0.5833997914969689,
+          "chamfer_corrected": 0.04157114223661526
+        }
+      },
+      "Olive_Kids_Mermaids_Pack_n_Snack_Backpack": {
+        "D8": {
+          "depth": 0.03342186299335104,
+          "chamfer_legacy": 0.3578621887511895,
+          "chamfer_corrected": 0.07413152286390406
+        },
+        "M3b_v1": {
+          "depth": 0.03343097510123488,
+          "chamfer_legacy": 0.35358233259576194,
+          "chamfer_corrected": 0.07480178815942265
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03532497652782546,
+          "chamfer_legacy": 0.34711542672706674,
+          "chamfer_corrected": 0.07636057413121211
+        },
+        "M3b_gamma2": {
+          "depth": 0.03273220315759126,
+          "chamfer_legacy": 0.34793941604525824,
+          "chamfer_corrected": 0.07625520152189175
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03411739931087199,
+          "chamfer_legacy": 0.3485415115051745,
+          "chamfer_corrected": 0.07539576608170415
+        }
+      },
+      "Nickelodeon_Teenage_Mutant_Ninja_Turtles_Leonardo": {
+        "D8": {
+          "depth": 0.06734196777586986,
+          "chamfer_legacy": 0.3741236191283152,
+          "chamfer_corrected": 0.09573783376669423
+        },
+        "M3b_v1": {
+          "depth": 0.0934204741109631,
+          "chamfer_legacy": 0.42909587238681857,
+          "chamfer_corrected": 0.14601481169635996
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.10010371567504585,
+          "chamfer_legacy": 0.4382938322490608,
+          "chamfer_corrected": 0.15357526038129918
+        },
+        "M3b_gamma2": {
+          "depth": 0.10501260904692206,
+          "chamfer_legacy": 0.44018679492885426,
+          "chamfer_corrected": 0.15505491629945384
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.10174898636906311,
+          "chamfer_legacy": 0.4414622313447404,
+          "chamfer_corrected": 0.15688194718517773
+        }
+      },
+      "LADYBUG_BEAD": {
+        "D8": {
+          "depth": 0.04200330819759479,
+          "chamfer_legacy": 0.19651423774684984,
+          "chamfer_corrected": 0.06138563279650557
+        },
+        "M3b_v1": {
+          "depth": 0.046270392581808234,
+          "chamfer_legacy": 0.19096492018464573,
+          "chamfer_corrected": 0.05839447579470444
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.043999868959447665,
+          "chamfer_legacy": 0.19717811126807525,
+          "chamfer_corrected": 0.062334493044096106
+        },
+        "M3b_gamma2": {
+          "depth": 0.043903385503922934,
+          "chamfer_legacy": 0.2045544802139105,
+          "chamfer_corrected": 0.06660974215116308
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.043641106870400626,
+          "chamfer_legacy": 0.1964790715610839,
+          "chamfer_corrected": 0.062267462160350964
+        }
+      },
+      "Colton_Wntr_Chukka_y4jO0I8JQFW": {
+        "D8": {
+          "depth": 0.03652958781750988,
+          "chamfer_legacy": 0.1254247286539864,
+          "chamfer_corrected": 0.05490966773702001
+        },
+        "M3b_v1": {
+          "depth": 0.03321298060110019,
+          "chamfer_legacy": 0.12062852872146061,
+          "chamfer_corrected": 0.049148033755711584
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.028964189214755638,
+          "chamfer_legacy": 0.12010740985153193,
+          "chamfer_corrected": 0.045521823770860226
+        },
+        "M3b_gamma2": {
+          "depth": 0.02572723923237035,
+          "chamfer_legacy": 0.12122467204925592,
+          "chamfer_corrected": 0.0439034664879256
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.029161768311378046,
+          "chamfer_legacy": 0.12040221802353196,
+          "chamfer_corrected": 0.045735497240864224
+        }
+      },
+      "Ecoforms_Plant_Saucer_S14NATURAL": {
+        "D8": {
+          "depth": 0.07335893324221368,
+          "chamfer_legacy": 0.28407282964632374,
+          "chamfer_corrected": 0.08815886458982426
+        },
+        "M3b_v1": {
+          "depth": 0.07075129871755279,
+          "chamfer_legacy": 0.26379181569802923,
+          "chamfer_corrected": 0.07432911710755759
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.06301113091456859,
+          "chamfer_legacy": 0.24103124695315492,
+          "chamfer_corrected": 0.05731791880331188
+        },
+        "M3b_gamma2": {
+          "depth": 0.06250236155731022,
+          "chamfer_legacy": 0.24179694069966748,
+          "chamfer_corrected": 0.05722386162847185
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.06681913621507357,
+          "chamfer_legacy": 0.24538181856490515,
+          "chamfer_corrected": 0.060404915019179606
+        }
+      },
+      "Perricone_MD_No_Foundation_Foundation_No_1": {
+        "D8": {
+          "depth": 0.01890753499334706,
+          "chamfer_legacy": 0.3736153375746755,
+          "chamfer_corrected": 0.038980020132069484
+        },
+        "M3b_v1": {
+          "depth": 0.020428931099608083,
+          "chamfer_legacy": 0.3822154829623069,
+          "chamfer_corrected": 0.042803490617116094
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.01921562958203056,
+          "chamfer_legacy": 0.36670685981394996,
+          "chamfer_corrected": 0.03699888738900354
+        },
+        "M3b_gamma2": {
+          "depth": 0.018694458199259897,
+          "chamfer_legacy": 0.36091602900996783,
+          "chamfer_corrected": 0.036374883201132344
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.01905355487136043,
+          "chamfer_legacy": 0.36829012650384574,
+          "chamfer_corrected": 0.037172533452232294
+        }
+      },
+      "Thomas_Friends_Wooden_Railway_Deluxe_Track_Accessory_Pack": {
+        "D8": {
+          "depth": 0.027792855167460863,
+          "chamfer_legacy": 0.20503452494705687,
+          "chamfer_corrected": 0.04845286468258022
+        },
+        "M3b_v1": {
+          "depth": 0.027623647525098813,
+          "chamfer_legacy": 0.20713007695775454,
+          "chamfer_corrected": 0.0509385157204233
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03171885404256523,
+          "chamfer_legacy": 0.221702910765392,
+          "chamfer_corrected": 0.05934482492100902
+        },
+        "M3b_gamma2": {
+          "depth": 0.04042804505836447,
+          "chamfer_legacy": 0.24370956306459507,
+          "chamfer_corrected": 0.0737542594261987
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.031067104160257736,
+          "chamfer_legacy": 0.22180248013523585,
+          "chamfer_corrected": 0.05954109540902894
+        }
+      },
+      "Pokmon_Y_Nintendo_3DS_Game": {
+        "D8": {
+          "depth": 0.02071427540907416,
+          "chamfer_legacy": 0.13903579571564464,
+          "chamfer_corrected": 0.03268635469606842
+        },
+        "M3b_v1": {
+          "depth": 0.02060836877749366,
+          "chamfer_legacy": 0.1367734160917785,
+          "chamfer_corrected": 0.03155296138374299
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.019956401777999323,
+          "chamfer_legacy": 0.1474655622088245,
+          "chamfer_corrected": 0.03468362632729536
+        },
+        "M3b_gamma2": {
+          "depth": 0.024103578830658542,
+          "chamfer_legacy": 0.15904035803361527,
+          "chamfer_corrected": 0.04163107207215701
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.02003222581939863,
+          "chamfer_legacy": 0.14635142886776262,
+          "chamfer_corrected": 0.03461232171258294
+        }
+      },
+      "Just_For_Men_Mustache_Beard_Brushin_Hair_Color_Gel_MediumDark_Brown_M40": {
+        "D8": {
+          "depth": 0.016537020457310952,
+          "chamfer_legacy": 0.27190948634654316,
+          "chamfer_corrected": 0.039370410376551895
+        },
+        "M3b_v1": {
+          "depth": 0.018342821894676037,
+          "chamfer_legacy": 0.2715471702641379,
+          "chamfer_corrected": 0.03934750461015108
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.016801100694828763,
+          "chamfer_legacy": 0.2633246794726145,
+          "chamfer_corrected": 0.03689559826492678
+        },
+        "M3b_gamma2": {
+          "depth": 0.01676594647714419,
+          "chamfer_legacy": 0.25922962752813783,
+          "chamfer_corrected": 0.03705700815844008
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.01694003530957841,
+          "chamfer_legacy": 0.2635218048002777,
+          "chamfer_corrected": 0.03690180423359004
+        }
+      },
+      "Little_Big_Planet_3_Plush_Edition": {
+        "D8": {
+          "depth": 0.03708037084734303,
+          "chamfer_legacy": 0.4343695492955587,
+          "chamfer_corrected": 0.061773207679941856
+        },
+        "M3b_v1": {
+          "depth": 0.04123563523469051,
+          "chamfer_legacy": 0.4442290832113227,
+          "chamfer_corrected": 0.06769052226091496
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.037401307433503075,
+          "chamfer_legacy": 0.43136216769816255,
+          "chamfer_corrected": 0.06267779195776813
+        },
+        "M3b_gamma2": {
+          "depth": 0.03803661916637811,
+          "chamfer_legacy": 0.43190390867758377,
+          "chamfer_corrected": 0.06376302643381432
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.0390680993831909,
+          "chamfer_legacy": 0.43524961413718416,
+          "chamfer_corrected": 0.06400201394387185
+        }
+      },
+      "BUNNY_RACER": {
+        "D8": {
+          "depth": 0.034111154768137274,
+          "chamfer_legacy": 0.20531195259192364,
+          "chamfer_corrected": 0.06785991689497939
+        },
+        "M3b_v1": {
+          "depth": 0.038725292667979735,
+          "chamfer_legacy": 0.19161127552933988,
+          "chamfer_corrected": 0.06185170280889486
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.04719781325042708,
+          "chamfer_legacy": 0.20463069059435549,
+          "chamfer_corrected": 0.07158769261961413
+        },
+        "M3b_gamma2": {
+          "depth": 0.05370826136196796,
+          "chamfer_legacy": 0.2121077289983737,
+          "chamfer_corrected": 0.0774483933199695
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.04690613687068769,
+          "chamfer_legacy": 0.2032030209584211,
+          "chamfer_corrected": 0.07038082324020024
+        }
+      },
+      "CONE_SORTING": {
+        "D8": {
+          "depth": 0.031117405822634753,
+          "chamfer_legacy": 0.37623783867768046,
+          "chamfer_corrected": 0.06265567782805206
+        },
+        "M3b_v1": {
+          "depth": 0.06538594158998479,
+          "chamfer_legacy": 0.43722995577425633,
+          "chamfer_corrected": 0.12385445724207059
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.07123219454183069,
+          "chamfer_legacy": 0.44575575958451374,
+          "chamfer_corrected": 0.13264983199755484
+        },
+        "M3b_gamma2": {
+          "depth": 0.07541181356313326,
+          "chamfer_legacy": 0.4511957067897052,
+          "chamfer_corrected": 0.13910121299762515
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.07078597519214,
+          "chamfer_legacy": 0.44464952509499456,
+          "chamfer_corrected": 0.13149884338617432
+        }
+      },
+      "Mens_Gold_Cup_ASV_Capetown_Penny_Loafer_in_Black_GkQBKqABeQN": {
+        "D8": {
+          "depth": 0.02520378852120616,
+          "chamfer_legacy": 0.18888349757445957,
+          "chamfer_corrected": 0.052410808437015774
+        },
+        "M3b_v1": {
+          "depth": 0.03177552554083795,
+          "chamfer_legacy": 0.1936992566360927,
+          "chamfer_corrected": 0.05785784565206721
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03253954710517501,
+          "chamfer_legacy": 0.19226242183488457,
+          "chamfer_corrected": 0.05670918335910294
+        },
+        "M3b_gamma2": {
+          "depth": 0.0336913223807892,
+          "chamfer_legacy": 0.1918899439052689,
+          "chamfer_corrected": 0.05678717363420784
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.032810575748668455,
+          "chamfer_legacy": 0.1926225241649882,
+          "chamfer_corrected": 0.05703237649075602
+        }
+      },
+      "REEF_ZENFUN": {
+        "D8": {
+          "depth": 0.017901707810361808,
+          "chamfer_legacy": 0.26574235058208256,
+          "chamfer_corrected": 0.051363843860325754
+        },
+        "M3b_v1": {
+          "depth": 0.02551169484793154,
+          "chamfer_legacy": 0.27158810768958686,
+          "chamfer_corrected": 0.052693414958197064
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.02199824906514787,
+          "chamfer_legacy": 0.26829402602194957,
+          "chamfer_corrected": 0.05101955222684719
+        },
+        "M3b_gamma2": {
+          "depth": 0.02292975964072405,
+          "chamfer_legacy": 0.2722180611809478,
+          "chamfer_corrected": 0.05338510482411605
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.024440056747101507,
+          "chamfer_legacy": 0.27064244421901845,
+          "chamfer_corrected": 0.05209805824959634
+        }
+      },
+      "Avengers_Thor_PLlrpYniaeB": {
+        "D8": {
+          "depth": 0.0317527043421538,
+          "chamfer_legacy": 0.5189522265260201,
+          "chamfer_corrected": 0.054719798791922306
+        },
+        "M3b_v1": {
+          "depth": 0.04726461225724776,
+          "chamfer_legacy": 0.5513713079075682,
+          "chamfer_corrected": 0.07391041827012687
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.04719875962428663,
+          "chamfer_legacy": 0.5485137699775354,
+          "chamfer_corrected": 0.07219000694654487
+        },
+        "M3b_gamma2": {
+          "depth": 0.05170283064980183,
+          "chamfer_legacy": 0.5523368174201808,
+          "chamfer_corrected": 0.07736881860824918
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.04402467519079778,
+          "chamfer_legacy": 0.5454756368607948,
+          "chamfer_corrected": 0.0687286417985999
+        }
+      },
+      "Poppin_File_Sorter_White": {
+        "D8": {
+          "depth": 0.026236521959591808,
+          "chamfer_legacy": 0.4858482472434743,
+          "chamfer_corrected": 0.058005598715548896
+        },
+        "M3b_v1": {
+          "depth": 0.01774372870626109,
+          "chamfer_legacy": 0.5128864951281236,
+          "chamfer_corrected": 0.04906493525083336
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.01737184568750133,
+          "chamfer_legacy": 0.5017577108165305,
+          "chamfer_corrected": 0.04838127081554809
+        },
+        "M3b_gamma2": {
+          "depth": 0.016189387151154033,
+          "chamfer_legacy": 0.5027510707718681,
+          "chamfer_corrected": 0.049355433917628325
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.017715166700075502,
+          "chamfer_legacy": 0.5027777944892735,
+          "chamfer_corrected": 0.04899127143505314
+        }
+      },
+      "Timberland_Mens_Earthkeepers_Newmarket_6Inch_Cupsole_Boot": {
+        "D8": {
+          "depth": 0.046083659896254486,
+          "chamfer_legacy": 0.10879220711405084,
+          "chamfer_corrected": 0.06853732857661521
+        },
+        "M3b_v1": {
+          "depth": 0.04283468974008141,
+          "chamfer_legacy": 0.09545004705454135,
+          "chamfer_corrected": 0.05477863855344496
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.037382047406774824,
+          "chamfer_legacy": 0.09186813781339082,
+          "chamfer_corrected": 0.05131992695550661
+        },
+        "M3b_gamma2": {
+          "depth": 0.033317941333136876,
+          "chamfer_legacy": 0.08983607274770432,
+          "chamfer_corrected": 0.04814912320457056
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03831010957669456,
+          "chamfer_legacy": 0.09192517585883013,
+          "chamfer_corrected": 0.051282809066514085
+        }
+      },
+      "JarroSil_Activated_Silicon": {
+        "D8": {
+          "depth": 0.019289094459542133,
+          "chamfer_legacy": 0.32179191397907403,
+          "chamfer_corrected": 0.048142243285537664
+        },
+        "M3b_v1": {
+          "depth": 0.03609317606532883,
+          "chamfer_legacy": 0.35243279096229835,
+          "chamfer_corrected": 0.06588555139157974
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.030897814320613448,
+          "chamfer_legacy": 0.3464377459007013,
+          "chamfer_corrected": 0.05972354730625663
+        },
+        "M3b_gamma2": {
+          "depth": 0.03090766421509289,
+          "chamfer_legacy": 0.3456800602314711,
+          "chamfer_corrected": 0.05971115386487607
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03402939126296617,
+          "chamfer_legacy": 0.35095537911121155,
+          "chamfer_corrected": 0.06352622284470764
+        }
+      },
+      "Epson_LabelWorks_LC5WBN9_Tape_reel_labels_071_x_295_Roll_Black_on_White": {
+        "D8": {
+          "depth": 0.036610859403281314,
+          "chamfer_legacy": 0.3139817263097108,
+          "chamfer_corrected": 0.052200323466922056
+        },
+        "M3b_v1": {
+          "depth": 0.038032806446719705,
+          "chamfer_legacy": 0.31370177441108316,
+          "chamfer_corrected": 0.05170010439479063
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.034946026147023725,
+          "chamfer_legacy": 0.3096256460314231,
+          "chamfer_corrected": 0.04941788187410699
+        },
+        "M3b_gamma2": {
+          "depth": 0.03422539159191522,
+          "chamfer_legacy": 0.3057978409220364,
+          "chamfer_corrected": 0.04818463670537851
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03389735105392388,
+          "chamfer_legacy": 0.30814320163271725,
+          "chamfer_corrected": 0.04857636388030849
+        }
+      },
+      "Aroma_Stainless_Steel_Milk_Frother_2_Cup": {
+        "D8": {
+          "depth": 0.09367388274055277,
+          "chamfer_legacy": 0.2540042095222061,
+          "chamfer_corrected": 0.12188960960235296
+        },
+        "M3b_v1": {
+          "depth": 0.09013296954666206,
+          "chamfer_legacy": 0.2510040956435899,
+          "chamfer_corrected": 0.11169604895490984
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.08844580420688933,
+          "chamfer_legacy": 0.24938178135589362,
+          "chamfer_corrected": 0.10401250247825175
+        },
+        "M3b_gamma2": {
+          "depth": 0.08653328335012311,
+          "chamfer_legacy": 0.2473495860329478,
+          "chamfer_corrected": 0.10073805014445883
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.08752215259163004,
+          "chamfer_legacy": 0.24674496214294656,
+          "chamfer_corrected": 0.10579019952971433
+        }
+      },
+      "Home_Fashions_Washcloth_Olive_Green": {
+        "D8": {
+          "depth": 0.03523569877096237,
+          "chamfer_legacy": 0.15955182859496986,
+          "chamfer_corrected": 0.04609110774391739
+        },
+        "M3b_v1": {
+          "depth": 0.03582447839961256,
+          "chamfer_legacy": 0.14798200938920072,
+          "chamfer_corrected": 0.04376240497865053
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.035901175291688264,
+          "chamfer_legacy": 0.15464271185673195,
+          "chamfer_corrected": 0.04577309953975793
+        },
+        "M3b_gamma2": {
+          "depth": 0.03666198392134007,
+          "chamfer_legacy": 0.16124901229300873,
+          "chamfer_corrected": 0.047819574156814655
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.035959396761152784,
+          "chamfer_legacy": 0.15513087372270168,
+          "chamfer_corrected": 0.04579610537266257
+        }
+      },
+      "DPC_Thinsulate_Isolate_Gloves_Brown": {
+        "D8": {
+          "depth": 0.05479675016800585,
+          "chamfer_legacy": 0.2840639872741294,
+          "chamfer_corrected": 0.08666542402055769
+        },
+        "M3b_v1": {
+          "depth": 0.041534760841797386,
+          "chamfer_legacy": 0.25382148960304163,
+          "chamfer_corrected": 0.06247949661783932
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.051256468282572215,
+          "chamfer_legacy": 0.2735134245864468,
+          "chamfer_corrected": 0.07902091812082812
+        },
+        "M3b_gamma2": {
+          "depth": 0.05851450639724586,
+          "chamfer_legacy": 0.28364388953057484,
+          "chamfer_corrected": 0.08765273684851542
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.050427626368616175,
+          "chamfer_legacy": 0.27146994357096166,
+          "chamfer_corrected": 0.07703671925246985
+        }
+      },
+      "Womens_Canvas_Bahama_in_White_UfZPHGQpvz0": {
+        "D8": {
+          "depth": 0.029056055399815553,
+          "chamfer_legacy": 0.1590624972710616,
+          "chamfer_corrected": 0.0576396079143662
+        },
+        "M3b_v1": {
+          "depth": 0.028718615476980756,
+          "chamfer_legacy": 0.19223068902522464,
+          "chamfer_corrected": 0.04746584574622997
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.027885981267939487,
+          "chamfer_legacy": 0.19147767964746457,
+          "chamfer_corrected": 0.047596867363576996
+        },
+        "M3b_gamma2": {
+          "depth": 0.02601515788716533,
+          "chamfer_legacy": 0.192363778827387,
+          "chamfer_corrected": 0.04822515075676731
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.027640959262588465,
+          "chamfer_legacy": 0.19177343768166305,
+          "chamfer_corrected": 0.04719439096178066
+        }
+      },
+      "Sorry_Sliders_Board_Game": {
+        "D8": {
+          "depth": 0.0162956226792043,
+          "chamfer_legacy": 0.16917752055198007,
+          "chamfer_corrected": 0.0314773979176672
+        },
+        "M3b_v1": {
+          "depth": 0.012795601221218991,
+          "chamfer_legacy": 0.1812109855007563,
+          "chamfer_corrected": 0.029012121622647335
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.012964040066680893,
+          "chamfer_legacy": 0.17837580218583274,
+          "chamfer_corrected": 0.027567468015510077
+        },
+        "M3b_gamma2": {
+          "depth": 0.01316209999291397,
+          "chamfer_legacy": 0.17476180020714388,
+          "chamfer_corrected": 0.027126076736946208
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.01296416511910578,
+          "chamfer_legacy": 0.17764313492005146,
+          "chamfer_corrected": 0.027618864675051688
+        }
+      },
+      "Reebok_SH_PRIME_COURT_MID": {
+        "D8": {
+          "depth": 0.041853508442497724,
+          "chamfer_legacy": 0.09477758731856561,
+          "chamfer_corrected": 0.049915080163796505
+        },
+        "M3b_v1": {
+          "depth": 0.039068616262024236,
+          "chamfer_legacy": 0.08639598650366073,
+          "chamfer_corrected": 0.0438445453619529
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03476225553145268,
+          "chamfer_legacy": 0.08522487611495587,
+          "chamfer_corrected": 0.03989328815000709
+        },
+        "M3b_gamma2": {
+          "depth": 0.0309802636765745,
+          "chamfer_legacy": 0.08576252005311863,
+          "chamfer_corrected": 0.037295865660317964
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.034859598946090004,
+          "chamfer_legacy": 0.08471143766191813,
+          "chamfer_corrected": 0.040083878748814805
+        }
+      },
+      "Epson_273XL_Ink_Cartridge_Magenta": {
+        "D8": {
+          "depth": 0.025055034813816567,
+          "chamfer_legacy": 0.17203590021666032,
+          "chamfer_corrected": 0.04800583268071394
+        },
+        "M3b_v1": {
+          "depth": 0.03661138915920205,
+          "chamfer_legacy": 0.18437535458457122,
+          "chamfer_corrected": 0.06184080057966758
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03931274631600237,
+          "chamfer_legacy": 0.19217707808073,
+          "chamfer_corrected": 0.06784406698759438
+        },
+        "M3b_gamma2": {
+          "depth": 0.040098470096046585,
+          "chamfer_legacy": 0.19700464278094318,
+          "chamfer_corrected": 0.07070134454984345
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03855780827561858,
+          "chamfer_legacy": 0.19083868119139694,
+          "chamfer_corrected": 0.066397036000529
+        }
+      },
+      "Markings_Letter_Holder": {
+        "D8": {
+          "depth": 0.09937893042266613,
+          "chamfer_legacy": 0.14406069999371163,
+          "chamfer_corrected": 0.09024712348592756
+        },
+        "M3b_v1": {
+          "depth": 0.059632456625045696,
+          "chamfer_legacy": 0.1318037707200898,
+          "chamfer_corrected": 0.07341447088173929
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.0547165863440183,
+          "chamfer_legacy": 0.13057613899073217,
+          "chamfer_corrected": 0.06380741952427248
+        },
+        "M3b_gamma2": {
+          "depth": 0.050388386879126154,
+          "chamfer_legacy": 0.1306013703718205,
+          "chamfer_corrected": 0.05830021528049077
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.05498545416145367,
+          "chamfer_legacy": 0.1305867766879587,
+          "chamfer_corrected": 0.0639902067858254
+        }
+      },
+      "Threshold_Salad_Plate_Square_Rim_Porcelain": {
+        "D8": {
+          "depth": 0.020031080423819292,
+          "chamfer_legacy": 0.06538530960552315,
+          "chamfer_corrected": 0.027063203047684677
+        },
+        "M3b_v1": {
+          "depth": 0.022773620368250265,
+          "chamfer_legacy": 0.06184426145245446,
+          "chamfer_corrected": 0.030306912393410684
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.017730445349657065,
+          "chamfer_legacy": 0.06574640826443728,
+          "chamfer_corrected": 0.02718954015250749
+        },
+        "M3b_gamma2": {
+          "depth": 0.015268469170145512,
+          "chamfer_legacy": 0.07014267911076823,
+          "chamfer_corrected": 0.027071699055643134
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.01783493521415635,
+          "chamfer_legacy": 0.06506757765110117,
+          "chamfer_corrected": 0.027022421452618413
+        }
+      },
+      "GEOMETRIC_SORTING_BOARD": {
+        "D8": {
+          "depth": 0.025790909851414662,
+          "chamfer_legacy": 0.2127577585975494,
+          "chamfer_corrected": 0.03789029929902227
+        },
+        "M3b_v1": {
+          "depth": 0.03562824366795622,
+          "chamfer_legacy": 0.2344362993534606,
+          "chamfer_corrected": 0.04446156394015253
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03552691744025556,
+          "chamfer_legacy": 0.2264588109385086,
+          "chamfer_corrected": 0.042757987910083964
+        },
+        "M3b_gamma2": {
+          "depth": 0.04015553134938141,
+          "chamfer_legacy": 0.2381605379986898,
+          "chamfer_corrected": 0.04726193352453077
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.0371095132602815,
+          "chamfer_legacy": 0.22688740222791803,
+          "chamfer_corrected": 0.04368109020630051
+        }
+      },
+      "Hasbro_Life_Board_Game": {
+        "D8": {
+          "depth": 0.02718254323766533,
+          "chamfer_legacy": 0.1395895404248704,
+          "chamfer_corrected": 0.04929037896708906
+        },
+        "M3b_v1": {
+          "depth": 0.021695281797742966,
+          "chamfer_legacy": 0.1489680069339821,
+          "chamfer_corrected": 0.04338687462242048
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.019832746591561843,
+          "chamfer_legacy": 0.14628987499661078,
+          "chamfer_corrected": 0.0419446410870684
+        },
+        "M3b_gamma2": {
+          "depth": 0.019129218037546192,
+          "chamfer_legacy": 0.14351074286498006,
+          "chamfer_corrected": 0.040649606855163806
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.01974710177646724,
+          "chamfer_legacy": 0.1455441663745584,
+          "chamfer_corrected": 0.041618823637838614
+        }
+      },
+      "Whey_Protein_Chocolate_12_Packets": {
+        "D8": {
+          "depth": 0.043811501124033286,
+          "chamfer_legacy": 0.49716399759918295,
+          "chamfer_corrected": 0.07833514530056872
+        },
+        "M3b_v1": {
+          "depth": 0.04187682043749383,
+          "chamfer_legacy": 0.49669964957233814,
+          "chamfer_corrected": 0.0763302765039313
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.0424928839981617,
+          "chamfer_legacy": 0.4919280376961761,
+          "chamfer_corrected": 0.07750303972551573
+        },
+        "M3b_gamma2": {
+          "depth": 0.04166550162752264,
+          "chamfer_legacy": 0.4929731879790607,
+          "chamfer_corrected": 0.07716529559018234
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.042848232374451845,
+          "chamfer_legacy": 0.4936705097108262,
+          "chamfer_corrected": 0.0779838717257303
+        }
+      },
+      "Cole_Hardware_Dishtowel_Red": {
+        "D8": {
+          "depth": 0.04047646356139126,
+          "chamfer_legacy": 0.17232363019042146,
+          "chamfer_corrected": 0.050758899509246974
+        },
+        "M3b_v1": {
+          "depth": 0.030192353642529847,
+          "chamfer_legacy": 0.18628821760389966,
+          "chamfer_corrected": 0.05605878225014303
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.029755112493679518,
+          "chamfer_legacy": 0.17913064618870536,
+          "chamfer_corrected": 0.05204222785151264
+        },
+        "M3b_gamma2": {
+          "depth": 0.0301041371330102,
+          "chamfer_legacy": 0.17578683060045086,
+          "chamfer_corrected": 0.049664959250368054
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.030185696346114295,
+          "chamfer_legacy": 0.18050490859233081,
+          "chamfer_corrected": 0.05275957571215964
+        }
+      },
+      "Canon_Pixma_Ink_Cartridge_8_Red": {
+        "D8": {
+          "depth": 0.034536801382688526,
+          "chamfer_legacy": 0.1763564289711834,
+          "chamfer_corrected": 0.06166940675322385
+        },
+        "M3b_v1": {
+          "depth": 0.030629644239269414,
+          "chamfer_legacy": 0.1799114726552022,
+          "chamfer_corrected": 0.06188821146666158
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.02580634339522299,
+          "chamfer_legacy": 0.18610817669882532,
+          "chamfer_corrected": 0.06313764774482768
+        },
+        "M3b_gamma2": {
+          "depth": 0.025983133025067856,
+          "chamfer_legacy": 0.19328416377770138,
+          "chamfer_corrected": 0.06488586594611345
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.026182681297375034,
+          "chamfer_legacy": 0.18626773729745508,
+          "chamfer_corrected": 0.06278252975942472
+        }
+      },
+      "SNAIL_MEASURING_TAPE": {
+        "D8": {
+          "depth": 0.047247973177583974,
+          "chamfer_legacy": 0.11595064247057582,
+          "chamfer_corrected": 0.053396717257875266
+        },
+        "M3b_v1": {
+          "depth": 0.04245879131696328,
+          "chamfer_legacy": 0.11087232882677679,
+          "chamfer_corrected": 0.047606813430145445
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.04098410910184952,
+          "chamfer_legacy": 0.10949517459412325,
+          "chamfer_corrected": 0.04484460740731887
+        },
+        "M3b_gamma2": {
+          "depth": 0.040222340368224,
+          "chamfer_legacy": 0.10908368407819766,
+          "chamfer_corrected": 0.04311661436233531
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03936150056380382,
+          "chamfer_legacy": 0.10868861068933305,
+          "chamfer_corrected": 0.044284413470651485
+        }
+      },
+      "Asus_Sabertooth_990FX_20_Motherboard_ATX_Socket_AM3": {
+        "D8": {
+          "depth": 0.01834747047742935,
+          "chamfer_legacy": 0.2256157664755763,
+          "chamfer_corrected": 0.03905473283878873
+        },
+        "M3b_v1": {
+          "depth": 0.01953156609567476,
+          "chamfer_legacy": 0.2367010708020138,
+          "chamfer_corrected": 0.0398230261860005
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.01999901703475404,
+          "chamfer_legacy": 0.2326465067483831,
+          "chamfer_corrected": 0.039060101743977275
+        },
+        "M3b_gamma2": {
+          "depth": 0.0189604493420059,
+          "chamfer_legacy": 0.22961610586099904,
+          "chamfer_corrected": 0.03800195805273152
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.01971149006854607,
+          "chamfer_legacy": 0.23261317758843217,
+          "chamfer_corrected": 0.03880349589200449
+        }
+      },
+      "Hyaluronic_Acid": {
+        "D8": {
+          "depth": 0.02909942140143626,
+          "chamfer_legacy": 0.318900596304616,
+          "chamfer_corrected": 0.06586939743453651
+        },
+        "M3b_v1": {
+          "depth": 0.025461399791856063,
+          "chamfer_legacy": 0.3165817940642211,
+          "chamfer_corrected": 0.05770068252528827
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.0256201581588736,
+          "chamfer_legacy": 0.31289815609664917,
+          "chamfer_corrected": 0.05971161805290541
+        },
+        "M3b_gamma2": {
+          "depth": 0.02742986261340684,
+          "chamfer_legacy": 0.316485423941659,
+          "chamfer_corrected": 0.060670054986413764
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.025828974657727585,
+          "chamfer_legacy": 0.3126196362171856,
+          "chamfer_corrected": 0.05872043346513185
+        }
+      },
+      "Transformers_Age_of_Extinction_Mega_1Step_Bumblebee_Figure": {
+        "D8": {
+          "depth": 0.042640592776135355,
+          "chamfer_legacy": 0.23387113979995236,
+          "chamfer_corrected": 0.07030054917582648
+        },
+        "M3b_v1": {
+          "depth": 0.0448629074132592,
+          "chamfer_legacy": 0.2734363626398602,
+          "chamfer_corrected": 0.07659527064816586
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.04521349627113033,
+          "chamfer_legacy": 0.28602350315840125,
+          "chamfer_corrected": 0.08109742875143282
+        },
+        "M3b_gamma2": {
+          "depth": 0.04865482548734822,
+          "chamfer_legacy": 0.2951940191838804,
+          "chamfer_corrected": 0.08309116926472557
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.045229736050743555,
+          "chamfer_legacy": 0.2864625668371017,
+          "chamfer_corrected": 0.08085444061399338
+        }
+      },
+      "Cole_Hardware_Antislip_Surfacing_White_2_x_60": {
+        "D8": {
+          "depth": 0.046734754790485084,
+          "chamfer_legacy": 0.5333894371301163,
+          "chamfer_corrected": 0.07243762617867196
+        },
+        "M3b_v1": {
+          "depth": 0.06798339920299845,
+          "chamfer_legacy": 0.4551440849425613,
+          "chamfer_corrected": 0.09157677585755261
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.07613329489925613,
+          "chamfer_legacy": 0.42979557047986866,
+          "chamfer_corrected": 0.0972849070986655
+        },
+        "M3b_gamma2": {
+          "depth": 0.07426661034714582,
+          "chamfer_legacy": 0.4518989740978673,
+          "chamfer_corrected": 0.09108891853627334
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.0746187361015935,
+          "chamfer_legacy": 0.43456854654790733,
+          "chamfer_corrected": 0.09480959314493109
+        }
+      },
+      "Mens_Billfish_Ultra_Lite_Boat_Shoe_in_Dark_Brown_Blue_c6zDZTtRJr6": {
+        "D8": {
+          "depth": 0.0331165214663937,
+          "chamfer_legacy": 0.19811158168447285,
+          "chamfer_corrected": 0.054163217797529736
+        },
+        "M3b_v1": {
+          "depth": 0.03483828365056819,
+          "chamfer_legacy": 0.19936954959988903,
+          "chamfer_corrected": 0.05497499129723696
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03723600051704665,
+          "chamfer_legacy": 0.20489052873351313,
+          "chamfer_corrected": 0.05674165660385617
+        },
+        "M3b_gamma2": {
+          "depth": 0.03976073194592025,
+          "chamfer_legacy": 0.2089753016078854,
+          "chamfer_corrected": 0.05853318477323654
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03768435709805626,
+          "chamfer_legacy": 0.20465383693529374,
+          "chamfer_corrected": 0.05683388270754955
+        }
+      },
+      "LEGO_Duplo_Build_and_Play_Box_4629": {
+        "D8": {
+          "depth": 0.04805983274527511,
+          "chamfer_legacy": 0.09092078150085374,
+          "chamfer_corrected": 0.07596845686245296
+        },
+        "M3b_v1": {
+          "depth": 0.03960206508177809,
+          "chamfer_legacy": 0.08731421924304039,
+          "chamfer_corrected": 0.06199269777173377
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.034084641676333974,
+          "chamfer_legacy": 0.08797049175112207,
+          "chamfer_corrected": 0.05690183594929041
+        },
+        "M3b_gamma2": {
+          "depth": 0.03031806592605648,
+          "chamfer_legacy": 0.08816316236270401,
+          "chamfer_corrected": 0.053190233621490765
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03420588935132923,
+          "chamfer_legacy": 0.08799027925984003,
+          "chamfer_corrected": 0.056604125850721373
+        }
+      },
+      "Polar_Herring_Fillets_Smoked_Peppered_705_oz_total": {
+        "D8": {
+          "depth": 0.09906530826374083,
+          "chamfer_legacy": 0.12531334055596008,
+          "chamfer_corrected": 0.1465863291014466
+        },
+        "M3b_v1": {
+          "depth": 0.07591508995019314,
+          "chamfer_legacy": 0.11450228617916466,
+          "chamfer_corrected": 0.10680685745199123
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.07841325571159274,
+          "chamfer_legacy": 0.11511602586297717,
+          "chamfer_corrected": 0.10650374062627796
+        },
+        "M3b_gamma2": {
+          "depth": 0.07374521651140084,
+          "chamfer_legacy": 0.11131364929376888,
+          "chamfer_corrected": 0.09556247502928825
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.07755357074437094,
+          "chamfer_legacy": 0.11423913089877127,
+          "chamfer_corrected": 0.10625475423472328
+        }
+      },
+      "Grand_Prix": {
+        "D8": {
+          "depth": 0.029165836591244623,
+          "chamfer_legacy": 0.20622422056927645,
+          "chamfer_corrected": 0.05355431740418978
+        },
+        "M3b_v1": {
+          "depth": 0.031612954227194,
+          "chamfer_legacy": 0.20188493102382682,
+          "chamfer_corrected": 0.053284644631470264
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03652824323345874,
+          "chamfer_legacy": 0.2048181663662073,
+          "chamfer_corrected": 0.05617587293392918
+        },
+        "M3b_gamma2": {
+          "depth": 0.03986015161897523,
+          "chamfer_legacy": 0.2082901929260294,
+          "chamfer_corrected": 0.05929214294044724
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.036355229425640866,
+          "chamfer_legacy": 0.20388142035812207,
+          "chamfer_corrected": 0.05619833201350814
+        }
+      }
+    },
+    "paired_m3b_gamma1p5_minus_d8_corrected_chamfer": {
+      "median_difference": -0.0022661661613924446,
+      "ci95": [
+        -0.004290446182823704,
+        -0.00033114991881901326
+      ]
+    }
+  },
+  "test": {
+    "n": 90,
+    "legacy_cloud_max_reconstruction_error": 0.0,
+    "medians": {
+      "D8": {
+        "depth": 0.038428081591361574,
+        "chamfer_legacy": 0.213244799764377,
+        "chamfer_corrected": 0.05825822166550663
+      },
+      "M3b_v1": {
+        "depth": 0.03558296781111148,
+        "chamfer_legacy": 0.21114376708620136,
+        "chamfer_corrected": 0.054923959756613426
+      },
+      "M3b_gamma1.5": {
+        "depth": 0.03509493204094948,
+        "chamfer_legacy": 0.2140524477729932,
+        "chamfer_corrected": 0.054145773750205926
+      },
+      "M3b_gamma2": {
+        "depth": 0.03558167912628279,
+        "chamfer_legacy": 0.21673245320311102,
+        "chamfer_corrected": 0.053105979595352605
+      },
+      "M3b_gamma1.5_rdim512": {
+        "depth": 0.03469138116374418,
+        "chamfer_legacy": 0.21356508922670814,
+        "chamfer_corrected": 0.05370931261860229
+      }
+    },
+    "per_object": {
+      "Office_Depot_HP_950XL_Ink_Cartridge_Black_CN045AN": {
+        "D8": {
+          "depth": 0.04198636687312099,
+          "chamfer_legacy": 0.2782549793262631,
+          "chamfer_corrected": 0.07244169024006258
+        },
+        "M3b_v1": {
+          "depth": 0.04338964090811587,
+          "chamfer_legacy": 0.2728550991377386,
+          "chamfer_corrected": 0.06957857177445129
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.035190817594270424,
+          "chamfer_legacy": 0.27298616107857665,
+          "chamfer_corrected": 0.06981449371018762
+        },
+        "M3b_gamma2": {
+          "depth": 0.03238449756381981,
+          "chamfer_legacy": 0.2731267096706695,
+          "chamfer_corrected": 0.06973758896651586
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.034575071212220504,
+          "chamfer_legacy": 0.27217555305667296,
+          "chamfer_corrected": 0.06924635555160644
+        }
+      },
+      "Office_Depot_HP_2_Remanufactured_Ink_Cartridges_Color_Cyan_Magenta_Yellow_3_count": {
+        "D8": {
+          "depth": 0.023699218160552565,
+          "chamfer_legacy": 0.34312056722352813,
+          "chamfer_corrected": 0.039838047627485704
+        },
+        "M3b_v1": {
+          "depth": 0.021247262771432032,
+          "chamfer_legacy": 0.335728677295285,
+          "chamfer_corrected": 0.03659868564811718
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.0185407147297693,
+          "chamfer_legacy": 0.3233370126996128,
+          "chamfer_corrected": 0.03542387583045534
+        },
+        "M3b_gamma2": {
+          "depth": 0.018211212240288543,
+          "chamfer_legacy": 0.31773147880641583,
+          "chamfer_corrected": 0.03601829898257492
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.018685007366595632,
+          "chamfer_legacy": 0.3224521195928558,
+          "chamfer_corrected": 0.034888285103101456
+        }
+      },
+      "Kotobuki_Saucer_Dragon_Fly": {
+        "D8": {
+          "depth": 0.04686815257612572,
+          "chamfer_legacy": 0.3101689803689176,
+          "chamfer_corrected": 0.06136079337031505
+        },
+        "M3b_v1": {
+          "depth": 0.028700555844554138,
+          "chamfer_legacy": 0.28167676299758565,
+          "chamfer_corrected": 0.0439603399088115
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.02886182541934776,
+          "chamfer_legacy": 0.26953698432991535,
+          "chamfer_corrected": 0.04032199968730306
+        },
+        "M3b_gamma2": {
+          "depth": 0.027866202816003965,
+          "chamfer_legacy": 0.27320329689869244,
+          "chamfer_corrected": 0.04093834098008886
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.027839556437095864,
+          "chamfer_legacy": 0.26893455840147007,
+          "chamfer_corrected": 0.03936800464977973
+        }
+      },
+      "CAR_CARRIER_TRAIN": {
+        "D8": {
+          "depth": 0.04678415284235383,
+          "chamfer_legacy": 0.10315007609652718,
+          "chamfer_corrected": 0.05183443711076098
+        },
+        "M3b_v1": {
+          "depth": 0.03560508102531079,
+          "chamfer_legacy": 0.09682809892013433,
+          "chamfer_corrected": 0.040068794516071204
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.0363563954908081,
+          "chamfer_legacy": 0.09766983161128737,
+          "chamfer_corrected": 0.041068195377028535
+        },
+        "M3b_gamma2": {
+          "depth": 0.03560935112471972,
+          "chamfer_legacy": 0.0990433102045645,
+          "chamfer_corrected": 0.04099144922273182
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.036864814822578515,
+          "chamfer_legacy": 0.09545502375193875,
+          "chamfer_corrected": 0.04013746982432197
+        }
+      },
+      "CONE_SORTING_kg5fbARBwts": {
+        "D8": {
+          "depth": 0.024304917569683268,
+          "chamfer_legacy": 0.26850069478099614,
+          "chamfer_corrected": 0.05614861284026644
+        },
+        "M3b_v1": {
+          "depth": 0.025099141901328843,
+          "chamfer_legacy": 0.3033915174537853,
+          "chamfer_corrected": 0.05198780273174208
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.050197587331497415,
+          "chamfer_legacy": 0.35055789621355454,
+          "chamfer_corrected": 0.08383829160874223
+        },
+        "M3b_gamma2": {
+          "depth": 0.05247504364491863,
+          "chamfer_legacy": 0.35901650142725194,
+          "chamfer_corrected": 0.0899403391625764
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.044798818658374887,
+          "chamfer_legacy": 0.33933599969742084,
+          "chamfer_corrected": 0.07679454064214952
+        }
+      },
+      "Logitech_Ultimate_Ears_Boom_Wireless_Speaker_Night_Black": {
+        "D8": {
+          "depth": 0.06732477199472159,
+          "chamfer_legacy": 0.3031291815695947,
+          "chamfer_corrected": 0.1047475399374749
+        },
+        "M3b_v1": {
+          "depth": 0.07864799185521348,
+          "chamfer_legacy": 0.30861493091972236,
+          "chamfer_corrected": 0.10513397163534652
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.08941901403000584,
+          "chamfer_legacy": 0.33063779229653995,
+          "chamfer_corrected": 0.12009100354332054
+        },
+        "M3b_gamma2": {
+          "depth": 0.09655834010780659,
+          "chamfer_legacy": 0.3423814106866864,
+          "chamfer_corrected": 0.12757351483946747
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.08898488967649135,
+          "chamfer_legacy": 0.32801196796719195,
+          "chamfer_corrected": 0.1178299977551506
+        }
+      },
+      "Rexy_Glove_Heavy_Duty_Gloves_Medium": {
+        "D8": {
+          "depth": 0.026770049445387384,
+          "chamfer_legacy": 0.3072481510363236,
+          "chamfer_corrected": 0.05600860290861119
+        },
+        "M3b_v1": {
+          "depth": 0.040858606063005204,
+          "chamfer_legacy": 0.34575275085173773,
+          "chamfer_corrected": 0.07414892961399037
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.053258229521981906,
+          "chamfer_legacy": 0.367931875976473,
+          "chamfer_corrected": 0.0879081212989211
+        },
+        "M3b_gamma2": {
+          "depth": 0.06070142127641702,
+          "chamfer_legacy": 0.38295991507753724,
+          "chamfer_corrected": 0.09943942104488813
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.0511986083645912,
+          "chamfer_legacy": 0.3678876168933061,
+          "chamfer_corrected": 0.08772041717000251
+        }
+      },
+      "Mens_ASV_Billfish_Boat_Shoe_in_Dark_Brown_Leather_zdHVHXueI3w": {
+        "D8": {
+          "depth": 0.027639828494239183,
+          "chamfer_legacy": 0.19468448711569963,
+          "chamfer_corrected": 0.0482677259086772
+        },
+        "M3b_v1": {
+          "depth": 0.03208115006080693,
+          "chamfer_legacy": 0.19642310999852436,
+          "chamfer_corrected": 0.04973978095433503
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03404756823296192,
+          "chamfer_legacy": 0.20019512447745136,
+          "chamfer_corrected": 0.05092466458870249
+        },
+        "M3b_gamma2": {
+          "depth": 0.03523991470221687,
+          "chamfer_legacy": 0.20292464664493948,
+          "chamfer_corrected": 0.05239346306288108
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.034052366066907466,
+          "chamfer_legacy": 0.19976869855165746,
+          "chamfer_corrected": 0.050952626694175426
+        }
+      },
+      "Lego_Friends_Advent_Calendar": {
+        "D8": {
+          "depth": 0.02509884755038596,
+          "chamfer_legacy": 0.24168784480727107,
+          "chamfer_corrected": 0.04510534544609241
+        },
+        "M3b_v1": {
+          "depth": 0.03556085459691217,
+          "chamfer_legacy": 0.26014852732863486,
+          "chamfer_corrected": 0.05628621513706137
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.037981187359600745,
+          "chamfer_legacy": 0.2580223623282332,
+          "chamfer_corrected": 0.055882800590969096
+        },
+        "M3b_gamma2": {
+          "depth": 0.03742969081598524,
+          "chamfer_legacy": 0.2551303466998296,
+          "chamfer_corrected": 0.05473693832062787
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.038106106567233386,
+          "chamfer_legacy": 0.2576177945284958,
+          "chamfer_corrected": 0.055597928081730696
+        }
+      },
+      "Black_and_Decker_TR3500SD_2Slice_Toaster": {
+        "D8": {
+          "depth": 0.06991016683552076,
+          "chamfer_legacy": 0.24424713107794896,
+          "chamfer_corrected": 0.08314858955388765
+        },
+        "M3b_v1": {
+          "depth": 0.05627633968787091,
+          "chamfer_legacy": 0.2700236560568432,
+          "chamfer_corrected": 0.06177765593327826
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.06050155944695723,
+          "chamfer_legacy": 0.26518472796387604,
+          "chamfer_corrected": 0.060607367207352277
+        },
+        "M3b_gamma2": {
+          "depth": 0.06459087057844276,
+          "chamfer_legacy": 0.2677601726063765,
+          "chamfer_corrected": 0.0627419679666151
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.05846077986865572,
+          "chamfer_legacy": 0.2624146086256597,
+          "chamfer_corrected": 0.060895134745692234
+        }
+      },
+      "Remington_1_12_inch_Hair_Straightener": {
+        "D8": {
+          "depth": 0.0544780493786735,
+          "chamfer_legacy": 0.2568766958427125,
+          "chamfer_corrected": 0.074845251201397
+        },
+        "M3b_v1": {
+          "depth": 0.055371851250752654,
+          "chamfer_legacy": 0.2473544452964065,
+          "chamfer_corrected": 0.06982288106196258
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.05239916152744095,
+          "chamfer_legacy": 0.24715377502003447,
+          "chamfer_corrected": 0.06944847005171215
+        },
+        "M3b_gamma2": {
+          "depth": 0.05047598640527386,
+          "chamfer_legacy": 0.2478859048787854,
+          "chamfer_corrected": 0.0711972026940791
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.05419604154859443,
+          "chamfer_legacy": 0.24721928049181355,
+          "chamfer_corrected": 0.07144678298749876
+        }
+      },
+      "Black_Forest_Fruit_Snacks_28_Pack_Grape": {
+        "D8": {
+          "depth": 0.027372217596026246,
+          "chamfer_legacy": 0.34144551823006647,
+          "chamfer_corrected": 0.04944961612798821
+        },
+        "M3b_v1": {
+          "depth": 0.027699582323915437,
+          "chamfer_legacy": 0.3373053599069822,
+          "chamfer_corrected": 0.04580397158954094
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.023267233768911752,
+          "chamfer_legacy": 0.32950572609997486,
+          "chamfer_corrected": 0.04261591848545111
+        },
+        "M3b_gamma2": {
+          "depth": 0.021370504021762632,
+          "chamfer_legacy": 0.32459735942459644,
+          "chamfer_corrected": 0.04047688720942416
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.023464036986931835,
+          "chamfer_legacy": 0.32880477287666976,
+          "chamfer_corrected": 0.04188292530680911
+        }
+      },
+      "HP_1800_Tablet_8GB_7": {
+        "D8": {
+          "depth": 0.02106150809483722,
+          "chamfer_legacy": 0.09827579397860356,
+          "chamfer_corrected": 0.03045829036350793
+        },
+        "M3b_v1": {
+          "depth": 0.017902206164478934,
+          "chamfer_legacy": 0.09930605370731133,
+          "chamfer_corrected": 0.028290800466765197
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.01944303472581736,
+          "chamfer_legacy": 0.10625153223913966,
+          "chamfer_corrected": 0.030421436536437904
+        },
+        "M3b_gamma2": {
+          "depth": 0.021318194030018944,
+          "chamfer_legacy": 0.11207987750943968,
+          "chamfer_corrected": 0.033003048236883326
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.01904807014565007,
+          "chamfer_legacy": 0.10620385196591828,
+          "chamfer_corrected": 0.03023066038376411
+        }
+      },
+      "Womens_Bluefish_2Eye_Boat_Shoe_in_Brown_Deerskin_i1TgjjO0AKY": {
+        "D8": {
+          "depth": 0.05028369336394928,
+          "chamfer_legacy": 0.1614600224296013,
+          "chamfer_corrected": 0.06116971109280342
+        },
+        "M3b_v1": {
+          "depth": 0.04666330507830542,
+          "chamfer_legacy": 0.15767167718443725,
+          "chamfer_corrected": 0.056554222421620545
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.04482314947023323,
+          "chamfer_legacy": 0.15671531985843384,
+          "chamfer_corrected": 0.05479195122745417
+        },
+        "M3b_gamma2": {
+          "depth": 0.04284781182949271,
+          "chamfer_legacy": 0.15605644995554482,
+          "chamfer_corrected": 0.052888700413227546
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.04456842529997834,
+          "chamfer_legacy": 0.15612555026657954,
+          "chamfer_corrected": 0.05430929066154688
+        }
+      },
+      "Tory_Burch_Kaitlin_Ballet_Mestico_in_BlackGold": {
+        "D8": {
+          "depth": 0.05845191859643939,
+          "chamfer_legacy": 0.5312041080034142,
+          "chamfer_corrected": 0.098378861960036
+        },
+        "M3b_v1": {
+          "depth": 0.07331501337158633,
+          "chamfer_legacy": 0.5502560669149051,
+          "chamfer_corrected": 0.11733655702396209
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.07234715977353932,
+          "chamfer_legacy": 0.5444286424255167,
+          "chamfer_corrected": 0.1128668709248469
+        },
+        "M3b_gamma2": {
+          "depth": 0.07577594803074261,
+          "chamfer_legacy": 0.5441343377410446,
+          "chamfer_corrected": 0.11350834666952178
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.07533130544599428,
+          "chamfer_legacy": 0.5474749429959848,
+          "chamfer_corrected": 0.11600294640566086
+        }
+      },
+      "Twinlab_100_Whey_Protein_Fuel_Chocolate": {
+        "D8": {
+          "depth": 0.023999848409407026,
+          "chamfer_legacy": 0.49144786856887235,
+          "chamfer_corrected": 0.05045259069963717
+        },
+        "M3b_v1": {
+          "depth": 0.029081362012511297,
+          "chamfer_legacy": 0.505742772925149,
+          "chamfer_corrected": 0.05742707617509478
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.02621255279797484,
+          "chamfer_legacy": 0.49871719668314374,
+          "chamfer_corrected": 0.053297285781773104
+        },
+        "M3b_gamma2": {
+          "depth": 0.02561269016339647,
+          "chamfer_legacy": 0.5002513501548875,
+          "chamfer_corrected": 0.053323258777477664
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.025805450484780196,
+          "chamfer_legacy": 0.4962934264353257,
+          "chamfer_corrected": 0.05299607943366928
+        }
+      },
+      "PUNCH_DROP": {
+        "D8": {
+          "depth": 0.09484798789486609,
+          "chamfer_legacy": 0.11433926279498839,
+          "chamfer_corrected": 0.11399825882442738
+        },
+        "M3b_v1": {
+          "depth": 0.0618302313091211,
+          "chamfer_legacy": 0.08631883320211595,
+          "chamfer_corrected": 0.06811491907743378
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.05579301821092889,
+          "chamfer_legacy": 0.08256492506913295,
+          "chamfer_corrected": 0.05990005029476275
+        },
+        "M3b_gamma2": {
+          "depth": 0.05101089099099502,
+          "chamfer_legacy": 0.07943385454851395,
+          "chamfer_corrected": 0.05364751605141432
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.055975284623449445,
+          "chamfer_legacy": 0.08273232141419233,
+          "chamfer_corrected": 0.06042950755441317
+        }
+      },
+      "TROCHILUS_BOOST": {
+        "D8": {
+          "depth": 0.03658892551039345,
+          "chamfer_legacy": 0.090627114277351,
+          "chamfer_corrected": 0.04186425690727307
+        },
+        "M3b_v1": {
+          "depth": 0.033929072340595945,
+          "chamfer_legacy": 0.08954052147717492,
+          "chamfer_corrected": 0.03994116812426764
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.031473584385050206,
+          "chamfer_legacy": 0.09000408404717876,
+          "chamfer_corrected": 0.038437592383699745
+        },
+        "M3b_gamma2": {
+          "depth": 0.030371146481072184,
+          "chamfer_legacy": 0.0910047627360254,
+          "chamfer_corrected": 0.03720266387914424
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03170151519264505,
+          "chamfer_legacy": 0.089221021456151,
+          "chamfer_corrected": 0.038587199946981315
+        }
+      },
+      "ROAD_CONSTRUCTION_SET": {
+        "D8": {
+          "depth": 0.09166850919750685,
+          "chamfer_legacy": 0.5823105633923534,
+          "chamfer_corrected": 0.14977834762697476
+        },
+        "M3b_v1": {
+          "depth": 0.11212634715003914,
+          "chamfer_legacy": 0.6295967163495411,
+          "chamfer_corrected": 0.19146875301236066
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.12307528168295277,
+          "chamfer_legacy": 0.6489164476691986,
+          "chamfer_corrected": 0.2101672996011467
+        },
+        "M3b_gamma2": {
+          "depth": 0.12901852519072687,
+          "chamfer_legacy": 0.6614491140142456,
+          "chamfer_corrected": 0.22181481673256467
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.1229794402587325,
+          "chamfer_legacy": 0.6520706528460956,
+          "chamfer_corrected": 0.21262801167238926
+        }
+      },
+      "BlueBlack_Nintendo_3DSXL": {
+        "D8": {
+          "depth": 0.02821538374332426,
+          "chamfer_legacy": 0.41992150274020124,
+          "chamfer_corrected": 0.06219992581203161
+        },
+        "M3b_v1": {
+          "depth": 0.04311183624088655,
+          "chamfer_legacy": 0.49092060656179304,
+          "chamfer_corrected": 0.09034255762032524
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.07786987316271979,
+          "chamfer_legacy": 0.5263837264542914,
+          "chamfer_corrected": 0.12391843009849508
+        },
+        "M3b_gamma2": {
+          "depth": 0.08798351623473796,
+          "chamfer_legacy": 0.540499665467789,
+          "chamfer_corrected": 0.1365976615887246
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.06732361835671871,
+          "chamfer_legacy": 0.5155881857469821,
+          "chamfer_corrected": 0.11289338215809719
+        }
+      },
+      "3M_Vinyl_Tape_Green_1_x_36_yd": {
+        "D8": {
+          "depth": 0.09887331269277022,
+          "chamfer_legacy": 1.0193345843435333,
+          "chamfer_corrected": 0.18220162372310794
+        },
+        "M3b_v1": {
+          "depth": 0.10230710536227927,
+          "chamfer_legacy": 0.9942112027856627,
+          "chamfer_corrected": 0.16033670996261612
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.08041477831388122,
+          "chamfer_legacy": 0.9339354939646702,
+          "chamfer_corrected": 0.11178696473170673
+        },
+        "M3b_gamma2": {
+          "depth": 0.08601782769131106,
+          "chamfer_legacy": 0.9405441812200611,
+          "chamfer_corrected": 0.11859938909046769
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.07916141318602521,
+          "chamfer_legacy": 0.9360186790155952,
+          "chamfer_corrected": 0.11225291811724547
+        }
+      },
+      "LEGO_City_Advent_Calendar": {
+        "D8": {
+          "depth": 0.031741803323946396,
+          "chamfer_legacy": 0.13494686313291998,
+          "chamfer_corrected": 0.048969351487578736
+        },
+        "M3b_v1": {
+          "depth": 0.03093278074230832,
+          "chamfer_legacy": 0.13696531499763226,
+          "chamfer_corrected": 0.045487754426958626
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.031501990932932475,
+          "chamfer_legacy": 0.13394323197407335,
+          "chamfer_corrected": 0.04595519562563764
+        },
+        "M3b_gamma2": {
+          "depth": 0.03249549043656082,
+          "chamfer_legacy": 0.13096614645493476,
+          "chamfer_corrected": 0.045734975431102956
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03155607442753913,
+          "chamfer_legacy": 0.13351015315668652,
+          "chamfer_corrected": 0.04567173234599921
+        }
+      },
+      "Now_Designs_Dish_Towel_Mojave_18_x_28": {
+        "D8": {
+          "depth": 0.05264408125642012,
+          "chamfer_legacy": 0.21328970053470298,
+          "chamfer_corrected": 0.07929088958582528
+        },
+        "M3b_v1": {
+          "depth": 0.04868776232836919,
+          "chamfer_legacy": 0.19759455838451087,
+          "chamfer_corrected": 0.06646826650998998
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.04735784089879068,
+          "chamfer_legacy": 0.1940761595159307,
+          "chamfer_corrected": 0.06192362845773466
+        },
+        "M3b_gamma2": {
+          "depth": 0.04785607411271123,
+          "chamfer_legacy": 0.19789776491914754,
+          "chamfer_corrected": 0.06106128287129049
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.04861578501736892,
+          "chamfer_legacy": 0.1943116654944346,
+          "chamfer_corrected": 0.06102812536489964
+        }
+      },
+      "Animal_Planet_Foam_2Headed_Dragon": {
+        "D8": {
+          "depth": 0.033765922050994365,
+          "chamfer_legacy": 0.08760818595276067,
+          "chamfer_corrected": 0.04085355454033132
+        },
+        "M3b_v1": {
+          "depth": 0.03215773852674146,
+          "chamfer_legacy": 0.09172805603547533,
+          "chamfer_corrected": 0.040897779492742044
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.028699018010504708,
+          "chamfer_legacy": 0.09470563365632308,
+          "chamfer_corrected": 0.03842408509315255
+        },
+        "M3b_gamma2": {
+          "depth": 0.027334883783384542,
+          "chamfer_legacy": 0.09879775165252948,
+          "chamfer_corrected": 0.03703815132265523
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03001548362599936,
+          "chamfer_legacy": 0.09412190792409326,
+          "chamfer_corrected": 0.03819118753223728
+        }
+      },
+      "Animal_Crossing_New_Leaf_Nintendo_3DS_Game": {
+        "D8": {
+          "depth": 0.01816173442718496,
+          "chamfer_legacy": 0.08335055601777838,
+          "chamfer_corrected": 0.029361881383776198
+        },
+        "M3b_v1": {
+          "depth": 0.020294363824566862,
+          "chamfer_legacy": 0.07958156630629695,
+          "chamfer_corrected": 0.02737646654013732
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.017761644411017775,
+          "chamfer_legacy": 0.08161246133520828,
+          "chamfer_corrected": 0.026871423858606174
+        },
+        "M3b_gamma2": {
+          "depth": 0.016019997921275463,
+          "chamfer_legacy": 0.08369912984125877,
+          "chamfer_corrected": 0.026765539470698742
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.01782495168314551,
+          "chamfer_legacy": 0.08171528554161582,
+          "chamfer_corrected": 0.026949354690606504
+        }
+      },
+      "Grreat_Choice_Dog_Double_Dish_Plastic_Blue": {
+        "D8": {
+          "depth": 0.18702964034409214,
+          "chamfer_legacy": 0.21881308118765547,
+          "chamfer_corrected": 0.1921518926955308
+        },
+        "M3b_v1": {
+          "depth": 0.12381161579460466,
+          "chamfer_legacy": 0.12883343811616543,
+          "chamfer_corrected": 0.07617428769186294
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.11680105774477005,
+          "chamfer_legacy": 0.1187560210172112,
+          "chamfer_corrected": 0.06677006874133623
+        },
+        "M3b_gamma2": {
+          "depth": 0.1043687818105242,
+          "chamfer_legacy": 0.11625301853639419,
+          "chamfer_corrected": 0.0653892264411598
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.12141191353660442,
+          "chamfer_legacy": 0.12110186189494085,
+          "chamfer_corrected": 0.06800660640123188
+        }
+      },
+      "Copperhead_Snake_Tieks_Brown_Snake_Print_Ballet_Flats": {
+        "D8": {
+          "depth": 0.052614643801190755,
+          "chamfer_legacy": 0.14608001286661385,
+          "chamfer_corrected": 0.05876426667132298
+        },
+        "M3b_v1": {
+          "depth": 0.03504674605274276,
+          "chamfer_legacy": 0.14846897021547878,
+          "chamfer_corrected": 0.04281903192974535
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.032437434593069296,
+          "chamfer_legacy": 0.1507697005933672,
+          "chamfer_corrected": 0.04248210431574539
+        },
+        "M3b_gamma2": {
+          "depth": 0.03127910623464718,
+          "chamfer_legacy": 0.15043697347883628,
+          "chamfer_corrected": 0.041350531692935115
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03354514745308653,
+          "chamfer_legacy": 0.14962872188598622,
+          "chamfer_corrected": 0.042134059327492805
+        }
+      },
+      "My_Monopoly_Board_Game": {
+        "D8": {
+          "depth": 0.03311432376149703,
+          "chamfer_legacy": 0.15485488676199038,
+          "chamfer_corrected": 0.05217451081939675
+        },
+        "M3b_v1": {
+          "depth": 0.027505705018966743,
+          "chamfer_legacy": 0.17360138684470877,
+          "chamfer_corrected": 0.04615450582468927
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.024784843391494844,
+          "chamfer_legacy": 0.17079636430235992,
+          "chamfer_corrected": 0.043759625647266216
+        },
+        "M3b_gamma2": {
+          "depth": 0.0244890152291819,
+          "chamfer_legacy": 0.16690739033507304,
+          "chamfer_corrected": 0.04232397871471008
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.02513174590994008,
+          "chamfer_legacy": 0.1695306072037563,
+          "chamfer_corrected": 0.043339500371032236
+        }
+      },
+      "Unmellow_Yellow_Tieks_Neon_Patent_Leather_Ballet_Flats": {
+        "D8": {
+          "depth": 0.047820493400136346,
+          "chamfer_legacy": 0.15809136722802491,
+          "chamfer_corrected": 0.05811590351407849
+        },
+        "M3b_v1": {
+          "depth": 0.0410213019494504,
+          "chamfer_legacy": 0.15710382673559947,
+          "chamfer_corrected": 0.051767372090064094
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03891111352101468,
+          "chamfer_legacy": 0.15708919600958954,
+          "chamfer_corrected": 0.05136344050975797
+        },
+        "M3b_gamma2": {
+          "depth": 0.037878822816208454,
+          "chamfer_legacy": 0.15558276116070074,
+          "chamfer_corrected": 0.0511311397727998
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03885826138711955,
+          "chamfer_legacy": 0.15665807167886608,
+          "chamfer_corrected": 0.051335925211205974
+        }
+      },
+      "PARENT_ROOM_FURNITURE_SET_1": {
+        "D8": {
+          "depth": 0.08060126818340342,
+          "chamfer_legacy": 0.48143377406399523,
+          "chamfer_corrected": 0.11244212597846193
+        },
+        "M3b_v1": {
+          "depth": 0.12069201827730065,
+          "chamfer_legacy": 0.564754215310174,
+          "chamfer_corrected": 0.19200376774185807
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.12946635362910694,
+          "chamfer_legacy": 0.5852542421059739,
+          "chamfer_corrected": 0.2106105015541831
+        },
+        "M3b_gamma2": {
+          "depth": 0.12789806030919648,
+          "chamfer_legacy": 0.5803073590650443,
+          "chamfer_corrected": 0.20566125320296164
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.12974332220306556,
+          "chamfer_legacy": 0.58467293815001,
+          "chamfer_corrected": 0.2096487851623303
+        }
+      },
+      "Reef_Star_Cushion_Flipflops_Size_8_Black": {
+        "D8": {
+          "depth": 0.034511652225966125,
+          "chamfer_legacy": 0.16879750167855478,
+          "chamfer_corrected": 0.05013097531514468
+        },
+        "M3b_v1": {
+          "depth": 0.032189222691066666,
+          "chamfer_legacy": 0.16852154331009156,
+          "chamfer_corrected": 0.04765500307964987
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.032564265922314956,
+          "chamfer_legacy": 0.16714998156331753,
+          "chamfer_corrected": 0.046561548059568476
+        },
+        "M3b_gamma2": {
+          "depth": 0.03157221522916211,
+          "chamfer_legacy": 0.17213582898125723,
+          "chamfer_corrected": 0.04662779593967222
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.032125855989189586,
+          "chamfer_legacy": 0.16769782388903576,
+          "chamfer_corrected": 0.04548936101475143
+        }
+      },
+      "Brother_Ink_Cartridge_Magenta_LC75M": {
+        "D8": {
+          "depth": 0.01784716769898856,
+          "chamfer_legacy": 0.1968881734389429,
+          "chamfer_corrected": 0.039074749704995165
+        },
+        "M3b_v1": {
+          "depth": 0.022339038596007305,
+          "chamfer_legacy": 0.21204537992732492,
+          "chamfer_corrected": 0.04426536314411742
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.021647390920053956,
+          "chamfer_legacy": 0.21175974248117882,
+          "chamfer_corrected": 0.04414693362306535
+        },
+        "M3b_gamma2": {
+          "depth": 0.021463081711720487,
+          "chamfer_legacy": 0.2102203412364171,
+          "chamfer_corrected": 0.04383526976666181
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.020305786853643284,
+          "chamfer_legacy": 0.20808759317743938,
+          "chamfer_corrected": 0.042401478296695966
+        }
+      },
+      "MINI_ROLLER": {
+        "D8": {
+          "depth": 0.048890476267477945,
+          "chamfer_legacy": 0.19436059250984428,
+          "chamfer_corrected": 0.06483650900604798
+        },
+        "M3b_v1": {
+          "depth": 0.04104325834139946,
+          "chamfer_legacy": 0.21239876028520957,
+          "chamfer_corrected": 0.06536115185533549
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.04022336282319491,
+          "chamfer_legacy": 0.2233166238466011,
+          "chamfer_corrected": 0.06905678835652788
+        },
+        "M3b_gamma2": {
+          "depth": 0.045958146520622675,
+          "chamfer_legacy": 0.2334825092338015,
+          "chamfer_corrected": 0.07241362552181542
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.04175542661757435,
+          "chamfer_legacy": 0.2230374174009359,
+          "chamfer_corrected": 0.06992220702611879
+        }
+      },
+      "Crayola_Washable_Sidewalk_Chalk_16_pack": {
+        "D8": {
+          "depth": 0.045847947662330274,
+          "chamfer_legacy": 0.28185311956086895,
+          "chamfer_corrected": 0.08508889130785714
+        },
+        "M3b_v1": {
+          "depth": 0.04328982981718879,
+          "chamfer_legacy": 0.2840917368348256,
+          "chamfer_corrected": 0.08190796649544846
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.04402486438149046,
+          "chamfer_legacy": 0.28069707405760125,
+          "chamfer_corrected": 0.08364355069749436
+        },
+        "M3b_gamma2": {
+          "depth": 0.044038417627802945,
+          "chamfer_legacy": 0.28019819638659904,
+          "chamfer_corrected": 0.08223136789508302
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.04448694712045442,
+          "chamfer_legacy": 0.28160675716301553,
+          "chamfer_corrected": 0.08447080867212545
+        }
+      },
+      "Marvel_Avengers_Titan_Hero_Series_Doctor_Doom": {
+        "D8": {
+          "depth": 0.019592568757143387,
+          "chamfer_legacy": 0.125799477454895,
+          "chamfer_corrected": 0.034329418711628715
+        },
+        "M3b_v1": {
+          "depth": 0.02472688575855817,
+          "chamfer_legacy": 0.13534292308637386,
+          "chamfer_corrected": 0.04167634839824173
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.02576391859776103,
+          "chamfer_legacy": 0.14193890368527565,
+          "chamfer_corrected": 0.04535135706334985
+        },
+        "M3b_gamma2": {
+          "depth": 0.02548304466221863,
+          "chamfer_legacy": 0.1436466273623514,
+          "chamfer_corrected": 0.04718565002412109
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.025109067316410827,
+          "chamfer_legacy": 0.14104354131740607,
+          "chamfer_corrected": 0.044608583569803746
+        }
+      },
+      "Little_House_on_the_Prairie_Season_Two_5_Discs_Includes_Digital": {
+        "D8": {
+          "depth": 0.016605259334891924,
+          "chamfer_legacy": 0.17993718384543772,
+          "chamfer_corrected": 0.03888005313382145
+        },
+        "M3b_v1": {
+          "depth": 0.019421804682680135,
+          "chamfer_legacy": 0.18811891536423014,
+          "chamfer_corrected": 0.041341511562725225
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.018106517420002265,
+          "chamfer_legacy": 0.18590143161866077,
+          "chamfer_corrected": 0.040086707998358104
+        },
+        "M3b_gamma2": {
+          "depth": 0.01749248467497838,
+          "chamfer_legacy": 0.18203513584980413,
+          "chamfer_corrected": 0.03913067530151031
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.018396043632504036,
+          "chamfer_legacy": 0.1853335644414906,
+          "chamfer_corrected": 0.040411484871393955
+        }
+      },
+      "UGG_Classic_Tall_Womens_Boots_Chestnut_7": {
+        "D8": {
+          "depth": 0.02334117523189214,
+          "chamfer_legacy": 0.213199898994051,
+          "chamfer_corrected": 0.06641977702254967
+        },
+        "M3b_v1": {
+          "depth": 0.02100752258072354,
+          "chamfer_legacy": 0.18628141877348214,
+          "chamfer_corrected": 0.054945428811291996
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.02348138388062375,
+          "chamfer_legacy": 0.20967700712699752,
+          "chamfer_corrected": 0.06570404164787735
+        },
+        "M3b_gamma2": {
+          "depth": 0.02911383143420622,
+          "chamfer_legacy": 0.21279043991541757,
+          "chamfer_corrected": 0.07092032047918402
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.02278310077273702,
+          "chamfer_legacy": 0.20705654300346263,
+          "chamfer_corrected": 0.06369566629361774
+        }
+      },
+      "Theanine": {
+        "D8": {
+          "depth": 0.03206405789839577,
+          "chamfer_legacy": 0.30120281425859097,
+          "chamfer_corrected": 0.07508296227969313
+        },
+        "M3b_v1": {
+          "depth": 0.05221222198436126,
+          "chamfer_legacy": 0.3359820156641292,
+          "chamfer_corrected": 0.08724639179779578
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.048520833668832065,
+          "chamfer_legacy": 0.3261500523015471,
+          "chamfer_corrected": 0.0828602536489827
+        },
+        "M3b_gamma2": {
+          "depth": 0.05506427779015148,
+          "chamfer_legacy": 0.33058937623570384,
+          "chamfer_corrected": 0.08682755360870358
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.048861538294848045,
+          "chamfer_legacy": 0.32755326436593124,
+          "chamfer_corrected": 0.08271504553980016
+        }
+      },
+      "Phillips_Milk_of_Magnesia_Saline_Laxative_Liquid_Original": {
+        "D8": {
+          "depth": 0.06277848087262689,
+          "chamfer_legacy": 0.16076282038328601,
+          "chamfer_corrected": 0.08013829115015095
+        },
+        "M3b_v1": {
+          "depth": 0.04803831624952868,
+          "chamfer_legacy": 0.16104754133997137,
+          "chamfer_corrected": 0.0751710830052726
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.04347333260259363,
+          "chamfer_legacy": 0.1684767870567132,
+          "chamfer_corrected": 0.07053969761121255
+        },
+        "M3b_gamma2": {
+          "depth": 0.04083259847938325,
+          "chamfer_legacy": 0.1707623024494461,
+          "chamfer_corrected": 0.06819692981228709
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.04344223440233289,
+          "chamfer_legacy": 0.16791987090993582,
+          "chamfer_corrected": 0.07029457845634947
+        }
+      },
+      "Crayola_Washable_Fingerpaint_Red_Blue_Yellow_3_count_8_fl_oz_bottes_each": {
+        "D8": {
+          "depth": 0.037278089222397975,
+          "chamfer_legacy": 0.20084966441470786,
+          "chamfer_corrected": 0.062178826523759584
+        },
+        "M3b_v1": {
+          "depth": 0.02681845597278694,
+          "chamfer_legacy": 0.2158714843824983,
+          "chamfer_corrected": 0.05356115039112076
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.028102839110405883,
+          "chamfer_legacy": 0.21593896685115704,
+          "chamfer_corrected": 0.05173234562946871
+        },
+        "M3b_gamma2": {
+          "depth": 0.02510861988448357,
+          "chamfer_legacy": 0.22067446649080444,
+          "chamfer_corrected": 0.051114447229356146
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.027092807233291688,
+          "chamfer_legacy": 0.21576412197534653,
+          "chamfer_corrected": 0.051552002870497764
+        }
+      },
+      "LEGO_Bricks_More_Creative_Suitcase": {
+        "D8": {
+          "depth": 0.03878905712793973,
+          "chamfer_legacy": 0.2479149671514927,
+          "chamfer_corrected": 0.07534182487247329
+        },
+        "M3b_v1": {
+          "depth": 0.03190825740561047,
+          "chamfer_legacy": 0.25333524278914843,
+          "chamfer_corrected": 0.07153733074745389
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03423710555361493,
+          "chamfer_legacy": 0.24953134417410805,
+          "chamfer_corrected": 0.07335008117209899
+        },
+        "M3b_gamma2": {
+          "depth": 0.03555400712784586,
+          "chamfer_legacy": 0.2470492561161139,
+          "chamfer_corrected": 0.07400089005491825
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03329789906571728,
+          "chamfer_legacy": 0.24969760540413743,
+          "chamfer_corrected": 0.07255955300561728
+        }
+      },
+      "Predito_LZ_TRX_FG_W": {
+        "D8": {
+          "depth": 0.03670512817220085,
+          "chamfer_legacy": 0.17423936170009194,
+          "chamfer_corrected": 0.04515536579916199
+        },
+        "M3b_v1": {
+          "depth": 0.03643752754922287,
+          "chamfer_legacy": 0.172193264158295,
+          "chamfer_corrected": 0.04496773657806761
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03672164655017726,
+          "chamfer_legacy": 0.17479143864954716,
+          "chamfer_corrected": 0.04602968801206086
+        },
+        "M3b_gamma2": {
+          "depth": 0.03769522496413854,
+          "chamfer_legacy": 0.17571890615867514,
+          "chamfer_corrected": 0.04786858933906056
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03656449522829157,
+          "chamfer_legacy": 0.17393698799464025,
+          "chamfer_corrected": 0.04583754475614222
+        }
+      },
+      "STEAK_SET": {
+        "D8": {
+          "depth": 0.045761872970827025,
+          "chamfer_legacy": 0.14798872508224176,
+          "chamfer_corrected": 0.05292104722669707
+        },
+        "M3b_v1": {
+          "depth": 0.04195444860877237,
+          "chamfer_legacy": 0.15466710265381473,
+          "chamfer_corrected": 0.054902490701934856
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.039052527174420336,
+          "chamfer_legacy": 0.1587153058480117,
+          "chamfer_corrected": 0.054577833212088006
+        },
+        "M3b_gamma2": {
+          "depth": 0.03568233027463458,
+          "chamfer_legacy": 0.16198553668033808,
+          "chamfer_corrected": 0.055109293561418964
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03893566292141546,
+          "chamfer_legacy": 0.15882048757457753,
+          "chamfer_corrected": 0.05475012473976737
+        }
+      },
+      "WHALE_WHISTLE_6PCS_SET": {
+        "D8": {
+          "depth": 0.06483431073595503,
+          "chamfer_legacy": 0.18293237042498628,
+          "chamfer_corrected": 0.060874930725288656
+        },
+        "M3b_v1": {
+          "depth": 0.07124527125517946,
+          "chamfer_legacy": 0.16529180301565727,
+          "chamfer_corrected": 0.062106415844604995
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.07226338594367417,
+          "chamfer_legacy": 0.15820805858185233,
+          "chamfer_corrected": 0.065082670223335
+        },
+        "M3b_gamma2": {
+          "depth": 0.06920614709434755,
+          "chamfer_legacy": 0.16218866582129216,
+          "chamfer_corrected": 0.06163653022846807
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.0721177011005591,
+          "chamfer_legacy": 0.158074510405998,
+          "chamfer_corrected": 0.06498161231155795
+        }
+      },
+      "Reebok_REESCULPT_TRAINER_II": {
+        "D8": {
+          "depth": 0.02803936330249697,
+          "chamfer_legacy": 0.16320526353866094,
+          "chamfer_corrected": 0.041304603583639785
+        },
+        "M3b_v1": {
+          "depth": 0.029117500206213995,
+          "chamfer_legacy": 0.16231011040161755,
+          "chamfer_corrected": 0.040829395315712405
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.030252921786266998,
+          "chamfer_legacy": 0.16406973044890422,
+          "chamfer_corrected": 0.04148220807401508
+        },
+        "M3b_gamma2": {
+          "depth": 0.029861510333850566,
+          "chamfer_legacy": 0.1658125376413771,
+          "chamfer_corrected": 0.04208380610509369
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.030359623732657257,
+          "chamfer_legacy": 0.16411784366060322,
+          "chamfer_corrected": 0.04126944207137767
+        }
+      },
+      "KS_Chocolate_Cube_Box_Assortment_By_Neuhaus_2010_Ounces": {
+        "D8": {
+          "depth": 0.10103913429303263,
+          "chamfer_legacy": 0.35627952164183074,
+          "chamfer_corrected": 0.13173892519782598
+        },
+        "M3b_v1": {
+          "depth": 0.10128705792035297,
+          "chamfer_legacy": 0.35655069324135924,
+          "chamfer_corrected": 0.13105134699357418
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.10129669717918971,
+          "chamfer_legacy": 0.355074299830639,
+          "chamfer_corrected": 0.12844402553092732
+        },
+        "M3b_gamma2": {
+          "depth": 0.10091454424071772,
+          "chamfer_legacy": 0.35364846148028756,
+          "chamfer_corrected": 0.12675794638019694
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.10278625203087183,
+          "chamfer_legacy": 0.35532651351947364,
+          "chamfer_corrected": 0.13009873340361094
+        }
+      },
+      "Wild_Copper_Tieks_Metallic_Italian_Leather_Ballet_Flats": {
+        "D8": {
+          "depth": 0.03846742415829604,
+          "chamfer_legacy": 0.13968029772587698,
+          "chamfer_corrected": 0.0511513137371945
+        },
+        "M3b_v1": {
+          "depth": 0.03271322146444069,
+          "chamfer_legacy": 0.1438970062218021,
+          "chamfer_corrected": 0.0446473063936301
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.030360815313390167,
+          "chamfer_legacy": 0.1436354019528739,
+          "chamfer_corrected": 0.04371553633806939
+        },
+        "M3b_gamma2": {
+          "depth": 0.028549385462689147,
+          "chamfer_legacy": 0.1430127409807754,
+          "chamfer_corrected": 0.04247860745926984
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.031151915998524307,
+          "chamfer_legacy": 0.14395904475750487,
+          "chamfer_corrected": 0.04354552638680622
+        }
+      },
+      "Pepsi_Caffeine_Free_Diet_12_CT": {
+        "D8": {
+          "depth": 0.038388739024427104,
+          "chamfer_legacy": 0.33537298587605935,
+          "chamfer_corrected": 0.072711110511326
+        },
+        "M3b_v1": {
+          "depth": 0.015103261770223447,
+          "chamfer_legacy": 0.4055083578280256,
+          "chamfer_corrected": 0.046675682199178475
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.01447246896792008,
+          "chamfer_legacy": 0.4059211541500063,
+          "chamfer_corrected": 0.046754014700106636
+        },
+        "M3b_gamma2": {
+          "depth": 0.015854974944471856,
+          "chamfer_legacy": 0.4082669053696062,
+          "chamfer_corrected": 0.049155557390434014
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.015171712207184274,
+          "chamfer_legacy": 0.4057516864553907,
+          "chamfer_corrected": 0.04731745318205917
+        }
+      },
+      "Ecoforms_Pot_Nova_6_Turquoise": {
+        "D8": {
+          "depth": 0.008189981558777759,
+          "chamfer_legacy": 0.610819337260259,
+          "chamfer_corrected": 0.03035654302815881
+        },
+        "M3b_v1": {
+          "depth": 0.021461334086049166,
+          "chamfer_legacy": 0.6219036506230182,
+          "chamfer_corrected": 0.04514031889676512
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.01957179813416221,
+          "chamfer_legacy": 0.6198293520538085,
+          "chamfer_corrected": 0.04277294185687759
+        },
+        "M3b_gamma2": {
+          "depth": 0.022341226454539467,
+          "chamfer_legacy": 0.6240358056641393,
+          "chamfer_corrected": 0.04672256035365112
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.021838588904774386,
+          "chamfer_legacy": 0.6230838913424211,
+          "chamfer_corrected": 0.046165185509322436
+        }
+      },
+      "Olive_Kids_Paisley_Pencil_Case": {
+        "D8": {
+          "depth": 0.03034893331373232,
+          "chamfer_legacy": 0.37424434032744547,
+          "chamfer_corrected": 0.06782346743264371
+        },
+        "M3b_v1": {
+          "depth": 0.060442815802440986,
+          "chamfer_legacy": 0.4082024245711684,
+          "chamfer_corrected": 0.10209617528202031
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.057703333151666786,
+          "chamfer_legacy": 0.4103377238148865,
+          "chamfer_corrected": 0.10158556563951418
+        },
+        "M3b_gamma2": {
+          "depth": 0.060758216356180436,
+          "chamfer_legacy": 0.4167516587386017,
+          "chamfer_corrected": 0.10947927631337022
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.06039919793332499,
+          "chamfer_legacy": 0.41077222704649974,
+          "chamfer_corrected": 0.10287593846364038
+        }
+      },
+      "HELICOPTER": {
+        "D8": {
+          "depth": 0.0332658898622461,
+          "chamfer_legacy": 0.14798231608719742,
+          "chamfer_corrected": 0.04526520114411257
+        },
+        "M3b_v1": {
+          "depth": 0.03192920558611369,
+          "chamfer_legacy": 0.14681663516290677,
+          "chamfer_corrected": 0.0430223827037126
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03317949599313933,
+          "chamfer_legacy": 0.14530607333757445,
+          "chamfer_corrected": 0.04230885245271007
+        },
+        "M3b_gamma2": {
+          "depth": 0.033467380185846975,
+          "chamfer_legacy": 0.1481266326594653,
+          "chamfer_corrected": 0.04314940710804289
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.0329353739479922,
+          "chamfer_legacy": 0.14574117440438702,
+          "chamfer_corrected": 0.0423635423413494
+        }
+      },
+      "Pepsi_Cola_Wild_Cherry_Diet_12_12_fl_oz_355_ml_cans_144_fl_oz_426_lt": {
+        "D8": {
+          "depth": 0.0818010710206512,
+          "chamfer_legacy": 0.19590013683068003,
+          "chamfer_corrected": 0.14285529599163393
+        },
+        "M3b_v1": {
+          "depth": 0.03400542120332284,
+          "chamfer_legacy": 0.21024215424507778,
+          "chamfer_corrected": 0.06428924275527759
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.04200491615300278,
+          "chamfer_legacy": 0.21216592869482936,
+          "chamfer_corrected": 0.07451518715519015
+        },
+        "M3b_gamma2": {
+          "depth": 0.04813827753482322,
+          "chamfer_legacy": 0.206028420247641,
+          "chamfer_corrected": 0.06985507552253686
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.041830322972220335,
+          "chamfer_legacy": 0.21136605647806977,
+          "chamfer_corrected": 0.07197247822814473
+        }
+      },
+      "60_CONSTRUCTION_SET": {
+        "D8": {
+          "depth": 0.11412049051319001,
+          "chamfer_legacy": 0.1900022222529188,
+          "chamfer_corrected": 0.14610363526287826
+        },
+        "M3b_v1": {
+          "depth": 0.06540221517960099,
+          "chamfer_legacy": 0.15074076381854656,
+          "chamfer_corrected": 0.09708875763723798
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.06424940192397754,
+          "chamfer_legacy": 0.1487376152878887,
+          "chamfer_corrected": 0.08668544328148758
+        },
+        "M3b_gamma2": {
+          "depth": 0.06588178120763714,
+          "chamfer_legacy": 0.14736577073392867,
+          "chamfer_corrected": 0.08545383581716036
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.06627600798494615,
+          "chamfer_legacy": 0.14746451636484195,
+          "chamfer_corrected": 0.08931676451808482
+        }
+      },
+      "Great_Dinos_Triceratops_Toy": {
+        "D8": {
+          "depth": 0.039290854951024023,
+          "chamfer_legacy": 0.4839076600658918,
+          "chamfer_corrected": 0.06858209719283621
+        },
+        "M3b_v1": {
+          "depth": 0.07785703122978518,
+          "chamfer_legacy": 0.5388650893071888,
+          "chamfer_corrected": 0.11856221782056472
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.09558949051645327,
+          "chamfer_legacy": 0.5611043935397159,
+          "chamfer_corrected": 0.1385128121409477
+        },
+        "M3b_gamma2": {
+          "depth": 0.10870109938634795,
+          "chamfer_legacy": 0.5790282916220926,
+          "chamfer_corrected": 0.15946484139064127
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.09911230641770678,
+          "chamfer_legacy": 0.5667648526731991,
+          "chamfer_corrected": 0.1450878252083903
+        }
+      },
+      "Remington_TStudio_Hair_Dryer": {
+        "D8": {
+          "depth": 0.049398724587292456,
+          "chamfer_legacy": 0.11408545344146848,
+          "chamfer_corrected": 0.0605182360536156
+        },
+        "M3b_v1": {
+          "depth": 0.04433745624823398,
+          "chamfer_legacy": 0.1133844452347209,
+          "chamfer_corrected": 0.056269828512905094
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.04020025565768433,
+          "chamfer_legacy": 0.11259412023252166,
+          "chamfer_corrected": 0.05371371428832385
+        },
+        "M3b_gamma2": {
+          "depth": 0.03651586228007981,
+          "chamfer_legacy": 0.11156726688620754,
+          "chamfer_corrected": 0.05184223917251962
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.04026395427346294,
+          "chamfer_legacy": 0.11152227351373523,
+          "chamfer_corrected": 0.053109334575657696
+        }
+      },
+      "Ecoforms_Garden_Pot_GP16ATurquois": {
+        "D8": {
+          "depth": 0.017047447209302208,
+          "chamfer_legacy": 0.4730368145997035,
+          "chamfer_corrected": 0.04262117785467314
+        },
+        "M3b_v1": {
+          "depth": 0.014234597531849302,
+          "chamfer_legacy": 0.48297910577216563,
+          "chamfer_corrected": 0.03939757376084321
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.012529170283276797,
+          "chamfer_legacy": 0.48062560637127355,
+          "chamfer_corrected": 0.037772194300821876
+        },
+        "M3b_gamma2": {
+          "depth": 0.01316461419469478,
+          "chamfer_legacy": 0.4834565221454399,
+          "chamfer_corrected": 0.03887547756049271
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.013816294529329615,
+          "chamfer_legacy": 0.48264721012800654,
+          "chamfer_corrected": 0.03953662363807812
+        }
+      },
+      "Crayola_Washable_Sidewalk_Chalk_16_pack_wDZECiw7J6s": {
+        "D8": {
+          "depth": 0.15554045730598345,
+          "chamfer_legacy": 0.22641864236064385,
+          "chamfer_corrected": 0.15507083037250147
+        },
+        "M3b_v1": {
+          "depth": 0.15023167649451868,
+          "chamfer_legacy": 0.2245584076771802,
+          "chamfer_corrected": 0.14715205715770086
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.15498996668348825,
+          "chamfer_legacy": 0.22532282908765655,
+          "chamfer_corrected": 0.15278479708970688
+        },
+        "M3b_gamma2": {
+          "depth": 0.153574593471595,
+          "chamfer_legacy": 0.2234599538284086,
+          "chamfer_corrected": 0.1510246412360815
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.1543466855738541,
+          "chamfer_legacy": 0.2273474573530299,
+          "chamfer_corrected": 0.15380944541638059
+        }
+      },
+      "Womens_Betty_Chukka_Boot_in_Grey_Jersey_Sequin": {
+        "D8": {
+          "depth": 0.035040630194402164,
+          "chamfer_legacy": 0.07254380282562245,
+          "chamfer_corrected": 0.04164710492105857
+        },
+        "M3b_v1": {
+          "depth": 0.03463069348866184,
+          "chamfer_legacy": 0.06926437708411756,
+          "chamfer_corrected": 0.040580537775151554
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.02980190485909566,
+          "chamfer_legacy": 0.06947395831044459,
+          "chamfer_corrected": 0.037405458298774064
+        },
+        "M3b_gamma2": {
+          "depth": 0.02498271267218271,
+          "chamfer_legacy": 0.0717863166561144,
+          "chamfer_corrected": 0.035218593332269
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.029833208103311484,
+          "chamfer_legacy": 0.06915171192822933,
+          "chamfer_corrected": 0.03748160930819561
+        }
+      },
+      "ASICS_GELAce_Pro_Pearl_WhitePink": {
+        "D8": {
+          "depth": 0.028442886814604267,
+          "chamfer_legacy": 0.22560558938487382,
+          "chamfer_corrected": 0.05275140636219375
+        },
+        "M3b_v1": {
+          "depth": 0.033758543489313286,
+          "chamfer_legacy": 0.22885956266198476,
+          "chamfer_corrected": 0.05575719656259118
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.034140378801535656,
+          "chamfer_legacy": 0.2329751545352158,
+          "chamfer_corrected": 0.057558846869480776
+        },
+        "M3b_gamma2": {
+          "depth": 0.03561489459653728,
+          "chamfer_legacy": 0.23662955387788218,
+          "chamfer_corrected": 0.05941377833954779
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03474629097667094,
+          "chamfer_legacy": 0.2325697222012692,
+          "chamfer_corrected": 0.05757973467431708
+        }
+      },
+      "INTERNATIONAL_PAPER_Willamette_4_Brown_Bag_500Count": {
+        "D8": {
+          "depth": 0.054341325119379655,
+          "chamfer_legacy": 0.2686936116348272,
+          "chamfer_corrected": 0.05676643771258587
+        },
+        "M3b_v1": {
+          "depth": 0.05193162541178406,
+          "chamfer_legacy": 0.26870040203033346,
+          "chamfer_corrected": 0.05538156420256476
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.05817136930254932,
+          "chamfer_legacy": 0.2610170657043931,
+          "chamfer_corrected": 0.055068860594381944
+        },
+        "M3b_gamma2": {
+          "depth": 0.05684877523310285,
+          "chamfer_legacy": 0.26831497203762356,
+          "chamfer_corrected": 0.05341302198794988
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.05559036837182105,
+          "chamfer_legacy": 0.2634998091289137,
+          "chamfer_corrected": 0.054565451997376835
+        }
+      },
+      "Pokémon_Yellow_Special_Pikachu_Edition_Nintendo_Game_Boy_Color": {
+        "D8": {
+          "depth": 0.02131892347454957,
+          "chamfer_legacy": 0.1379638772820529,
+          "chamfer_corrected": 0.039756401951472925
+        },
+        "M3b_v1": {
+          "depth": 0.013546693872340407,
+          "chamfer_legacy": 0.1483199916486044,
+          "chamfer_corrected": 0.03850202570343289
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.013909689294144933,
+          "chamfer_legacy": 0.150112999822904,
+          "chamfer_corrected": 0.03871040150561676
+        },
+        "M3b_gamma2": {
+          "depth": 0.013636075203743783,
+          "chamfer_legacy": 0.15040748654873998,
+          "chamfer_corrected": 0.038353267725806064
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.014329232563250457,
+          "chamfer_legacy": 0.1504740128145294,
+          "chamfer_corrected": 0.03934567158098769
+        }
+      },
+      "Womens_Canvas_Bahama_in_Black_vnJULsDVyq5": {
+        "D8": {
+          "depth": 0.04018143203228225,
+          "chamfer_legacy": 0.1053652331529574,
+          "chamfer_corrected": 0.051286702763993
+        },
+        "M3b_v1": {
+          "depth": 0.03629471016820392,
+          "chamfer_legacy": 0.10643106194000906,
+          "chamfer_corrected": 0.048352967491637
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03499904648762854,
+          "chamfer_legacy": 0.10627497159349752,
+          "chamfer_corrected": 0.04558571976853855
+        },
+        "M3b_gamma2": {
+          "depth": 0.033552400109268424,
+          "chamfer_legacy": 0.10637868799741387,
+          "chamfer_corrected": 0.04302795193830218
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03396313864559007,
+          "chamfer_legacy": 0.10645531414828169,
+          "chamfer_corrected": 0.04487017581737798
+        }
+      },
+      "Hasbro_Dont_Wake_Daddy_Board_Game_NJnjGna4u1a": {
+        "D8": {
+          "depth": 0.10877614132078761,
+          "chamfer_legacy": 0.11683238077956806,
+          "chamfer_corrected": 0.07559838255711925
+        },
+        "M3b_v1": {
+          "depth": 0.062290161004558225,
+          "chamfer_legacy": 0.10482583715556987,
+          "chamfer_corrected": 0.05595216746443819
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.06165512884345313,
+          "chamfer_legacy": 0.10658421012714336,
+          "chamfer_corrected": 0.05735689547661858
+        },
+        "M3b_gamma2": {
+          "depth": 0.056928448422250456,
+          "chamfer_legacy": 0.10762230685630697,
+          "chamfer_corrected": 0.05548361753398855
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.061923827354151736,
+          "chamfer_legacy": 0.10553566722289248,
+          "chamfer_corrected": 0.0572174401512317
+        }
+      },
+      "MOSAIC": {
+        "D8": {
+          "depth": 0.03692245585201884,
+          "chamfer_legacy": 0.11233371521269028,
+          "chamfer_corrected": 0.036309189564038884
+        },
+        "M3b_v1": {
+          "depth": 0.024213309646783424,
+          "chamfer_legacy": 0.1282545959697546,
+          "chamfer_corrected": 0.034062744577391224
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.02466145015431983,
+          "chamfer_legacy": 0.1313302116286803,
+          "chamfer_corrected": 0.034368261379581475
+        },
+        "M3b_gamma2": {
+          "depth": 0.02464240587732352,
+          "chamfer_legacy": 0.1355540522457953,
+          "chamfer_corrected": 0.03575611844627237
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.02513052088364647,
+          "chamfer_legacy": 0.13115384369145985,
+          "chamfer_corrected": 0.03485244109668939
+        }
+      },
+      "Timberland_Mens_Earthkeepers_Casco_Bay_Canvas_Oxford": {
+        "D8": {
+          "depth": 0.0513820216119955,
+          "chamfer_legacy": 0.13193066742238582,
+          "chamfer_corrected": 0.058400539816934764
+        },
+        "M3b_v1": {
+          "depth": 0.048021099940715725,
+          "chamfer_legacy": 0.13334946722355268,
+          "chamfer_corrected": 0.0480768266418629
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.049757495062002166,
+          "chamfer_legacy": 0.1327793685137555,
+          "chamfer_corrected": 0.04769479712786383
+        },
+        "M3b_gamma2": {
+          "depth": 0.05123015878231371,
+          "chamfer_legacy": 0.1304887042813706,
+          "chamfer_corrected": 0.04650320027177153
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.05021367503491361,
+          "chamfer_legacy": 0.13187868103329922,
+          "chamfer_corrected": 0.046966955141845096
+        }
+      },
+      "Sootheze_Toasty_Orca": {
+        "D8": {
+          "depth": 0.04639114540185871,
+          "chamfer_legacy": 0.13286940736306418,
+          "chamfer_corrected": 0.04842974778197766
+        },
+        "M3b_v1": {
+          "depth": 0.038251853186148474,
+          "chamfer_legacy": 0.12934656040808296,
+          "chamfer_corrected": 0.045460381763742605
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.033069705977075425,
+          "chamfer_legacy": 0.13072866804155311,
+          "chamfer_corrected": 0.045142991384689836
+        },
+        "M3b_gamma2": {
+          "depth": 0.030943726967829013,
+          "chamfer_legacy": 0.13389471021425278,
+          "chamfer_corrected": 0.04589492815427991
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03273403329125773,
+          "chamfer_legacy": 0.13053202784458973,
+          "chamfer_corrected": 0.044774981395770984
+        }
+      },
+      "Dell_Ink_Cartridge_Yellow_31": {
+        "D8": {
+          "depth": 0.11571606574832186,
+          "chamfer_legacy": 0.17781274904253472,
+          "chamfer_corrected": 0.16444331526236997
+        },
+        "M3b_v1": {
+          "depth": 0.07486811176061059,
+          "chamfer_legacy": 0.16247746099311924,
+          "chamfer_corrected": 0.08948964507356434
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.07670121107279043,
+          "chamfer_legacy": 0.16553086103904138,
+          "chamfer_corrected": 0.09198662825147734
+        },
+        "M3b_gamma2": {
+          "depth": 0.07454107283359371,
+          "chamfer_legacy": 0.16407867819990252,
+          "chamfer_corrected": 0.08453826231764881
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.07689160451138125,
+          "chamfer_legacy": 0.1633407736660042,
+          "chamfer_corrected": 0.09459485675927315
+        }
+      },
+      "Perricone_MD_Hypoallergenic_Gentle_Cleanser": {
+        "D8": {
+          "depth": 0.022624526774627368,
+          "chamfer_legacy": 0.4060824858264042,
+          "chamfer_corrected": 0.04654883958977598
+        },
+        "M3b_v1": {
+          "depth": 0.020633267186014048,
+          "chamfer_legacy": 0.40098480275911785,
+          "chamfer_corrected": 0.044212574542485075
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.02186060873613238,
+          "chamfer_legacy": 0.3952270381745698,
+          "chamfer_corrected": 0.043638203134598125
+        },
+        "M3b_gamma2": {
+          "depth": 0.02123207397714652,
+          "chamfer_legacy": 0.397270137219493,
+          "chamfer_corrected": 0.04219861251524713
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.021619625161596684,
+          "chamfer_legacy": 0.3965891620918057,
+          "chamfer_corrected": 0.04366821872951021
+        }
+      },
+      "Blackcurrant_Lutein": {
+        "D8": {
+          "depth": 0.024188208245851495,
+          "chamfer_legacy": 0.37243794329966695,
+          "chamfer_corrected": 0.05318832860747673
+        },
+        "M3b_v1": {
+          "depth": 0.03612064228872941,
+          "chamfer_legacy": 0.38364823091445066,
+          "chamfer_corrected": 0.0640737862247968
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.029829976141448,
+          "chamfer_legacy": 0.37823830461296204,
+          "chamfer_corrected": 0.05616478567018954
+        },
+        "M3b_gamma2": {
+          "depth": 0.032107512318353015,
+          "chamfer_legacy": 0.38132271068553536,
+          "chamfer_corrected": 0.05937275992656675
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03020522753871968,
+          "chamfer_legacy": 0.3786769180935345,
+          "chamfer_corrected": 0.05611787282891968
+        }
+      },
+      "Office_Depot_Dell_Series_9_Color_Ink_Ink_Cartridge_MK991_MK993": {
+        "D8": {
+          "depth": 0.024668019093025434,
+          "chamfer_legacy": 0.3439531914852856,
+          "chamfer_corrected": 0.051139414043050176
+        },
+        "M3b_v1": {
+          "depth": 0.025063422615637876,
+          "chamfer_legacy": 0.34107005124142953,
+          "chamfer_corrected": 0.04935898367501257
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.019357918897493248,
+          "chamfer_legacy": 0.33312777019938705,
+          "chamfer_corrected": 0.04296679373364953
+        },
+        "M3b_gamma2": {
+          "depth": 0.017698251724951167,
+          "chamfer_legacy": 0.3304323591876325,
+          "chamfer_corrected": 0.040896993279468746
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.019340963002505124,
+          "chamfer_legacy": 0.33253785972080563,
+          "chamfer_corrected": 0.0425658687090517
+        }
+      },
+      "BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup": {
+        "D8": {
+          "depth": 0.05222338391438641,
+          "chamfer_legacy": 0.6221949902272512,
+          "chamfer_corrected": 0.09559499230557672
+        },
+        "M3b_v1": {
+          "depth": 0.04534236418116727,
+          "chamfer_legacy": 0.6218731008277839,
+          "chamfer_corrected": 0.08491071478202529
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.04398779760245647,
+          "chamfer_legacy": 0.6081530762968983,
+          "chamfer_corrected": 0.07882164609424776
+        },
+        "M3b_gamma2": {
+          "depth": 0.04811391393569703,
+          "chamfer_legacy": 0.6128025010403777,
+          "chamfer_corrected": 0.08693629214916843
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.04188765563395408,
+          "chamfer_legacy": 0.6139150306251784,
+          "chamfer_corrected": 0.08009223564921768
+        }
+      },
+      "Perricone_MD_Cold_Plasma": {
+        "D8": {
+          "depth": 0.02741580518141315,
+          "chamfer_legacy": 0.3764655492109237,
+          "chamfer_corrected": 0.057242412726787706
+        },
+        "M3b_v1": {
+          "depth": 0.03527118054767131,
+          "chamfer_legacy": 0.39397993596387537,
+          "chamfer_corrected": 0.06578072361235887
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.032066648414980095,
+          "chamfer_legacy": 0.38428129216746193,
+          "chamfer_corrected": 0.06174047568967025
+        },
+        "M3b_gamma2": {
+          "depth": 0.033877060142544435,
+          "chamfer_legacy": 0.38184169753974495,
+          "chamfer_corrected": 0.061979156607080824
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.033410022745512385,
+          "chamfer_legacy": 0.3867895585043047,
+          "chamfer_corrected": 0.06417106857591792
+        }
+      },
+      "FYW_ALTERNATION": {
+        "D8": {
+          "depth": 0.05049097045822061,
+          "chamfer_legacy": 0.24102820996511481,
+          "chamfer_corrected": 0.0846869826701913
+        },
+        "M3b_v1": {
+          "depth": 0.052829538027625064,
+          "chamfer_legacy": 0.2083839165289358,
+          "chamfer_corrected": 0.06217479447386497
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.053544157294363084,
+          "chamfer_legacy": 0.22011552640168233,
+          "chamfer_corrected": 0.06789620393848098
+        },
+        "M3b_gamma2": {
+          "depth": 0.054249542648068125,
+          "chamfer_legacy": 0.2323464583015582,
+          "chamfer_corrected": 0.0741296871331587
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.05303608128880677,
+          "chamfer_legacy": 0.2187635812564389,
+          "chamfer_corrected": 0.06682829134045566
+        }
+      },
+      "Schleich_Allosaurus": {
+        "D8": {
+          "depth": 0.014852164513098075,
+          "chamfer_legacy": 0.07473334091962795,
+          "chamfer_corrected": 0.021653539468936354
+        },
+        "M3b_v1": {
+          "depth": 0.018031100747947785,
+          "chamfer_legacy": 0.08268858500898008,
+          "chamfer_corrected": 0.028572906312203963
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.018187161816936505,
+          "chamfer_legacy": 0.08436252312213477,
+          "chamfer_corrected": 0.030035393844306868
+        },
+        "M3b_gamma2": {
+          "depth": 0.019047553272281418,
+          "chamfer_legacy": 0.08543571773609462,
+          "chamfer_corrected": 0.03055481498452222
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.01840130319603927,
+          "chamfer_legacy": 0.08495530036281301,
+          "chamfer_corrected": 0.03039824493869396
+        }
+      },
+      "Mad_Gab_Refresh_Card_Game": {
+        "D8": {
+          "depth": 0.04739112972214948,
+          "chamfer_legacy": 0.42393551305629407,
+          "chamfer_corrected": 0.08181205838380094
+        },
+        "M3b_v1": {
+          "depth": 0.042504501992485386,
+          "chamfer_legacy": 0.42469341045062425,
+          "chamfer_corrected": 0.07030463171033834
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.04108190157534361,
+          "chamfer_legacy": 0.4198408528114332,
+          "chamfer_corrected": 0.07110860624854956
+        },
+        "M3b_gamma2": {
+          "depth": 0.040975715386682765,
+          "chamfer_legacy": 0.4231134979399337,
+          "chamfer_corrected": 0.07098649038260349
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.04154387056151089,
+          "chamfer_legacy": 0.42275747142504616,
+          "chamfer_corrected": 0.07157566724973514
+        }
+      },
+      "Cole_Hardware_Flower_Pot_1025": {
+        "D8": {
+          "depth": 0.023384704389524114,
+          "chamfer_legacy": 0.526994191191605,
+          "chamfer_corrected": 0.054511559584322675
+        },
+        "M3b_v1": {
+          "depth": 0.010009316746978664,
+          "chamfer_legacy": 0.5423848830509999,
+          "chamfer_corrected": 0.031737937514514425
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.010805754427006042,
+          "chamfer_legacy": 0.5422831354325814,
+          "chamfer_corrected": 0.03658585128864149
+        },
+        "M3b_gamma2": {
+          "depth": 0.010016189331800346,
+          "chamfer_legacy": 0.545954826606693,
+          "chamfer_corrected": 0.03407376848431474
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.009853902077392063,
+          "chamfer_legacy": 0.5458825078332918,
+          "chamfer_corrected": 0.03504007200956805
+        }
+      },
+      "BUNNY_RATTLE": {
+        "D8": {
+          "depth": 0.08413504857953767,
+          "chamfer_legacy": 0.5370697131666997,
+          "chamfer_corrected": 0.15380059321654585
+        },
+        "M3b_v1": {
+          "depth": 0.10464942063131694,
+          "chamfer_legacy": 0.5793357751076498,
+          "chamfer_corrected": 0.1981996653000675
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.10421461819992092,
+          "chamfer_legacy": 0.5820127458193707,
+          "chamfer_corrected": 0.20113277643193642
+        },
+        "M3b_gamma2": {
+          "depth": 0.10196179340792225,
+          "chamfer_legacy": 0.5828799524438419,
+          "chamfer_corrected": 0.2020073650943624
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.10453012016384142,
+          "chamfer_legacy": 0.5823436540054414,
+          "chamfer_corrected": 0.2015207795344018
+        }
+      },
+      "Seagate_Archive_HDD_8_TB_Internal_hard_drive_SATA_6Gbs_35_ST8000AS0002": {
+        "D8": {
+          "depth": 0.016334275698226743,
+          "chamfer_legacy": 0.17589300622837173,
+          "chamfer_corrected": 0.03940569046145264
+        },
+        "M3b_v1": {
+          "depth": 0.01726942252616829,
+          "chamfer_legacy": 0.17733181017361502,
+          "chamfer_corrected": 0.04140999957928246
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.01747610648700036,
+          "chamfer_legacy": 0.17644512395761044,
+          "chamfer_corrected": 0.04241164082404239
+        },
+        "M3b_gamma2": {
+          "depth": 0.018978367706234775,
+          "chamfer_legacy": 0.17547270441399332,
+          "chamfer_corrected": 0.045045277210900334
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.01847392420548183,
+          "chamfer_legacy": 0.17604443527553784,
+          "chamfer_corrected": 0.04278874543843847
+        }
+      },
+      "Matte_Black_Tieks_Italian_Leather_Ballet_Flats": {
+        "D8": {
+          "depth": 0.04476543857844538,
+          "chamfer_legacy": 0.1391687682905389,
+          "chamfer_corrected": 0.0592731964978323
+        },
+        "M3b_v1": {
+          "depth": 0.03633719303834748,
+          "chamfer_legacy": 0.14070304407688164,
+          "chamfer_corrected": 0.05078680647863518
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.035435382564767734,
+          "chamfer_legacy": 0.14096699642364202,
+          "chamfer_corrected": 0.04959541831389221
+        },
+        "M3b_gamma2": {
+          "depth": 0.034906100198596274,
+          "chamfer_legacy": 0.14084293491722508,
+          "chamfer_corrected": 0.04883485110293133
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.0355247359400678,
+          "chamfer_legacy": 0.14080727965668657,
+          "chamfer_corrected": 0.04920719732401363
+        }
+      },
+      "DANCING_ALLIGATOR_zoWBjc0jbTs": {
+        "D8": {
+          "depth": 0.04342755661999373,
+          "chamfer_legacy": 0.06527034270042173,
+          "chamfer_corrected": 0.04290925602750634
+        },
+        "M3b_v1": {
+          "depth": 0.038976932518342694,
+          "chamfer_legacy": 0.0658646212667896,
+          "chamfer_corrected": 0.039363328249488114
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.037862762603550995,
+          "chamfer_legacy": 0.06735727870684163,
+          "chamfer_corrected": 0.035890874158901506
+        },
+        "M3b_gamma2": {
+          "depth": 0.03638044985227411,
+          "chamfer_legacy": 0.07012337705860314,
+          "chamfer_corrected": 0.033621440910628034
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.0366910649696232,
+          "chamfer_legacy": 0.06670800902507015,
+          "chamfer_corrected": 0.03496642496624783
+        }
+      },
+      "Epson_UltraChrome_T0548_Ink_Cartridge_Matte_Black_1pack": {
+        "D8": {
+          "depth": 0.029431251335424777,
+          "chamfer_legacy": 0.15203489875536785,
+          "chamfer_corrected": 0.043179879733966836
+        },
+        "M3b_v1": {
+          "depth": 0.02432759309839351,
+          "chamfer_legacy": 0.16168103180304916,
+          "chamfer_corrected": 0.0441897638010105
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.021351504746138214,
+          "chamfer_legacy": 0.1620874417798051,
+          "chamfer_corrected": 0.04274075851971408
+        },
+        "M3b_gamma2": {
+          "depth": 0.02088878306729665,
+          "chamfer_legacy": 0.16034998784382756,
+          "chamfer_corrected": 0.041969997829892
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.02116779114837329,
+          "chamfer_legacy": 0.16123357827265272,
+          "chamfer_corrected": 0.04221286907913163
+        }
+      },
+      "Ecoforms_Plant_Container_S14Turquoise": {
+        "D8": {
+          "depth": 0.059793567766366934,
+          "chamfer_legacy": 0.2578671896027436,
+          "chamfer_corrected": 0.07816883680884767
+        },
+        "M3b_v1": {
+          "depth": 0.05886033471396072,
+          "chamfer_legacy": 0.244185297040806,
+          "chamfer_corrected": 0.07795423852248513
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.058970945459922326,
+          "chamfer_legacy": 0.23150575648695293,
+          "chamfer_corrected": 0.07131608595551751
+        },
+        "M3b_gamma2": {
+          "depth": 0.05563536995068685,
+          "chamfer_legacy": 0.23292742793491233,
+          "chamfer_corrected": 0.07049157098935652
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.060169477464229335,
+          "chamfer_legacy": 0.23371020117457214,
+          "chamfer_corrected": 0.07266249672458357
+        }
+      },
+      "Mens_Wave_Driver_Kiltie_Moc_in_Tan_Leather": {
+        "D8": {
+          "depth": 0.03677371172793148,
+          "chamfer_legacy": 0.18086723592085596,
+          "chamfer_corrected": 0.06859785959999186
+        },
+        "M3b_v1": {
+          "depth": 0.020239931027631497,
+          "chamfer_legacy": 0.23330981050719232,
+          "chamfer_corrected": 0.047240909707457354
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.019265946386660848,
+          "chamfer_legacy": 0.23329367961184275,
+          "chamfer_corrected": 0.045972082679837795
+        },
+        "M3b_gamma2": {
+          "depth": 0.019193308011583546,
+          "chamfer_legacy": 0.23257557340560933,
+          "chamfer_corrected": 0.044104154324914706
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.01918171052606172,
+          "chamfer_legacy": 0.2330053971663634,
+          "chamfer_corrected": 0.045845968799813716
+        }
+      },
+      "Calphalon_Kitchen_Essentials_12_Cast_Iron_Fry_Pan_Black": {
+        "D8": {
+          "depth": 0.06823448433173548,
+          "chamfer_legacy": 0.6340768364276422,
+          "chamfer_corrected": 0.11201600216328347
+        },
+        "M3b_v1": {
+          "depth": 0.06647743224111315,
+          "chamfer_legacy": 0.6415186292213453,
+          "chamfer_corrected": 0.12053383619988556
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.05195168435740688,
+          "chamfer_legacy": 0.6215080828110123,
+          "chamfer_corrected": 0.09735538186012246
+        },
+        "M3b_gamma2": {
+          "depth": 0.05444996676754525,
+          "chamfer_legacy": 0.6222993252949762,
+          "chamfer_corrected": 0.10370542918187262
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.05579072879901588,
+          "chamfer_legacy": 0.6248657219853846,
+          "chamfer_corrected": 0.10135913082306756
+        }
+      },
+      "Shark": {
+        "D8": {
+          "depth": 0.06310035034740585,
+          "chamfer_legacy": 0.21388576648323204,
+          "chamfer_corrected": 0.06889478859282494
+        },
+        "M3b_v1": {
+          "depth": 0.05574928243262549,
+          "chamfer_legacy": 0.20624754269426934,
+          "chamfer_corrected": 0.06526643175451692
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.05520669563573542,
+          "chamfer_legacy": 0.2059312900075935,
+          "chamfer_corrected": 0.06586237940250733
+        },
+        "M3b_gamma2": {
+          "depth": 0.05570445490609528,
+          "chamfer_legacy": 0.20848758683883037,
+          "chamfer_corrected": 0.06733471780466452
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.054524579034943135,
+          "chamfer_legacy": 0.20463800852961278,
+          "chamfer_corrected": 0.06487520422797352
+        }
+      },
+      "Nestle_Pure_Life_Exotics_Sparkling_Water_Strawberry_Dragon_Fruit_8_count_12_fl_oz_can_aX0ygjh3bxi": {
+        "D8": {
+          "depth": 0.024094085802446014,
+          "chamfer_legacy": 0.3425299293696126,
+          "chamfer_corrected": 0.0707648487535076
+        },
+        "M3b_v1": {
+          "depth": 0.03305330364548348,
+          "chamfer_legacy": 0.359707554603242,
+          "chamfer_corrected": 0.07176968078681256
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03153612848425505,
+          "chamfer_legacy": 0.3586038245341685,
+          "chamfer_corrected": 0.07144667904146608
+        },
+        "M3b_gamma2": {
+          "depth": 0.03710307170726096,
+          "chamfer_legacy": 0.3646492113403898,
+          "chamfer_corrected": 0.07653642426940263
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.032394878754677336,
+          "chamfer_legacy": 0.35866843766692474,
+          "chamfer_corrected": 0.07104419662080962
+        }
+      },
+      "Office_Depot_Dell_Series_11_Remanufactured_Ink_Cartridge_Black": {
+        "D8": {
+          "depth": 0.02768292501741826,
+          "chamfer_legacy": 0.3025364060874023,
+          "chamfer_corrected": 0.05438699959707983
+        },
+        "M3b_v1": {
+          "depth": 0.027060332414926128,
+          "chamfer_legacy": 0.3024187521548139,
+          "chamfer_corrected": 0.05146743495847533
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.021465384519010366,
+          "chamfer_legacy": 0.29223267037556194,
+          "chamfer_corrected": 0.050912957394705964
+        },
+        "M3b_gamma2": {
+          "depth": 0.01957146764697329,
+          "chamfer_legacy": 0.2891594679581915,
+          "chamfer_corrected": 0.05095193460360996
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.02167143169748817,
+          "chamfer_legacy": 0.2918594927305617,
+          "chamfer_corrected": 0.050472408182314736
+        }
+      },
+      "Organic_Whey_Protein_Unflavored": {
+        "D8": {
+          "depth": 0.028874368976311487,
+          "chamfer_legacy": 0.4530969690414191,
+          "chamfer_corrected": 0.06446777989378037
+        },
+        "M3b_v1": {
+          "depth": 0.028531764095313383,
+          "chamfer_legacy": 0.45235762146326974,
+          "chamfer_corrected": 0.06322136969111322
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.02592146584974643,
+          "chamfer_legacy": 0.44718260067139715,
+          "chamfer_corrected": 0.06054385248502353
+        },
+        "M3b_gamma2": {
+          "depth": 0.02683212340524846,
+          "chamfer_legacy": 0.4491331745198465,
+          "chamfer_corrected": 0.06013956355712846
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.025279649488834446,
+          "chamfer_legacy": 0.44498186827533925,
+          "chamfer_corrected": 0.05998883366861875
+        }
+      },
+      "Cascadia_8_Color_AquariusHibscsBearingSeaBlk_Size_50": {
+        "D8": {
+          "depth": 0.033216077564494725,
+          "chamfer_legacy": 0.1566628315999928,
+          "chamfer_corrected": 0.051050207671699044
+        },
+        "M3b_v1": {
+          "depth": 0.035090754798570864,
+          "chamfer_legacy": 0.1545590947351982,
+          "chamfer_corrected": 0.050160126381115416
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03454436381113477,
+          "chamfer_legacy": 0.15502357716169715,
+          "chamfer_corrected": 0.04974948461676294
+        },
+        "M3b_gamma2": {
+          "depth": 0.033242082458318174,
+          "chamfer_legacy": 0.1560475187543996,
+          "chamfer_corrected": 0.049448625795145244
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.03463647135081742,
+          "chamfer_legacy": 0.15530449732529975,
+          "chamfer_corrected": 0.0500169350794188
+        }
+      },
+      "California_Navy_Tieks_Italian_Leather_Ballet_Flats": {
+        "D8": {
+          "depth": 0.04228444270016975,
+          "chamfer_legacy": 0.13597153502470394,
+          "chamfer_corrected": 0.05505770757660955
+        },
+        "M3b_v1": {
+          "depth": 0.03431486631139612,
+          "chamfer_legacy": 0.1353792845907691,
+          "chamfer_corrected": 0.04989816360666227
+        },
+        "M3b_gamma1.5": {
+          "depth": 0.03313279472576601,
+          "chamfer_legacy": 0.1352301747225894,
+          "chamfer_corrected": 0.04865178945826758
+        },
+        "M3b_gamma2": {
+          "depth": 0.0321977881126385,
+          "chamfer_legacy": 0.1347888405018932,
+          "chamfer_corrected": 0.04722013478654784
+        },
+        "M3b_gamma1.5_rdim512": {
+          "depth": 0.033552756055797925,
+          "chamfer_legacy": 0.1352551816776935,
+          "chamfer_corrected": 0.04882090219539783
+        }
+      }
+    },
+    "paired_m3b_gamma1p5_minus_d8_corrected_chamfer": {
+      "median_difference": -0.0030232825261293506,
+      "ci95": [
+        -0.004819213885984677,
+        -0.0018192526513306669
+      ]
+    }
+  }
+}

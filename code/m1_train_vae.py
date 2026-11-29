@@ -60,7 +60,7 @@ class SphericalConv(nn.Module):
 
     def forward(self, x):
         x = torch.cat([x[..., -1:], x, x[..., :1]], dim=-1)   # phi circular
-        x = torch.cat([x[:, :, :1], x, x[:, :, -1:]], dim=2)   # theta zero
+        x = torch.cat([x[:, :, :1], x, x[:, :, -1:]], dim=2)   # repeat polar boundary
         return self.conv(x)
 
 

@@ -36,14 +36,12 @@ def surface_points(name, cov_floor, cov_max, pk_floor):
     prof = os.path.join(D4, name, "profiles")
     peak = np.load(os.path.join(prof, "depth_peak.npy")).astype(np.float32)
     cov = np.load(os.path.join(prof, "coverage.npy")).astype(np.float32)
-    meta = json.load(open(os.path.join(prof, "meta.json")))
-    rmax = float(meta["rmax"])
     th = np.linspace(1e-3, np.pi - 1e-3, N_THETA)
     ph = np.linspace(0.0, 2 * np.pi, N_PHI, endpoint=False)
     PH, TH = np.meshgrid(ph, th, indexing="ij")
     dirs = np.stack([np.sin(TH) * np.cos(PH), np.sin(TH) * np.sin(PH), np.cos(TH)],
                     axis=-1).reshape(-1, 3).astype(np.float32)
-    r = peak * rmax
+    r = peak
     keep = (cov >= cov_floor) & (cov <= cov_max) & (r >= pk_floor)
     pts = (r[keep, None] * dirs[keep]).astype(np.float32)
     return pts, int(keep.sum())

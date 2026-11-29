@@ -11,6 +11,8 @@ import sys
 import numpy as np
 from scipy.spatial import cKDTree
 
+from d5_pack import teacher_peak_cloud
+
 ROOT = "/root/e0lab/e0"
 D5 = os.path.join(ROOT, "output", "gso_d5")
 PRED = os.path.join(ROOT, "d5_pred")
@@ -39,7 +41,10 @@ def main():
         rmax = meta["rmax"]
         cov = np.load(os.path.join(D5, name, "coverage.npy")) if os.path.exists(
             os.path.join(D5, name, "coverage.npy")) else np.ones(pred.shape[0])
-        gt = np.load(os.path.join(D5, name, "surf_points.npy")).astype(np.float32)
+        pd = os.path.join(ROOT, "output", "gso_d4", name, "profiles")
+        peak = np.load(os.path.join(pd, "depth_peak.npy"))
+        teacher_cov = np.load(os.path.join(pd, "coverage.npy"))
+        gt = teacher_peak_cloud(peak, teacher_cov, dirs)
         r = pred * rmax
         keep = (cov >= cov_floor) & (r >= 0.02)
         pc = (r[keep, None] * dirs[keep]).astype(np.float32)

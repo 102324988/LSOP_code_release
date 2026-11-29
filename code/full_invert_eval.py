@@ -40,16 +40,14 @@ def get_dirs():
 def evaluate(name, cov_floor, cov_max):
     prof = os.path.join(D4, name, "profiles")
     pk_p, cv_p = os.path.join(prof, "depth_peak.npy"), os.path.join(prof, "coverage.npy")
-    me_p = os.path.join(prof, "meta.json")
     gt_p = os.path.join(MESHES, name + ".glb")
     rd_p = os.path.join(RENDERS, name, "meta.json")
-    if not all(os.path.exists(p) for p in (pk_p, cv_p, me_p, gt_p, rd_p)):
+    if not all(os.path.exists(p) for p in (pk_p, cv_p, gt_p, rd_p)):
         return None
     peak = np.load(pk_p).astype(np.float32)
     cov = np.load(cv_p).astype(np.float32)
-    rmax = float(json.load(open(me_p))["rmax"])
     dirs = get_dirs()
-    r = peak * rmax
+    r = peak
     keep = (cov >= cov_floor) & (cov <= cov_max) & (r >= 0.02)
     pc = (r[keep, None] * dirs[keep]).astype(np.float32)
     if len(pc) < 8:

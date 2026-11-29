@@ -20,13 +20,13 @@ import torch
 from scipy.spatial import cKDTree
 
 from m1_train_vae import N_BINS, load_object, ray_encodings
+from d5_pack import teacher_peak_cloud
 from d7_eval_fixed import score, dirs_grid
 from m3b_train_preray import Model, compute_grid, load_views, fwhm_np, \
     load_from_d8
 
 ROOT = "/root/e0lab/e0"
 D8_CKPT = "d8_mean_pool"
-D5 = os.path.join(ROOT, "output", "gso_d5")  # GT surf points (d7 protocol)
 
 
 def main():
@@ -88,7 +88,7 @@ def main():
             dmed_s.append(np.median(np.abs(soft / (N_BINS - 1) - gtn)))
             dmed_h.append(np.median(np.abs(hard / (N_BINS - 1) - gtn)))
             # chamfer (score filters internally on FULL 8192 rays)
-            gt = np.load(os.path.join(D5, n, "surf_points.npy")).astype(np.float32)
+            gt = teacher_peak_cloud(peak.numpy(), cov, gt_dirs)
             ch_s.append(score(soft_all, rmax, cov, gt_dirs, 0.02, gt))
             ch_h.append(score(hard_all, rmax, cov, gt_dirs, 0.02, gt))
             # morphology

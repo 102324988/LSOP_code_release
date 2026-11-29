@@ -1,10 +1,8 @@
-"""E0: build a regular Cartesian opacity field grid from a trained GOF model.
+"""Build the Cartesian opacity proxy used for the archived SOP teacher.
 
-opacity(x) = 1 - min_over_views transmittance(x)  -- GOF's view-independent
-occupancy field (same evaluation as extract_mesh.py's evaluage_alpha, but on
-a regular grid instead of tetra points, and without needing the tetra cpp).
-
-Saves grid.npy (res**3 float32) + meta.json (bbox, res).
+At each grid point the proxy is the maximum opacity-weighted, filtered
+Gaussian kernel value. Output consists of grid.npy and meta.json.
+The view-stride option is retained for the historical metadata.
 """
 import argparse
 import json
@@ -31,7 +29,7 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--bbox", type=str, default="-1.3,1.3,-1.3,1.3,-1.3,1.3")
     ap.add_argument("--res", type=int, default=128)
-    ap.add_argument("--views_every", type=int, default=4, help="use every k-th view for the min")
+    ap.add_argument("--views_every", type=int, default=4, help="count every k-th view in the historical metadata")
     ap.add_argument("--chunk", type=int, default=50000)
     args = ap.parse_args()
 
@@ -46,7 +44,7 @@ def main():
                       dtype=torch.float32, device="cuda")
 
     views = scene.getTrainCameras()[:: args.views_every]
-    print(f"[grid] {len(views)} views used for min-opacity field, "
+    print(f"[grid] {len(views)} views recorded in metadata, "
           f"gaussians={gaussians.get_xyz.shape[0]}")
 
     res = args.res
