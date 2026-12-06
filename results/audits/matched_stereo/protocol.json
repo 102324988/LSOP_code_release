@@ -1,0 +1,46 @@
+{
+  "model_sha256": "8362b4c82da613579e49a0c003f38b77b41ce5bd7c931d72e2d5ba26f12521ee",
+  "development_sha256": "adc3cd1ebd7b40a53f64843e31f5bbc0adece32ea353bedcaba437cd4d304b5c",
+  "archives_sha256": "d65b41577ee88ce54b7abf93ca536af26f86cdeb9556b4c71af61bd42df21eaa",
+  "stereo_weight_sha256": "4e172887e429e77759c56df2201f2b3c8978cca656992107947c6987a97be05a",
+  "implementation": {
+    "shared_banks.py": "422d8b7d528281ed7514081df49a6935d48e33febc2e298cc2b767fc1a21dac2",
+    "run_final.py": "d60f97dd31e160c8fdce1c32541673dea9dd3ca123b9d3af9287f43f8996437e"
+  },
+  "source": [
+    "balancing_board",
+    "bamboo_box",
+    "beer_mug",
+    "chicken_toy",
+    "colanders",
+    "dragon",
+    "dutch_oven",
+    "green_carved_pot",
+    "jewelry_box",
+    "large_sprinkler",
+    "plastic_basket",
+    "ribbed_flowerpot",
+    "round_box",
+    "skate",
+    "watering_can",
+    "white_box",
+    "white_pot",
+    "white_starry_jug"
+  ],
+  "wide_development": [
+    "wide_armadillo",
+    "wide_asian_dragon",
+    "wide_bunny",
+    "wide_dragon",
+    "wide_happy",
+    "wide_lucy",
+    "wide_thai_statue"
+  ],
+  "platt": {
+    "intercept": 0.3026510698572612,
+    "slope": 0.7761416779686077
+  },
+  "primary": "coverage",
+  "training_candidates": 58737,
+  "comparison": "identical images, protected point coordinates, output count and shared fitted scoring model"
+}
