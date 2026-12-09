@@ -1,0 +1,6 @@
+numpy==2.4.6
+scipy==1.17.1
+opencv-python==5.0.0.93
+Pillow==11.0.0
+trimesh==4.12.2
+matplotlib==3.10.8

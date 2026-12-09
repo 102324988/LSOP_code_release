@@ -1,6 +1,8 @@
 # Learning Spherical Occupancy Profiles for Multi-View 3D Reconstruction and Generation
 
-Code and trained model checkpoints for the [public arXiv v3 paper](https://arxiv.org/abs/2608.23206v3).
+Code and trained model checkpoints for [Learning Spherical Occupancy Profiles for Multi-View 3D Reconstruction and Generation](https://arxiv.org/abs/2608.23206). The archived manuscript supported by the original code and audit is [arXiv v4](https://arxiv.org/abs/2608.23206v4).
+
+For calibrated RGB-to-PLY reconstruction, start with the [reconstruction guide](reconstruction/README.md). It includes a self-contained calibrated example, a separate reference scorer, external stereo baselines and the experimental matched SOP/six-layer checkpoints.
 
 Spherical occupancy profiles (SOPs) encode per-ray stopping masses distilled from fitted Gaussian opacity fields. The learned heads use unit-peak targets. D8 and M3b predict profiles from multiple images. A profile VAE (M1) and latent diffusion models (M2 and M3a) sample profile fields.
 

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the software and its associated paper."
+title: "LSOP code release"
+type: software
+authors:
+  - given-names: YiHsuan
+    family-names: Tsai
+    orcid: "https://orcid.org/0009-0003-4532-077X"
+repository-code: "https://github.com/102324988/LSOP_code_release"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Learning Spherical Occupancy Profiles for Multi-View 3D Reconstruction and Generation"
+  authors:
+    - given-names: YiHsuan
+      family-names: Tsai
+      orcid: "https://orcid.org/0009-0003-4532-077X"
+  year: 2026
+  doi: "10.48550/arXiv.2608.23206"
+  url: "https://arxiv.org/abs/2608.23206"

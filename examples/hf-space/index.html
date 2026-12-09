@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LSOP point cloud</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; padding: 1.5rem; background: #eff4f4; color: #102b32; font: 1rem/1.45 system-ui, sans-serif }
+  main { max-width: 880px; margin: auto }
+  header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .6rem }
+  h1 { font-size: clamp(1.5rem, 4vw, 2.35rem); margin: 0 }
+  nav { display: flex; gap: 1rem; flex-wrap: wrap }
+  a { color: #13596b }
+  canvas { display: block; width: 100%; height: min(62vh, 560px); min-height: 280px; margin-top: .9rem;
+           border-radius: 16px; background: #102a32; cursor: grab; touch-action: none }
+  canvas:active { cursor: grabbing }
+  canvas:focus-visible { outline: 3px solid #127589; outline-offset: 3px }
+  p { margin: .65rem 0 }
+</style>
+<main>
+  <header>
+    <h1>LSOP point cloud</h1>
+    <nav>
+      <a href="https://arxiv.org/abs/2608.23206">Paper</a>
+      <a href="https://github.com/102324988/LSOP_code_release/releases/tag/v1.2.0">Code</a>
+      <a href="example.ply" download>Download PLY</a>
+    </nav>
+  </header>
+  <canvas id="cloud" tabindex="0" aria-label="Rotate the reconstructed point cloud with the arrow keys"></canvas>
+  <p id="status" role="status">Loading the calibrated example…</p>
+</main>
+<script type="module" src="viewer.js"></script>
+</html>
