@@ -1,0 +1,15 @@
+{
+  "scenes": ["scan23", "scan29", "scan32", "scan33", "scan34", "scan48", "scan49", "scan62", "scan75", "scan77"],
+  "views": [4, 11, 19, 24, 0, 2, 20, 23, 3, 10, 15, 21, 1, 7, 6, 22],
+  "methods": ["colmap", "geomvsnet", "joint", "guarded"],
+  "metrics": "Macro-average over all ten objects. Published DTU structured-light point cloud, observation mask and ground plane; common input-derived object sphere; bidirectional nearest point distance capped at 20 mm; F-score at 4 mm. Empty, failed, or invalid outputs score F=0, Accuracy=Completeness=20 mm.",
+  "models": {
+    "colmap": "4.1.1 official Windows CUDA archive, SHA-256 b06064e7e4bd34f5b4ef71b442d3537d95d57c666dbec5a3b475902ccd832b9b",
+    "geomvsnet": "Upstream commit 8ee8fd2cb06989f589e201cc9d15ad3189e4c563; released DTU checkpoint; calibrated crop, independent depth fusion through common confidence-filtering rules",
+    "joint": "Vis-MVSNet upstream commit 0eb1074416da44341bf859ca7f2b51c01044329d with author weights; joint stereo and four-view anchor",
+    "guarded": "Identical to joint plus geometry-only coverage-protected witness swaps"
+  },
+  "training_exposure": "Of the observed learned baselines, GeoMVSNet uses its official DTU-trained weights. Record exact train/test membership separately; the ten scenes are the archived project DTU held-out scan IDs. This is a project-specific restricted-view benchmark.",
+  "point_budget": "COLMAP and GeoMVSNet use natural output sizes. Project joint and guarded variants use identical per-scene point counts and anchor. Report the actual output counts for every method.",
+  "reference_access": "Reconstruction consumes only RGB, masks, intrinsics, extrinsics and input-derived object center, scale and radius. The scan, observation mask and ground plane are only opened by the scoring entry."
+}

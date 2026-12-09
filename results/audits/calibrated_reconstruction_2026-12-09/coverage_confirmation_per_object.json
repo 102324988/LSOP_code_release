@@ -1,0 +1,1077 @@
+{
+  "stage": "confirmation",
+  "scenes": {
+    "green_relief_kettle": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.3529770371875635,
+          "precision": 0.8837209302325582,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.3529770371875635,
+          "precision": 0.8837209302325582,
+          "gained": 0,
+          "lost": 0
+        },
+        "sop": {
+          "recall": 0.3529770371875635,
+          "precision": 0.8837209302325582,
+          "gained": 0,
+          "lost": 0
+        },
+        "six_layer": {
+          "recall": 0.3529770371875635,
+          "precision": 0.8837209302325582,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded": {
+          "recall": 0.3625279414753099,
+          "precision": 0.8837209302325582,
+          "gained": 60,
+          "lost": 13
+        },
+        "unguarded_matched": {
+          "recall": 0.3529770371875635,
+          "precision": 0.8837209302325582,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.3529770371875635,
+          "precision": 0.8837209302325582,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "residual_samples": 4921,
+      "matched_swaps": 0,
+      "protection_samples": 348
+    },
+    "green_spiky_ball": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.45193591455273696,
+          "precision": 0.8769230769230769,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.45193591455273696,
+          "precision": 0.8769230769230769,
+          "gained": 0,
+          "lost": 0
+        },
+        "sop": {
+          "recall": 0.45193591455273696,
+          "precision": 0.8769230769230769,
+          "gained": 0,
+          "lost": 0
+        },
+        "six_layer": {
+          "recall": 0.45193591455273696,
+          "precision": 0.8769230769230769,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded": {
+          "recall": 0.45193591455273696,
+          "precision": 0.8769230769230769,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded_matched": {
+          "recall": 0.45193591455273696,
+          "precision": 0.8769230769230769,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.45193591455273696,
+          "precision": 0.8769230769230769,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "residual_samples": 1498,
+      "matched_swaps": 0,
+      "protection_samples": 316
+    },
+    "green_tea_bag": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.12043596730245232,
+          "precision": 0.18681318681318682,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.12043596730245232,
+          "precision": 0.18681318681318682,
+          "gained": 0,
+          "lost": 0
+        },
+        "sop": {
+          "recall": 0.12043596730245232,
+          "precision": 0.18681318681318682,
+          "gained": 0,
+          "lost": 0
+        },
+        "six_layer": {
+          "recall": 0.12043596730245232,
+          "precision": 0.18681318681318682,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded": {
+          "recall": 0.1326975476839237,
+          "precision": 0.23076923076923078,
+          "gained": 45,
+          "lost": 0
+        },
+        "unguarded_matched": {
+          "recall": 0.12043596730245232,
+          "precision": 0.18681318681318682,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.12043596730245232,
+          "precision": 0.18681318681318682,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "residual_samples": 3670,
+      "matched_swaps": 0,
+      "protection_samples": 394
+    },
+    "green_tea_boxes": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.1057759220598469,
+          "precision": 0.7034883720930233,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.1057759220598469,
+          "precision": 0.7093023255813954,
+          "gained": 0,
+          "lost": 0
+        },
+        "sop": {
+          "recall": 0.1057759220598469,
+          "precision": 0.7063953488372093,
+          "gained": 0,
+          "lost": 0
+        },
+        "six_layer": {
+          "recall": 0.1057759220598469,
+          "precision": 0.7063953488372093,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded": {
+          "recall": 0.10600788680120622,
+          "precision": 0.7151162790697675,
+          "gained": 1,
+          "lost": 0
+        },
+        "unguarded_matched": {
+          "recall": 0.10600788680120622,
+          "precision": 0.7151162790697675,
+          "gained": 1,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.1057759220598469,
+          "precision": 0.7093023255813954,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "residual_samples": 4311,
+      "matched_swaps": 7,
+      "protection_samples": 699
+    },
+    "grey_bike_helmet": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.12068239258635215,
+          "precision": 0.6705426356589147,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.11920808761583825,
+          "precision": 0.6705426356589147,
+          "gained": 8,
+          "lost": 15
+        },
+        "sop": {
+          "recall": 0.11752316764953664,
+          "precision": 0.6666666666666666,
+          "gained": 0,
+          "lost": 15
+        },
+        "six_layer": {
+          "recall": 0.11752316764953664,
+          "precision": 0.6666666666666666,
+          "gained": 0,
+          "lost": 15
+        },
+        "unguarded": {
+          "recall": 0.12363100252737995,
+          "precision": 0.6782945736434108,
+          "gained": 14,
+          "lost": 0
+        },
+        "unguarded_matched": {
+          "recall": 0.12068239258635215,
+          "precision": 0.6705426356589147,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.11920808761583825,
+          "precision": 0.6705426356589147,
+          "gained": 8,
+          "lost": 15
+        }
+      },
+      "residual_samples": 4748,
+      "matched_swaps": 2,
+      "protection_samples": 893
+    },
+    "grey_braided_box": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.08342059336823734,
+          "precision": 0.24304267161410018,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.08097731239092495,
+          "precision": 0.24489795918367346,
+          "gained": 3,
+          "lost": 10
+        },
+        "sop": {
+          "recall": 0.07574171029668413,
+          "precision": 0.24118738404452691,
+          "gained": 3,
+          "lost": 25
+        },
+        "six_layer": {
+          "recall": 0.07818499127399652,
+          "precision": 0.24489795918367346,
+          "gained": 3,
+          "lost": 18
+        },
+        "unguarded": {
+          "recall": 0.08446771378708552,
+          "precision": 0.24675324675324675,
+          "gained": 3,
+          "lost": 0
+        },
+        "unguarded_matched": {
+          "recall": 0.08446771378708552,
+          "precision": 0.24675324675324675,
+          "gained": 3,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.08097731239092495,
+          "precision": 0.24489795918367346,
+          "gained": 3,
+          "lost": 10
+        }
+      },
+      "residual_samples": 2865,
+      "matched_swaps": 5,
+      "protection_samples": 839
+    },
+    "jin_chan": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.35553980628395937,
+          "precision": 0.48760330578512395,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.35553980628395937,
+          "precision": 0.48760330578512395,
+          "gained": 0,
+          "lost": 0
+        },
+        "sop": {
+          "recall": 0.35553980628395937,
+          "precision": 0.48760330578512395,
+          "gained": 0,
+          "lost": 0
+        },
+        "six_layer": {
+          "recall": 0.35553980628395937,
+          "precision": 0.48760330578512395,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded": {
+          "recall": 0.35553980628395937,
+          "precision": 0.48760330578512395,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded_matched": {
+          "recall": 0.35553980628395937,
+          "precision": 0.48760330578512395,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.35553980628395937,
+          "precision": 0.48760330578512395,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "residual_samples": 4233,
+      "matched_swaps": 0,
+      "protection_samples": 483
+    },
+    "large_candles": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.34202726733847066,
+          "precision": 0.8944723618090452,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.34202726733847066,
+          "precision": 0.8944723618090452,
+          "gained": 0,
+          "lost": 0
+        },
+        "sop": {
+          "recall": 0.34202726733847066,
+          "precision": 0.8944723618090452,
+          "gained": 0,
+          "lost": 0
+        },
+        "six_layer": {
+          "recall": 0.34202726733847066,
+          "precision": 0.8944723618090452,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded": {
+          "recall": 0.3266152934202727,
+          "precision": 0.8894472361809045,
+          "gained": 1,
+          "lost": 27
+        },
+        "unguarded_matched": {
+          "recall": 0.34202726733847066,
+          "precision": 0.8944723618090452,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.34202726733847066,
+          "precision": 0.8944723618090452,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "residual_samples": 1687,
+      "matched_swaps": 0,
+      "protection_samples": 639
+    },
+    "large_cezve": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.13953488372093023,
+          "precision": 0.6283185840707964,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.13953488372093023,
+          "precision": 0.6283185840707964,
+          "gained": 0,
+          "lost": 0
+        },
+        "sop": {
+          "recall": 0.13953488372093023,
+          "precision": 0.6283185840707964,
+          "gained": 0,
+          "lost": 0
+        },
+        "six_layer": {
+          "recall": 0.13953488372093023,
+          "precision": 0.6283185840707964,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded": {
+          "recall": 0.1150965707528577,
+          "precision": 0.6283185840707964,
+          "gained": 2,
+          "lost": 126
+        },
+        "unguarded_matched": {
+          "recall": 0.13953488372093023,
+          "precision": 0.6283185840707964,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.13953488372093023,
+          "precision": 0.6283185840707964,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "residual_samples": 5074,
+      "matched_swaps": 0,
+      "protection_samples": 326
+    },
+    "large_coral_backpack": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.0017048683462777042,
+          "precision": 0.49148418491484186,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.0017048683462777042,
+          "precision": 0.49635036496350365,
+          "gained": 0,
+          "lost": 0
+        },
+        "sop": {
+          "recall": 0.0017048683462777042,
+          "precision": 0.49635036496350365,
+          "gained": 0,
+          "lost": 0
+        },
+        "six_layer": {
+          "recall": 0.0017048683462777042,
+          "precision": 0.49635036496350365,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded": {
+          "recall": 0.0017048683462777042,
+          "precision": 0.49391727493917276,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded_matched": {
+          "recall": 0.0017048683462777042,
+          "precision": 0.49635036496350365,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.0017048683462777042,
+          "precision": 0.49635036496350365,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "residual_samples": 5279,
+      "matched_swaps": 3,
+      "protection_samples": 501
+    },
+    "painted_samovar": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.018577158539159807,
+          "precision": 0.4350282485875706,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.015832805573147563,
+          "precision": 0.4350282485875706,
+          "gained": 0,
+          "lost": 13
+        },
+        "sop": {
+          "recall": 0.015832805573147563,
+          "precision": 0.4350282485875706,
+          "gained": 0,
+          "lost": 13
+        },
+        "six_layer": {
+          "recall": 0.015832805573147563,
+          "precision": 0.4293785310734463,
+          "gained": 0,
+          "lost": 13
+        },
+        "unguarded": {
+          "recall": 0.016043909647456195,
+          "precision": 0.4463276836158192,
+          "gained": 1,
+          "lost": 13
+        },
+        "unguarded_matched": {
+          "recall": 0.015832805573147563,
+          "precision": 0.4350282485875706,
+          "gained": 0,
+          "lost": 13
+        },
+        "geometry_guard_matched": {
+          "recall": 0.015832805573147563,
+          "precision": 0.4350282485875706,
+          "gained": 0,
+          "lost": 13
+        }
+      },
+      "residual_samples": 4737,
+      "matched_swaps": 4,
+      "protection_samples": 425
+    },
+    "pink_boot": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.0,
+          "precision": 0.6405228758169934,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.0,
+          "precision": 0.6405228758169934,
+          "gained": 0,
+          "lost": 0
+        },
+        "sop": {
+          "recall": 0.0,
+          "precision": 0.6405228758169934,
+          "gained": 0,
+          "lost": 0
+        },
+        "six_layer": {
+          "recall": 0.0,
+          "precision": 0.6405228758169934,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded": {
+          "recall": 0.0,
+          "precision": 0.6470588235294118,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded_matched": {
+          "recall": 0.0,
+          "precision": 0.6470588235294118,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.0,
+          "precision": 0.6405228758169934,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "residual_samples": 750,
+      "matched_swaps": 1,
+      "protection_samples": 320
+    },
+    "pink_guitar": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.003568242640499554,
+          "precision": 0.4797979797979798,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.003568242640499554,
+          "precision": 0.4797979797979798,
+          "gained": 0,
+          "lost": 0
+        },
+        "sop": {
+          "recall": 0.003568242640499554,
+          "precision": 0.4797979797979798,
+          "gained": 0,
+          "lost": 0
+        },
+        "six_layer": {
+          "recall": 0.003568242640499554,
+          "precision": 0.4797979797979798,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded": {
+          "recall": 0.003568242640499554,
+          "precision": 0.4797979797979798,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded_matched": {
+          "recall": 0.003568242640499554,
+          "precision": 0.4797979797979798,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.003568242640499554,
+          "precision": 0.4797979797979798,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "residual_samples": 4484,
+      "matched_swaps": 0,
+      "protection_samples": 398
+    },
+    "pink_toy_arc": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.2694248234106963,
+          "precision": 0.7239057239057239,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.2694248234106963,
+          "precision": 0.7239057239057239,
+          "gained": 0,
+          "lost": 0
+        },
+        "sop": {
+          "recall": 0.2694248234106963,
+          "precision": 0.7239057239057239,
+          "gained": 0,
+          "lost": 0
+        },
+        "six_layer": {
+          "recall": 0.2694248234106963,
+          "precision": 0.7239057239057239,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded": {
+          "recall": 0.2641271442986882,
+          "precision": 0.7205387205387206,
+          "gained": 10,
+          "lost": 31
+        },
+        "unguarded_matched": {
+          "recall": 0.2694248234106963,
+          "precision": 0.7239057239057239,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.2694248234106963,
+          "precision": 0.7239057239057239,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "residual_samples": 3964,
+      "matched_swaps": 0,
+      "protection_samples": 809
+    },
+    "pink_wheeled_alarm_clock": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.17121918720852763,
+          "precision": 0.5669291338582677,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.18165667332889185,
+          "precision": 0.5748031496062992,
+          "gained": 47,
+          "lost": 0
+        },
+        "sop": {
+          "recall": 0.17943593160115479,
+          "precision": 0.5748031496062992,
+          "gained": 37,
+          "lost": 0
+        },
+        "six_layer": {
+          "recall": 0.17943593160115479,
+          "precision": 0.5748031496062992,
+          "gained": 37,
+          "lost": 0
+        },
+        "unguarded": {
+          "recall": 0.18121252498334445,
+          "precision": 0.5748031496062992,
+          "gained": 56,
+          "lost": 11
+        },
+        "unguarded_matched": {
+          "recall": 0.17921385742838108,
+          "precision": 0.5669291338582677,
+          "gained": 47,
+          "lost": 11
+        },
+        "geometry_guard_matched": {
+          "recall": 0.18165667332889185,
+          "precision": 0.5748031496062992,
+          "gained": 47,
+          "lost": 0
+        }
+      },
+      "residual_samples": 4503,
+      "matched_swaps": 1,
+      "protection_samples": 383
+    },
+    "plastic_micro_cover": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.016153028692879916,
+          "precision": 0.13076923076923078,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.010626992561105207,
+          "precision": 0.13846153846153847,
+          "gained": 4,
+          "lost": 30
+        },
+        "sop": {
+          "recall": 0.00977683315621679,
+          "precision": 0.13076923076923078,
+          "gained": 0,
+          "lost": 30
+        },
+        "six_layer": {
+          "recall": 0.00977683315621679,
+          "precision": 0.13076923076923078,
+          "gained": 0,
+          "lost": 30
+        },
+        "unguarded": {
+          "recall": 0.01700318809776833,
+          "precision": 0.15384615384615385,
+          "gained": 4,
+          "lost": 0
+        },
+        "unguarded_matched": {
+          "recall": 0.01700318809776833,
+          "precision": 0.14615384615384616,
+          "gained": 4,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.010626992561105207,
+          "precision": 0.13846153846153847,
+          "gained": 4,
+          "lost": 30
+        }
+      },
+      "residual_samples": 4705,
+      "matched_swaps": 2,
+      "protection_samples": 115
+    },
+    "purple_iron": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.03050397877984085,
+          "precision": 0.4840764331210191,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.026856763925729443,
+          "precision": 0.4840764331210191,
+          "gained": 8,
+          "lost": 41
+        },
+        "sop": {
+          "recall": 0.025972590627763043,
+          "precision": 0.47770700636942676,
+          "gained": 0,
+          "lost": 41
+        },
+        "six_layer": {
+          "recall": 0.025972590627763043,
+          "precision": 0.47770700636942676,
+          "gained": 0,
+          "lost": 41
+        },
+        "unguarded": {
+          "recall": 0.03138815207780725,
+          "precision": 0.49044585987261147,
+          "gained": 8,
+          "lost": 0
+        },
+        "unguarded_matched": {
+          "recall": 0.03138815207780725,
+          "precision": 0.49044585987261147,
+          "gained": 8,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.026856763925729443,
+          "precision": 0.4840764331210191,
+          "gained": 8,
+          "lost": 41
+        }
+      },
+      "residual_samples": 9048,
+      "matched_swaps": 1,
+      "protection_samples": 213
+    },
+    "red_bionicle_mask": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.026221692491060787,
+          "precision": 0.045714285714285714,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.026221692491060787,
+          "precision": 0.06285714285714286,
+          "gained": 0,
+          "lost": 0
+        },
+        "sop": {
+          "recall": 0.026221692491060787,
+          "precision": 0.06285714285714286,
+          "gained": 0,
+          "lost": 0
+        },
+        "six_layer": {
+          "recall": 0.026221692491060787,
+          "precision": 0.06285714285714286,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded": {
+          "recall": 0.026221692491060787,
+          "precision": 0.06285714285714286,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded_matched": {
+          "recall": 0.026221692491060787,
+          "precision": 0.06285714285714286,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.026221692491060787,
+          "precision": 0.06285714285714286,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "residual_samples": 2517,
+      "matched_swaps": 8,
+      "protection_samples": 338
+    },
+    "red_boxing_helmet": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.004142216085605799,
+          "precision": 0.5817490494296578,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.004142216085605799,
+          "precision": 0.5817490494296578,
+          "gained": 0,
+          "lost": 0
+        },
+        "sop": {
+          "recall": 0.004142216085605799,
+          "precision": 0.5817490494296578,
+          "gained": 0,
+          "lost": 0
+        },
+        "six_layer": {
+          "recall": 0.004142216085605799,
+          "precision": 0.5817490494296578,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded": {
+          "recall": 0.004142216085605799,
+          "precision": 0.5817490494296578,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded_matched": {
+          "recall": 0.004142216085605799,
+          "precision": 0.5817490494296578,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.004142216085605799,
+          "precision": 0.5817490494296578,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "residual_samples": 2897,
+      "matched_swaps": 0,
+      "protection_samples": 447
+    },
+    "red_cat": {
+      "metrics": {
+        "joint_rank": {
+          "recall": 0.0,
+          "precision": 0.0,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry": {
+          "recall": 0.0,
+          "precision": 0.0,
+          "gained": 0,
+          "lost": 0
+        },
+        "sop": {
+          "recall": 0.0,
+          "precision": 0.0,
+          "gained": 0,
+          "lost": 0
+        },
+        "six_layer": {
+          "recall": 0.0,
+          "precision": 0.0,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded": {
+          "recall": 0.0,
+          "precision": 0.0,
+          "gained": 0,
+          "lost": 0
+        },
+        "unguarded_matched": {
+          "recall": 0.0,
+          "precision": 0.0,
+          "gained": 0,
+          "lost": 0
+        },
+        "geometry_guard_matched": {
+          "recall": 0.0,
+          "precision": 0.0,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "residual_samples": 2700,
+      "matched_swaps": 3,
+      "protection_samples": 59
+    }
+  },
+  "effects": {
+    "sop_minus_geometry": {
+      "recall": {
+        "n": 20,
+        "mean": -0.0005437798245567155,
+        "ci95": [
+          -0.0011568819762416286,
+          -8.841732979664001e-05
+        ],
+        "positive": 0,
+        "negative": 5
+      },
+      "precision": {
+        "n": 20,
+        "mean": -0.0012277627659740358,
+        "ci95": [
+          -0.0023338172291766423,
+          -0.00033087759416663005
+        ],
+        "positive": 0,
+        "negative": 5
+      }
+    },
+    "sop_minus_six_layer": {
+      "recall": {
+        "n": 20,
+        "mean": -0.0001221640488656195,
+        "ci95": [
+          -0.00036649214659685846,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 1
+      },
+      "precision": {
+        "n": 20,
+        "mean": 9.69571187488874e-05,
+        "ci95": [
+          -0.0005565862708719824,
+          0.0008474576271186446
+        ],
+        "positive": 1,
+        "negative": 1
+      }
+    },
+    "geometry_minus_stereo": {
+      "recall": {
+        "n": 20,
+        "mean": -0.00026988518896802177,
+        "ci95": [
+          -0.0013876396925811504,
+          0.0011434737474272803
+        ],
+        "positive": 1,
+        "negative": 5
+      },
+      "precision": {
+        "n": 20,
+        "mean": 0.0022622300844901753,
+        "ci95": [
+          0.0006279243870484744,
+          0.004376084870978181
+        ],
+        "positive": 6,
+        "negative": 0
+      }
+    },
+    "protected_minus_unguarded": {
+      "recall": {
+        "n": 20,
+        "mean": -0.0006830719448131978,
+        "ci95": [
+          -0.0015957934575946073,
+          6.976152024304808e-05
+        ],
+        "positive": 1,
+        "negative": 5
+      },
+      "precision": {
+        "n": 20,
+        "mean": -0.0010196453733116173,
+        "ci95": [
+          -0.0024926884492209485,
+          0.00043494827673950327
+        ],
+        "positive": 1,
+        "negative": 5
+      }
+    }
+  },
+  "selection_sha256": "619d37b45f4db93f89f809e610a7c2cebbc238a607cd7c3d5ab25859aaa31ce0",
+  "reference_sha256": "a504c5107fddd89386e5c334c982cc94a5ad4634fc6b781de054c4ee880c2436"
+}

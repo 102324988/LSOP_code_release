@@ -1,0 +1,32 @@
+{
+  "cohort_size": 20,
+  "cohort_rule": "First 20 eligible lexicographic Skoltech3D objects with official scan and TIS camera layouts, after excluding every prior LSOP development, pilot, or evaluation object. Eligibility is determined from catalog and pose metadata alone. Include every locked object.",
+  "development": "The 10 already scored Skoltech3D witness objects. All figures from this cohort are exploratory for this new guard.",
+  "comparison": "Paired geometry+SOP minus geometry is primary. Equal number of guarded exchanges per scene for geometry, SOP and matched six-layer heads by truncating every deterministic path to their common minimum. Geometry+SOP minus six-layer measures the contribution of the representation against a learned alternative.",
+  "selection": "Only fixed tail of the joint stereo ranking is eligible. Protect high-confidence unused stereo samples (geometry strength >= 0.35) already covered by the baseline at the 4 mm tolerance. An exchange may remove a point only when all these samples would remain covered. Retain the existing witness gain, original witness protection, and optional-point budgets. Include zero-swap outputs.",
+  "estimand": "Mean of object-paired residual recall and optional precision differences. Two-sided 95% paired object bootstrap intervals. Success requires primary lower bounds > 0 and > -0.005 respectively. Report six-layer paired intervals independently. Claim an advantage over six layers only if the same criteria also hold there.",
+  "sampling": "20 additional objects planned as an evaluation budget. Report scene-level differences and confidence intervals; an unscorable locked object prevents a confirmatory pass.",
+  "reference_rule": "Lock code, RGB/pose inputs, checkpoints, ordered swap paths, and final selections before obtaining scanner geometry and original-view projected scanner depth for confirmatory scoring.",
+  "tolerance": 0.02,
+  "anchor_margin": 0.04,
+  "distance_scale_m": 0.2,
+  "baseline_budget_fraction": 0.05,
+  "source_angle_deg": [
+    16,
+    34
+  ],
+  "preferred_pair_angle": 24,
+  "crop_threshold": 60,
+  "minimum_pair_support": 0.1,
+  "witness_voxel": 0.015,
+  "radial_tie_weight": 0.1,
+  "sample_count": 50000,
+  "replacement": {
+    "maximum_fraction": 0.05,
+    "maximum_swaps": 12,
+    "victim_tail_fraction": 0.25
+  },
+  "protection_minimum_strength": 0.35,
+  "precision_margin": -0.005,
+  "seed": 260823206
+}

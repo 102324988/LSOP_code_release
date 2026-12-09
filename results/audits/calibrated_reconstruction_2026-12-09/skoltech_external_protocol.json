@@ -1,0 +1,8 @@
+{
+  "scenes": ["brown_relief_pot", "candlestick_thing", "ceramic_girl_in_hat", "ceramic_hugging_pigeons", "ceramic_kissing_pigeons", "crane_toy", "dumbbells", "enamel_bowl", "fencing_mask", "golden_bust"],
+  "methods": ["colmap", "geomvsnet", "joint", "guarded"],
+  "views": "Each object's 16 fixed TIS-right images from the prior witness experiment, with its frozen camera order, crop and foreground-mask fallback.",
+  "metrics": "Macro-average over all ten objects. Official scanner mesh with 50000 deterministic area-weighted samples, common input-derived object sphere, distances capped at 20 mm, F-score at 4 mm. Empty, failed, or invalid outputs score F=0, Accuracy=Completeness=20 mm.",
+  "scope": "Separate cross-capture full-scene comparison on previously evaluated Skoltech3D objects. It does not use the new 20-object confirmatory cohort.",
+  "model_protocol": "Use the same learned weights and external software versions as dtu_protocol.json."
+}
